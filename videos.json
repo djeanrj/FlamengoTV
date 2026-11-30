@@ -4,8 +4,14 @@
     "name": "Flamengo TV",
     "uploadsPlaylist": "UUOa-WaNwQaoyFHLCDk7qKIw"
   },
-  "updatedAt": "2026-11-30T00:10:55.225566+00:00",
+  "updatedAt": "2026-11-30T08:17:28.866552+00:00",
   "videos": [
+    {
+      "id": "lrLpl5N3U8E",
+      "title": "CORITIBA 2 X 2 FLAMENGO | MELHORES MOMENTOS | BRASILEIRÃO (29/11/26)",
+      "published": "2026-11-30T00:04:39+00:00",
+      "isShort": false
+    },
     {
       "id": "TNn6VvkqEN8",
       "title": "#Decacampeao em campo e tem uma galera que ainda fica nervosa…😂",
@@ -88,12 +94,6 @@
       "id": "5cbSjvQegCo",
       "title": "🔴 AO VIVO: FLAMENGO MARICÁ x FLUMINENSE | CAMPEONATO CARIOCA FEMININO (27/11/26)",
       "published": "2026-11-27T20:23:19+00:00",
-      "isShort": false
-    },
-    {
-      "id": "fNRDLG8gS_s",
-      "title": "ARLINDINHO - MENGOCAST #74",
-      "published": "2026-11-27T18:30:17+00:00",
       "isShort": false
     }
   ]
