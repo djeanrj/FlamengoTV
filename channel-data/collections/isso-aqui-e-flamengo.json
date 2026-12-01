@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:31:23.524274+00:00",
+  "updatedAt": "2026-12-01T01:54:33.960648+00:00",
   "title": "Isso aqui é Flamengo",
   "playlistId": "PLRTMoJ6RWDVCqCHsn1WjnL3EP14RfITUB",
   "entries": [
@@ -897,6 +897,14 @@
       "url": "https://www.youtube.com/watch?v=qibfzpjp4JE",
       "live_status": null,
       "duration": null,
+      "thumbnail": null
+    },
+    {
+      "id": "Rlre4tlyJzY",
+      "title": "THIS IS FLAMENGO | CORITIBA 2-2 FLAMENGO | BRASILEIRÃO (11/29/2026)",
+      "url": "https://www.youtube.com/watch?v=Rlre4tlyJzY",
+      "live_status": null,
+      "duration": 677,
       "thumbnail": null
     }
   ]

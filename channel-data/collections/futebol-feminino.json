@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:31:23.524274+00:00",
+  "updatedAt": "2026-12-01T01:54:33.960648+00:00",
   "title": "Futebol Feminino",
   "playlistId": "PLRTMoJ6RWDVCzmg_E3jsQhnvHi4ZW2wS6",
   "entries": [
@@ -7,8 +7,8 @@
       "id": "SKkrRdMm9gs",
       "title": "🔴 AO VIVO: FLUMINENSE x FLAMENGO MARICÁ | CAMPEONATO CARIOCA FEMININO | FINAL JOGO 2 (30/11/26)",
       "url": "https://www.youtube.com/watch?v=SKkrRdMm9gs",
-      "live_status": "is_upcoming",
-      "duration": null,
+      "live_status": "was_live",
+      "duration": 8752,
       "thumbnail": null
     },
     {
