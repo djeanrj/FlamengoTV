@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T19:10:10.158887+00:00",
+  "updatedAt": "2026-12-02T15:40:30.155747+00:00",
   "title": "FlaPress",
   "playlistId": "PLRTMoJ6RWDVBmx2j2eV-yJR9dRqnc_EaJ",
   "entries": [
@@ -969,6 +969,14 @@
       "url": "https://www.youtube.com/watch?v=dz8HY4T3CeY",
       "live_status": null,
       "duration": 1406,
+      "thumbnail": null
+    },
+    {
+      "id": "jHM4PDyEFXw",
+      "title": "A friendly match at the training center, a chat with Jorginho, and the expectation of lifting the...",
+      "url": "https://www.youtube.com/watch?v=jHM4PDyEFXw",
+      "live_status": null,
+      "duration": 2077,
       "thumbnail": null
     }
   ]
