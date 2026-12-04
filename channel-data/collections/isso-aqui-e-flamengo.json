@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:40:40.470255+00:00",
+  "updatedAt": "2026-12-04T19:02:15.544722+00:00",
   "title": "Isso aqui é Flamengo",
   "playlistId": "PLRTMoJ6RWDVCqCHsn1WjnL3EP14RfITUB",
   "entries": [
@@ -897,6 +897,14 @@
       "url": "https://www.youtube.com/watch?v=Rlre4tlyJzY",
       "live_status": null,
       "duration": 677,
+      "thumbnail": null
+    },
+    {
+      "id": "PL33ecyQkso",
+      "title": "BEHIND THE SCENES OF THE DECA: FLAMENGO 0 X 0 CHAPECOENSE | THIS IS FLAMENGO | BRASILEIRÃO (12/02...",
+      "url": "https://www.youtube.com/watch?v=PL33ecyQkso",
+      "live_status": null,
+      "duration": 979,
       "thumbnail": null
     }
   ]
