@@ -4,8 +4,26 @@
     "name": "Flamengo TV",
     "uploadsPlaylist": "UUOa-WaNwQaoyFHLCDk7qKIw"
   },
-  "updatedAt": "2026-12-07T21:51:08.336265+00:00",
+  "updatedAt": "2026-12-08T07:40:40.209136+00:00",
   "videos": [
+    {
+      "id": "h9qLGdv7Mdc",
+      "title": "COMO SURGIU O PULINHO DO JORGINHO?! #flamengo #flamengotv #mengaomalvadao #futebol",
+      "published": "2026-12-07T23:36:39+00:00",
+      "isShort": false
+    },
+    {
+      "id": "ZNGX9GWY7iI",
+      "title": "Victor Falso Nove detalha os números da arrancada do Flamengo no Exposed Tático, da FlamengoTV.",
+      "published": "2026-12-07T23:30:22+00:00",
+      "isShort": false
+    },
+    {
+      "id": "7PtKBz_r0D8",
+      "title": "EXCLUSIVO: JORGINHO ABRE O JOGO EM RESENHA COM JOÃO GUILHERME",
+      "published": "2026-12-07T23:16:25+00:00",
+      "isShort": false
+    },
     {
       "id": "adWcbck1urI",
       "title": "Luísa Parente relembra a queda no primeiro exercício das Olimpíadas de Barcelona.",
@@ -76,24 +94,6 @@
       "id": "LrLEb_uQUaA",
       "title": "Alex Sandro explica o que é jogar no Flamengo: \"tudo em volta é 100%\"",
       "published": "2026-12-06T18:00:15+00:00",
-      "isShort": false
-    },
-    {
-      "id": "-h8R-6qHiMU",
-      "title": "Marcus Vinícius, diretor de esportes olímpicos do Flamengo, tem um convite para você que já doou",
-      "published": "2026-12-06T17:00:05+00:00",
-      "isShort": false
-    },
-    {
-      "id": "vX79732rlcI",
-      "title": "BASTIDORES DE SESC RJ FLAMENGO X PINHEIROS PELA SUPERLIGA, NA FLAMENGO TV!",
-      "published": "2026-12-06T13:00:23+00:00",
-      "isShort": false
-    },
-    {
-      "id": "blioxNe14-U",
-      "title": "US$ 1 bilhão em SAFs no Brasil: nenhum clube reformou estádio ou CT",
-      "published": "2026-12-06T13:00:03+00:00",
       "isShort": false
     }
   ]
