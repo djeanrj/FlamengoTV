@@ -4,8 +4,14 @@
     "name": "Flamengo TV",
     "uploadsPlaylist": "UUOa-WaNwQaoyFHLCDk7qKIw"
   },
-  "updatedAt": "2026-12-08T20:23:26.289480+00:00",
+  "updatedAt": "2026-12-09T05:41:41.716000+00:00",
   "videos": [
+    {
+      "id": "0k5eT6NoNQQ",
+      "title": "FÉRIAS DOS NOSSOS CRAQUES, DRIBLES DO ANO E OS NÚMEROS DO DECA NO FLAPRESS",
+      "published": "2026-12-08T22:26:33+00:00",
+      "isShort": false
+    },
     {
       "id": "swf-n2Xe-pU",
       "title": "Jorginho revela o que virou a chave do Flamengo no Brasileirão",
@@ -88,12 +94,6 @@
       "id": "H-M6N0aEEQA",
       "title": "Luísa Parente lembra como era treinar ginástica no Flamengo",
       "published": "2026-12-07T18:00:34+00:00",
-      "isShort": false
-    },
-    {
-      "id": "eKVr2frtcOI",
-      "title": "A geração de Zico esteve a 4 minutos de ser desmontada",
-      "published": "2026-12-07T17:13:56+00:00",
       "isShort": false
     }
   ]
