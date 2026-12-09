@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T13:10:09.117177+00:00",
+  "updatedAt": "2026-12-09T00:08:53.282027+00:00",
   "title": "FlaPress",
   "playlistId": "PLRTMoJ6RWDVBmx2j2eV-yJR9dRqnc_EaJ",
   "entries": [
@@ -977,6 +977,14 @@
       "url": "https://www.youtube.com/watch?v=jHM4PDyEFXw",
       "live_status": null,
       "duration": 2077,
+      "thumbnail": null
+    },
+    {
+      "id": "0k5eT6NoNQQ",
+      "title": "FÉRIAS DOS NOSSOS CRAQUES, DRIBLES DO ANO E OS NÚMEROS DO DECA NO FLAPRESS",
+      "url": "https://www.youtube.com/watch?v=0k5eT6NoNQQ",
+      "live_status": null,
+      "duration": 1264,
       "thumbnail": null
     }
   ]
