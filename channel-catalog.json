@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-09T11:16:33.738092+00:00",
+  "updatedAt": "2026-12-10T02:59:38.090845+00:00",
   "channel": "@flamengo",
   "tabs": {
     "videos": [
+      {
+        "id": "qMS7bT4uv7Y",
+        "title": "MEET THE SAMUEL LINO INSTITUTE AND ITS MISSION TO TRANSFORM THE LIVES OF HUNDREDS OF CHILDREN!",
+        "url": "https://www.youtube.com/watch?v=qMS7bT4uv7Y",
+        "live_status": null,
+        "duration": 553,
+        "thumbnail": null
+      },
       {
         "id": "0k5eT6NoNQQ",
         "title": "FÉRIAS DOS NOSSOS CRAQUES, DRIBLES DO ANO E OS NÚMEROS DO DECA NO FLAPRESS",
@@ -1029,7 +1037,7 @@
       },
       {
         "id": "DbMBLddU1I4",
-        "title": "MEMENGO IS BACK AND FULL OF RAGE! 😡😂 | MEMENGO #75",
+        "title": "O MEMENGO VOLTOU CHEIO DE ÓDIO! 😡😂 | MEMENGO #75",
         "url": "https://www.youtube.com/watch?v=DbMBLddU1I4",
         "live_status": null,
         "duration": 567,
@@ -1341,7 +1349,7 @@
       },
       {
         "id": "JEOhSpWPB-w",
-        "title": "THE FANS TOOK TO THE PITCH! FLAMENGO IN THE LIBERTADORES SEMIFINALS - MEMENGO #72",
+        "title": "THE FANS HIT THE FIELD! FLAMENGO IN THE LIBERTADORES SEMIFINALS - MEMENGO #72",
         "url": "https://www.youtube.com/watch?v=JEOhSpWPB-w",
         "live_status": null,
         "duration": 664,
@@ -4821,7 +4829,7 @@
       },
       {
         "id": "lf2J8OuZD0Q",
-        "title": "Flamengo returns to Maracanã, the main squad makes its debut in 2026, and much more on FlaPress!",
+        "title": "MENGÃO DE VOLTA AO MARACA, ESTREIA DO ELENCO PRINCIPAL EM 2026 E MUITO MAIS NO FLAPRESS!",
         "url": "https://www.youtube.com/watch?v=lf2J8OuZD0Q",
         "live_status": null,
         "duration": 1290,
@@ -6885,7 +6893,7 @@
       },
       {
         "id": "2UxGsuw52DM",
-        "title": "VANGELYS REINKE | FLAMENGO TEAM - FROM THE BASE TO THE PODIUM",
+        "title": "VANGELYS REINKE | TIME FLAMENGO - DA BASE AO PÓDIO",
         "url": "https://www.youtube.com/watch?v=2UxGsuw52DM",
         "live_status": null,
         "duration": 538,
@@ -8485,7 +8493,7 @@
       },
       {
         "id": "fe2DMT-CVmY",
-        "title": "Fluminense 1 x 2 Flamengo | Behind the Scenes of the Title | Rio Women's Cup (April 23, 2025)",
+        "title": "FLUMINENSE 1 X 2 FLAMENGO | BASTIDORES DO TÍTULO | COPA RIO FEMININA (23/04/25)",
         "url": "https://www.youtube.com/watch?v=fe2DMT-CVmY",
         "live_status": null,
         "duration": 356,
@@ -8933,7 +8941,7 @@
       },
       {
         "id": "wZEypXKM5B4",
-        "title": "DM do Flamengo atualiza informações às vésperas da decisão do Carioca",
+        "title": "Flamengo's medical department provides updates ahead of the Carioca Championship final",
         "url": "https://www.youtube.com/watch?v=wZEypXKM5B4",
         "live_status": null,
         "duration": 278,
@@ -9197,7 +9205,7 @@
       },
       {
         "id": "zy28R7LrcUU",
-        "title": "Pix.bet Challenge | Kings of the Table - Final - Zé Wellington and Thiaguinho vs. Lorran and Raya...",
+        "title": "Desafio Pix.bet | Reis da Mesa - Final - Zé Wellington e Thiaguinho X Lorran e Rayan Lucas",
         "url": "https://www.youtube.com/watch?v=zy28R7LrcUU",
         "live_status": null,
         "duration": 838,
@@ -9341,7 +9349,7 @@
       },
       {
         "id": "vr_YO0FAziE",
-        "title": "Behind the Scenes: Media Day with the Carioca Squad",
+        "title": "Making Of: Media Day com elenco do início do Carioca",
         "url": "https://www.youtube.com/watch?v=vr_YO0FAziE",
         "live_status": null,
         "duration": 304,
@@ -9421,7 +9429,7 @@
       },
       {
         "id": "fruB25AzX_A",
-        "title": "Nation's Meetup with former goalkeeper Diego",
+        "title": "Encontro da Nação com ex-goleiro Diego",
         "url": "https://www.youtube.com/watch?v=fruB25AzX_A",
         "live_status": null,
         "duration": 405,
@@ -9461,7 +9469,7 @@
       },
       {
         "id": "2kWTuNRAgeg",
-        "title": "Flamengo continues preparations for season opener with four games in the Northeast.",
+        "title": "Flamengo segue preparação para estreia na temporada com quatro jogos no Nordeste",
         "url": "https://www.youtube.com/watch?v=2kWTuNRAgeg",
         "live_status": null,
         "duration": 358,
@@ -9501,7 +9509,7 @@
       },
       {
         "id": "sVpUTDwYn80",
-        "title": "Solidary Nation - Christmas gift delivery for children of the Craques da Paz social project",
+        "title": "Nação Solidária - Entrega de presentes de Natal para crianças do projeto social Craques da Paz",
         "url": "https://www.youtube.com/watch?v=sVpUTDwYn80",
         "live_status": null,
         "duration": 413,
@@ -9621,7 +9629,7 @@
       },
       {
         "id": "sKrVDBOvnWg",
-        "title": "Luiz Eduardo Baptista inaugurated as Flamengo president",
+        "title": "Luiz Eduardo Baptista é empossado presidente do Flamengo",
         "url": "https://www.youtube.com/watch?v=sKrVDBOvnWg",
         "live_status": null,
         "duration": 379,
@@ -9629,7 +9637,7 @@
       },
       {
         "id": "GCTjdNedYoI",
-        "title": "The World Is Ours | 10 years since the first Basketball World Cup - Clip 4",
+        "title": "O Mundo É Nosso | 10 anos do primeiro Mundial de Basquete - Corte 4",
         "url": "https://www.youtube.com/watch?v=GCTjdNedYoI",
         "live_status": null,
         "duration": 631,
@@ -9669,7 +9677,7 @@
       },
       {
         "id": "b2Dk91fHW_g",
-        "title": "Deliberative Council elects new president",
+        "title": "Conselho Deliberativo elege novo presidente",
         "url": "https://www.youtube.com/watch?v=b2Dk91fHW_g",
         "live_status": null,
         "duration": 410,
@@ -9701,7 +9709,7 @@
       },
       {
         "id": "3VIxdcQQFKY",
-        "title": "Nação Meetup with Jean",
+        "title": "Encontro da Nação com Jean",
         "url": "https://www.youtube.com/watch?v=3VIxdcQQFKY",
         "live_status": null,
         "duration": 383,
@@ -9797,7 +9805,7 @@
       },
       {
         "id": "he71jPGkBVE",
-        "title": "Penúltimo treino do ano: Resenha com Varela e renovação de Evertton Araújo",
+        "title": "Penultimate training of the year: Chat with Varela and Evertton Araújo's contract renewal",
         "url": "https://www.youtube.com/watch?v=he71jPGkBVE",
         "live_status": null,
         "duration": 432,
@@ -9853,7 +9861,7 @@
       },
       {
         "id": "RqsqJyQ3nDs",
-        "title": "Indrive presents: Flamengo Adidas Cup Special - Daniel Sales",
+        "title": "Indrive apresenta: Especial Flamengo Adidas Cup - Daniel Sales",
         "url": "https://www.youtube.com/watch?v=RqsqJyQ3nDs",
         "live_status": null,
         "duration": 215,
@@ -9869,7 +9877,7 @@
       },
       {
         "id": "cB5i2DVw3es",
-        "title": "Luiz Araújo returns as Flamengo embarks on the final road trip of the year",
+        "title": "Flamengo tem a volta de Luiz Araújo e faz a última viagem do ano",
         "url": "https://www.youtube.com/watch?v=cB5i2DVw3es",
         "live_status": null,
         "duration": 609,
@@ -9885,7 +9893,7 @@
       },
       {
         "id": "QUrLzRg1DXw",
-        "title": "Olivinha documentary holds premiere at Gávea",
+        "title": "Documentário sobre Olivinha tem pré-estréia na Gávea",
         "url": "https://www.youtube.com/watch?v=QUrLzRg1DXw",
         "live_status": null,
         "duration": 871,
@@ -9989,7 +9997,7 @@
       },
       {
         "id": "JPmn6vz7-Rs",
-        "title": "Flamengo Choir Meeting",
+        "title": "Encontro de Corais do Flamengo",
         "url": "https://www.youtube.com/watch?v=JPmn6vz7-Rs",
         "live_status": null,
         "duration": 670,
@@ -10005,7 +10013,7 @@
       },
       {
         "id": "N5TnGjlnSis",
-        "title": "U-20 Women's team takes official championship photo",
+        "title": "Sub-20 Feminino faz fotografia oficial do título",
         "url": "https://www.youtube.com/watch?v=N5TnGjlnSis",
         "live_status": null,
         "duration": 444,
@@ -10253,7 +10261,7 @@
       },
       {
         "id": "Eo5ETLAVF-Q",
-        "title": "Flamengo lança campanha antirracista",
+        "title": "Flamengo launches anti-racism campaign",
         "url": "https://www.youtube.com/watch?v=Eo5ETLAVF-Q",
         "live_status": null,
         "duration": 680,
@@ -10349,7 +10357,7 @@
       },
       {
         "id": "dpYan_h1NtI",
-        "title": "Caio Cambalhota visits the Flamengo Museum",
+        "title": "Caio Cambalhota visita Museu Flamengo",
         "url": "https://www.youtube.com/watch?v=dpYan_h1NtI",
         "live_status": null,
         "duration": 212,
@@ -10381,7 +10389,7 @@
       },
       {
         "id": "7ECvrI8BCc4",
-        "title": "Valid: 80 years since the first Carioca three-peat.",
+        "title": "Valido: 80 anos do primeiro tricampeonato Carioca",
         "url": "https://www.youtube.com/watch?v=7ECvrI8BCc4",
         "live_status": null,
         "duration": 785,
@@ -10461,7 +10469,7 @@
       },
       {
         "id": "86O3b8PZkBc",
-        "title": "See everything that happened at the Flamengo Embassies meeting",
+        "title": "Veja tudo que rolou no encontro das Embaixadas Rubro-Negras",
         "url": "https://www.youtube.com/watch?v=86O3b8PZkBc",
         "live_status": null,
         "duration": 824,
@@ -10765,7 +10773,7 @@
       },
       {
         "id": "HvOOszAdOFM",
-        "title": "Behind the Scenes: U-20 Women's Carioca Final - Flamengo 0x0 Fluminense",
+        "title": "Bastidores Final do Carioca Feminino Sub-20 - Flamengo 0x0 Fluminense",
         "url": "https://www.youtube.com/watch?v=HvOOszAdOFM",
         "live_status": null,
         "duration": 767,
@@ -10853,7 +10861,7 @@
       },
       {
         "id": "R4GJJKCdM2w",
-        "title": "Norminha, a great former basketball player, visits Gávea.",
+        "title": "Norminha, grande ex-jogadora de basquete, visita a Gávea",
         "url": "https://www.youtube.com/watch?v=R4GJJKCdM2w",
         "live_status": null,
         "duration": 495,
@@ -10861,7 +10869,7 @@
       },
       {
         "id": "GeeZ5cgGYfc",
-        "title": "Flamengo wins state team judo championship",
+        "title": "Flamengo vence Estadual de Judô por equipes",
         "url": "https://www.youtube.com/watch?v=GeeZ5cgGYfc",
         "live_status": null,
         "duration": 448,
@@ -10885,7 +10893,7 @@
       },
       {
         "id": "ZHxSQk1vaN0",
-        "title": "Flamengo signs 20-year contract for Maracanã",
+        "title": "Flamengo assina contrato de 20 anos com o Maracanã",
         "url": "https://www.youtube.com/watch?v=ZHxSQk1vaN0",
         "live_status": null,
         "duration": 772,
@@ -11197,7 +11205,7 @@
       },
       {
         "id": "VzIF96dq16s",
-        "title": "FlaTV Profile with Jordan Williams (FlaBasquete)",
+        "title": "Perfil FlaTV com Jordan Williams (FlaBasquete)",
         "url": "https://www.youtube.com/watch?v=VzIF96dq16s",
         "live_status": null,
         "duration": 295,
@@ -11309,7 +11317,7 @@
       },
       {
         "id": "8jJWq2hZkHQ",
-        "title": "State Artistic Gymnastics Championship held in Gávea",
+        "title": "Estadual de Ginástica Artística é disputado na Gávea",
         "url": "https://www.youtube.com/watch?v=8jJWq2hZkHQ",
         "live_status": null,
         "duration": 477,
@@ -11421,7 +11429,7 @@
       },
       {
         "id": "mb8pfw2oefg",
-        "title": "Under-20 team celebrates Intercontinental Cup title.",
+        "title": "Sub-20 comemora o título da Copa Intercontinental",
         "url": "https://www.youtube.com/watch?v=mb8pfw2oefg",
         "live_status": null,
         "duration": 895,
@@ -11453,7 +11461,7 @@
       },
       {
         "id": "xsxDrGvnokk",
-        "title": "Behind the scenes | Flamengo 2-1 RB Bragantino",
+        "title": "Bastidores | Flamengo 2x1 RB Bragantino",
         "url": "https://www.youtube.com/watch?v=xsxDrGvnokk",
         "live_status": null,
         "duration": 1049,
@@ -11485,7 +11493,7 @@
       },
       {
         "id": "RviGIKOqrDk",
-        "title": "Behind the scenes Bolívar (1) 1x0 (2) Flamengo",
+        "title": "Bastidores Bolívar (1) 1x0 (2) Flamengo",
         "url": "https://www.youtube.com/watch?v=RviGIKOqrDk",
         "live_status": null,
         "duration": 1136,
@@ -11717,7 +11725,7 @@
       },
       {
         "id": "F6RPlWR1DJY",
-        "title": "Top 10 Goals - Obina",
+        "title": "Top 10 Gols - Obina",
         "url": "https://www.youtube.com/watch?v=F6RPlWR1DJY",
         "live_status": null,
         "duration": 515,
@@ -11821,7 +11829,7 @@
       },
       {
         "id": "xGnjSUcw6PE",
-        "title": "Flamengo wins Gasometer land auction.",
+        "title": "Flamengo arremata terreno do Gasômetro em leilão",
         "url": "https://www.youtube.com/watch?v=xGnjSUcw6PE",
         "live_status": null,
         "duration": 811,
@@ -11877,7 +11885,7 @@
       },
       {
         "id": "SRrTlLc9hk8",
-        "title": "Bruno Henrique back with the group, chat with Pedro and a special meeting: Flamengo's return to t...",
+        "title": "Bruno Henrique com o grupo, Resenha com Pedro e encontro especial: a reapresentação do Flamengo",
         "url": "https://www.youtube.com/watch?v=SRrTlLc9hk8",
         "live_status": null,
         "duration": 343,
@@ -11981,7 +11989,7 @@
       },
       {
         "id": "NwUJt-TVfAU",
-        "title": "Where Are You? | Walter Minhoca (FlaTV+) - Cut 1",
+        "title": "Cadê Você? | Walter Minhoca (FlaTV+) - Corte 1",
         "url": "https://www.youtube.com/watch?v=NwUJt-TVfAU",
         "live_status": null,
         "duration": 406,
@@ -12077,7 +12085,7 @@
       },
       {
         "id": "QUzykBXqKCs",
-        "title": "Heroes of the Nation | Episode 2: Rafaela Silva (FlaTV+) - Clip 1",
+        "title": "Heróis da Nação | Episódio 2: Rafaela Silva (FlaTV+) - Corte 1",
         "url": "https://www.youtube.com/watch?v=QUzykBXqKCs",
         "live_status": null,
         "duration": 563,
@@ -12621,7 +12629,7 @@
       },
       {
         "id": "zrwu-r7s5fg",
-        "title": "Flamengo arrives in Curitiba to a fan celebration.",
+        "title": "Flamengo chega a Curitiba com festa da torcida",
         "url": "https://www.youtube.com/watch?v=zrwu-r7s5fg",
         "live_status": null,
         "duration": 504,
@@ -12669,7 +12677,7 @@
       },
       {
         "id": "1L7IZ8JTYmU",
-        "title": "Pixbet Challenge with Isadora and Naná vs. Barraca and Diovanna (Women's Soccer)",
+        "title": "Desafio Pixbet com Isadora e Naná x Barraca e Diovanna (Futebol Feminino)",
         "url": "https://www.youtube.com/watch?v=1L7IZ8JTYmU",
         "live_status": null,
         "duration": 528,
@@ -12741,7 +12749,7 @@
       },
       {
         "id": "QDbcD9PeXAQ",
-        "title": "After Friday's training, Tite speaks with FlaTV and makes a request to the Nation",
+        "title": "Após o treino desta sexta, Tite conversa com a FlaTV e faz pedido à Nação",
         "url": "https://www.youtube.com/watch?v=QDbcD9PeXAQ",
         "live_status": null,
         "duration": 338,
@@ -12749,7 +12757,7 @@
       },
       {
         "id": "Ptdc7V6W44E",
-        "title": "Top 10 Goals | Ibson",
+        "title": "Top 10 Gols | Ibson",
         "url": "https://www.youtube.com/watch?v=Ptdc7V6W44E",
         "live_status": null,
         "duration": 435,
@@ -12877,7 +12885,7 @@
       },
       {
         "id": "mn1k3Z4fkOM",
-        "title": "Darlan, from the Brazilian Men's Volleyball Team, receives the red-and-black jersey",
+        "title": "Darlan, da Seleção Brasileira de Vôlei, recebe manto rubro-negro",
         "url": "https://www.youtube.com/watch?v=mn1k3Z4fkOM",
         "live_status": null,
         "duration": 357,
@@ -12989,7 +12997,7 @@
       },
       {
         "id": "24LI-yDc-U4",
-        "title": "Behind the Scenes | Amazonas 0-1 Flamengo",
+        "title": "Bastidores | Amazonas 0x1 Flamengo",
         "url": "https://www.youtube.com/watch?v=24LI-yDc-U4",
         "live_status": null,
         "duration": 1031,
@@ -12997,7 +13005,7 @@
       },
       {
         "id": "mv_-JeOOIkI",
-        "title": "Youth Academy Gems | Isaque (Basketball)",
+        "title": "Joias da Base | Isaque (Basquete)",
         "url": "https://www.youtube.com/watch?v=mv_-JeOOIkI",
         "live_status": null,
         "duration": 431,
@@ -13141,7 +13149,7 @@
       },
       {
         "id": "GFR9T-P3nOY",
-        "title": "Behind the scenes | Flamengo 2-0 Corinthians",
+        "title": "Bastidores | Flamengo 2x0 Corinthians",
         "url": "https://www.youtube.com/watch?v=GFR9T-P3nOY",
         "live_status": null,
         "duration": 1350,
@@ -13285,7 +13293,7 @@
       },
       {
         "id": "LrSceM8x2M4",
-        "title": "Rondinelli Special - 70 Years of the God of Grit (FlaTV+) - Clip 3",
+        "title": "Especial Rondinelli - 70 Anos do Deus da Raça (FlaTV+) - Corte 3",
         "url": "https://www.youtube.com/watch?v=LrSceM8x2M4",
         "live_status": null,
         "duration": 354,
@@ -13309,7 +13317,7 @@
       },
       {
         "id": "gYcdDzBDGMM",
-        "title": "Rondinelli Special - 70 Years of the God of Grit (FlaTV+) - Clip 1",
+        "title": "Especial Rondinelli - 70 Anos do Deus da Raça (FlaTV+) - Corte 1",
         "url": "https://www.youtube.com/watch?v=gYcdDzBDGMM",
         "live_status": null,
         "duration": 331,
@@ -13325,7 +13333,7 @@
       },
       {
         "id": "-quf5cCtFpw",
-        "title": "Embassies and Consulates of the Nation",
+        "title": "Embaixadas e Consulados da Nação",
         "url": "https://www.youtube.com/watch?v=-quf5cCtFpw",
         "live_status": null,
         "duration": 458,
@@ -13453,7 +13461,7 @@
       },
       {
         "id": "EIoDlwwLjBE",
-        "title": "Quick Game with Léo Ortiz",
+        "title": "Jogo Rápido com Léo Ortiz",
         "url": "https://www.youtube.com/watch?v=EIoDlwwLjBE",
         "live_status": null,
         "duration": 327,
@@ -13469,7 +13477,7 @@
       },
       {
         "id": "UZg3g_G4TDA",
-        "title": "Rayan Lucas, U-20 Libertadores Champion, Visits the Soccer School Where It All Began",
+        "title": "Rayan Lucas, Campeão da Libertadores Sub-20, Visita Escolinha Onde Tudo Começou",
         "url": "https://www.youtube.com/watch?v=UZg3g_G4TDA",
         "live_status": null,
         "duration": 454,
@@ -13509,7 +13517,7 @@
       },
       {
         "id": "ZVeVxgnGOIY",
-        "title": "Carlinhos is unveiled, talks about his debut, and Flamengo trains to face Atlético-GO",
+        "title": "Carlinhos é apresentado, fala sobre estreia e Flamengo treina para encarar o Atlético-GO",
         "url": "https://www.youtube.com/watch?v=ZVeVxgnGOIY",
         "live_status": null,
         "duration": 388,
@@ -13557,7 +13565,7 @@
       },
       {
         "id": "Zsi7o7OKfdk",
-        "title": "U-20 team takes commemorative photo after winning the Libertadores",
+        "title": "Sub-20 faz foto comemorativa da conquista da Libertadores",
         "url": "https://www.youtube.com/watch?v=Zsi7o7OKfdk",
         "live_status": null,
         "duration": 791,
@@ -13573,7 +13581,7 @@
       },
       {
         "id": "atE1LOEjoa0",
-        "title": "Flamengo celebrates title at closing ceremony of the Campeonato Carioca.",
+        "title": "Flamengo comemora título em festa de encerramento do Campeonato Carioca",
         "url": "https://www.youtube.com/watch?v=atE1LOEjoa0",
         "live_status": null,
         "duration": 541,
@@ -13709,7 +13717,7 @@
       },
       {
         "id": "yFzJ3JyBQ5Q",
-        "title": "It's about to begin! Flamengo trains focused on maintaining their playing style for their Liberta...",
+        "title": "Vai começar! Flamengo treina focado em manter o estilo de jogo na estreia da Libertadores",
         "url": "https://www.youtube.com/watch?v=yFzJ3JyBQ5Q",
         "live_status": null,
         "duration": 506,
@@ -13821,7 +13829,7 @@
       },
       {
         "id": "kd2b0V5ZxqI",
-        "title": "Flamengo competes in Judo Opening Tournament",
+        "title": "Flamengo participa de Torneio de Abertura de Judô",
         "url": "https://www.youtube.com/watch?v=kd2b0V5ZxqI",
         "live_status": null,
         "duration": 431,
@@ -13877,7 +13885,7 @@
       },
       {
         "id": "Bbw4pNwONrY",
-        "title": "Quick Match with Matías Viña",
+        "title": "Jogo Rápido com Matías Viña",
         "url": "https://www.youtube.com/watch?v=Bbw4pNwONrY",
         "live_status": null,
         "duration": 403,
@@ -13909,7 +13917,7 @@
       },
       {
         "id": "DCgm4TzdIEs",
-        "title": "FlaTV profile featuring Renan Torres (Judo)",
+        "title": "Perfil FlaTV com Renan Torres (Judô)",
         "url": "https://www.youtube.com/watch?v=DCgm4TzdIEs",
         "live_status": null,
         "duration": 403,
@@ -13925,7 +13933,7 @@
       },
       {
         "id": "NfjdHx9A-jU",
-        "title": "U-20 team celebrates first-ever Libertadores title with a party",
+        "title": "Sub-20 comemora Libertadores inédita com festa",
         "url": "https://www.youtube.com/watch?v=NfjdHx9A-jU",
         "live_status": null,
         "duration": 970,
@@ -13997,7 +14005,7 @@
       },
       {
         "id": "SOq-cgCez64",
-        "title": "Behind the scenes of the U-20 Libertadores Cup | Rosario Central (ARG) 1-2 Flamengo",
+        "title": "Bastidores Libertadores Sub-20 | Rosario Central (ARG) 1x2 Flamengo",
         "url": "https://www.youtube.com/watch?v=SOq-cgCez64",
         "live_status": null,
         "duration": 537,
@@ -14077,7 +14085,7 @@
       },
       {
         "id": "glv5zo9CkgU",
-        "title": "U-20 Libertadores Behind the Scenes | Sporting Cristal (PER) 1-4 Flamengo",
+        "title": "Bastidores Libertadores Sub-20 | Sporting Cristal (PER) 1x4 Flamengo",
         "url": "https://www.youtube.com/watch?v=glv5zo9CkgU",
         "live_status": null,
         "duration": 534,
@@ -14101,7 +14109,7 @@
       },
       {
         "id": "9stoqgTQthc",
-        "title": "Solidary Nation - Sustainability: reusing cooking oil",
+        "title": "Nação Solidária - Sustentabilidade: reaproveitamento do óleo de cozinha",
         "url": "https://www.youtube.com/watch?v=9stoqgTQthc",
         "live_status": null,
         "duration": 412,
@@ -14125,7 +14133,7 @@
       },
       {
         "id": "-zziHxvl37w",
-        "title": "Direct from the Training Camp (Under-20) - 2nd Edition with Iago and Carbone",
+        "title": "Direto da Concentração (Sub-20) - 2ª Edição com Iago e Carbone",
         "url": "https://www.youtube.com/watch?v=-zziHxvl37w",
         "live_status": null,
         "duration": 354,
@@ -14133,7 +14141,7 @@
       },
       {
         "id": "XbopG7BgGIA",
-        "title": "Behind the Scenes U-20 Libertadores | Flamengo 2x1 Aucas (ECU)",
+        "title": "Bastidores Libertadores Sub-20 | Flamengo 2x1 Aucas (EQU)",
         "url": "https://www.youtube.com/watch?v=XbopG7BgGIA",
         "live_status": null,
         "duration": 395,
@@ -14165,7 +14173,7 @@
       },
       {
         "id": "1TvMnaIAjWU",
-        "title": "Chat with Filipe Luís and final preparations for the U-17 team's Copa Rio debut",
+        "title": "Bate-papo com Filipe Luís e últimos ajustes do sub-17 para a estreia da Copa Rio",
         "url": "https://www.youtube.com/watch?v=1TvMnaIAjWU",
         "live_status": null,
         "duration": 956,
@@ -14221,7 +14229,7 @@
       },
       {
         "id": "Aw6FpKNq9k0",
-        "title": "Zico attends event with Youth Academy and Women's Soccer teams",
+        "title": "Zico participa de evento com Base e Futebol Feminino",
         "url": "https://www.youtube.com/watch?v=Aw6FpKNq9k0",
         "live_status": null,
         "duration": 583,
@@ -14229,7 +14237,7 @@
       },
       {
         "id": "6Z0F-5URgOU",
-        "title": "Behind the Scenes: U-20 Copa Libertadores - Defensor 0-1 Flamengo",
+        "title": "Bastidores Libertadores Sub-20 - Defensor 0x1 Flamengo",
         "url": "https://www.youtube.com/watch?v=6Z0F-5URgOU",
         "live_status": null,
         "duration": 354,
@@ -14333,7 +14341,7 @@
       },
       {
         "id": "AD49itPd4LI",
-        "title": "FlaTV Profile with Fabi Simões (Women's Soccer)",
+        "title": "Perfil FlaTV com Fabi Simões (Futebol Feminino)",
         "url": "https://www.youtube.com/watch?v=AD49itPd4LI",
         "live_status": null,
         "duration": 361,
@@ -14533,7 +14541,7 @@
       },
       {
         "id": "rDgf1XfWNKU",
-        "title": "Behind the Scenes | Flamengo 3-0 Volta Redonda",
+        "title": "Bastidores | Flamengo 3x0 Volta Redonda",
         "url": "https://www.youtube.com/watch?v=rDgf1XfWNKU",
         "live_status": null,
         "duration": 890,
@@ -14573,7 +14581,7 @@
       },
       {
         "id": "LzcT0IiITm8",
-        "title": "Behind the scenes | Flamengo 1-0 Botafogo",
+        "title": "Bastidores | Flamengo 1x0 Botafogo",
         "url": "https://www.youtube.com/watch?v=LzcT0IiITm8",
         "live_status": null,
         "duration": 1107,
@@ -14669,7 +14677,7 @@
       },
       {
         "id": "7xB3m_LBM-I",
-        "title": "Flamengo women's soccer team holds preseason in Pinheiral",
+        "title": "Futebol feminino faz pré-temporada em Pinheiral",
         "url": "https://www.youtube.com/watch?v=7xB3m_LBM-I",
         "live_status": null,
         "duration": 352,
@@ -14829,7 +14837,7 @@
       },
       {
         "id": "jPIG6KOAHbM",
-        "title": "Flamengo assembles spearfishing team",
+        "title": "Flamengo monta time de pesca submarina",
         "url": "https://www.youtube.com/watch?v=jPIG6KOAHbM",
         "live_status": null,
         "duration": 677,
@@ -14861,7 +14869,7 @@
       },
       {
         "id": "QEq6OVtfg_Y",
-        "title": "Artistic swimming team prepares for World Championships in Doha",
+        "title": "Nado artístico se prepara para Mundial em Doha",
         "url": "https://www.youtube.com/watch?v=QEq6OVtfg_Y",
         "live_status": null,
         "duration": 385,
@@ -14941,7 +14949,7 @@
       },
       {
         "id": "KpwgH7tq4Ao",
-        "title": "Solidary Nation | Recycle Nation",
+        "title": "Nação Solidária | Recicla Nação",
         "url": "https://www.youtube.com/watch?v=KpwgH7tq4Ao",
         "live_status": null,
         "duration": 415,
@@ -14965,7 +14973,7 @@
       },
       {
         "id": "sEz3i3PUbRA",
-        "title": "Flamengo hosts 3rd Women's Artistic Gymnastics Clinic",
+        "title": "Flamengo promove a 3ª Clínica de Ginástica Artística Feminina",
         "url": "https://www.youtube.com/watch?v=sEz3i3PUbRA",
         "live_status": null,
         "duration": 451,
@@ -15085,7 +15093,7 @@
       },
       {
         "id": "ThnT4QSOCZo",
-        "title": "Artistic gymnastics celebrates the end of a special year",
+        "title": "Ginástica artística comemora final de um ano especial",
         "url": "https://www.youtube.com/watch?v=ThnT4QSOCZo",
         "live_status": null,
         "duration": 683,
@@ -15101,7 +15109,7 @@
       },
       {
         "id": "GNnSu-prMKo",
-        "title": "Our U-20 team visits the Flamengo Museum",
+        "title": "Nosso sub-20 visita Museu Flamengo",
         "url": "https://www.youtube.com/watch?v=GNnSu-prMKo",
         "live_status": null,
         "duration": 515,
@@ -15141,7 +15149,7 @@
       },
       {
         "id": "uMfy78Jszh4",
-        "title": "Flamengo schools close out the year with a celebratory match",
+        "title": "Escolas Flamengo fecham o ano com jogo festivo",
         "url": "https://www.youtube.com/watch?v=uMfy78Jszh4",
         "live_status": null,
         "duration": 610,
@@ -15149,7 +15157,7 @@
       },
       {
         "id": "Qt4MadpHmy8",
-        "title": "Filipe Luís visits the Flamengo Museum",
+        "title": "Filipe Luís visita Museu Flamengo",
         "url": "https://www.youtube.com/watch?v=Qt4MadpHmy8",
         "live_status": null,
         "duration": 281,
@@ -16237,7 +16245,7 @@
       },
       {
         "id": "MPk8FazUO2Q",
-        "title": "Copa do Brasil: Flamengo intensifies training in the final stretch of preparations",
+        "title": "Copa do Brasil: Flamengo intensifica treinos na reta final de preparação",
         "url": "https://www.youtube.com/watch?v=MPk8FazUO2Q",
         "live_status": null,
         "duration": 277,
@@ -16253,7 +16261,7 @@
       },
       {
         "id": "LnQai6woxY4",
-        "title": "Women's youth soccer team holds Media Day.",
+        "title": "Futebol feminino de base faz Media Day",
         "url": "https://www.youtube.com/watch?v=LnQai6woxY4",
         "live_status": null,
         "duration": 496,
@@ -16613,7 +16621,7 @@
       },
       {
         "id": "2Y3UpIELcmI",
-        "title": "Flamengo Museum connects to tourism in the State of Rio.",
+        "title": "Museu Flamengo se conecta ao turismo do Estado do Rio",
         "url": "https://www.youtube.com/watch?v=2Y3UpIELcmI",
         "live_status": null,
         "duration": 652,
@@ -16621,7 +16629,7 @@
       },
       {
         "id": "RRNopPjWgvg",
-        "title": "39th Anniversary of Boca Maldita",
+        "title": "39 anos da Boca Maldita",
         "url": "https://www.youtube.com/watch?v=RRNopPjWgvg",
         "live_status": null,
         "duration": 962,
@@ -16645,7 +16653,7 @@
       },
       {
         "id": "Jg6dCVqvnAs",
-        "title": "Everton Ribeiro visits the museum with his family",
+        "title": "Everton Ribeiro visita Museu com a família",
         "url": "https://www.youtube.com/watch?v=Jg6dCVqvnAs",
         "live_status": null,
         "duration": 808,
@@ -16749,7 +16757,7 @@
       },
       {
         "id": "g2qa5uK6yRU",
-        "title": "Our U-16 Team Wins the Brasil Soccer Cup",
+        "title": "Nosso Sub-16 Campeão da Brasil Soccer Cup",
         "url": "https://www.youtube.com/watch?v=g2qa5uK6yRU",
         "live_status": null,
         "duration": 430,
@@ -16829,7 +16837,7 @@
       },
       {
         "id": "d6WaYoXM3Ps",
-        "title": "Conheça parte da nossa equipe de natação do FlaMaster",
+        "title": "Meet part of our FlaMaster swimming team",
         "url": "https://www.youtube.com/watch?v=d6WaYoXM3Ps",
         "live_status": null,
         "duration": 775,
@@ -16901,7 +16909,7 @@
       },
       {
         "id": "RRRV_L0qsN8",
-        "title": "Hitching a Ride with Smigol - Buchecha",
+        "title": "De Carona com Smigol - Buchecha",
         "url": "https://www.youtube.com/watch?v=RRRV_L0qsN8",
         "live_status": null,
         "duration": 1176,
@@ -17061,7 +17069,7 @@
       },
       {
         "id": "BNMg2ksiDFw",
-        "title": "Quick Fire with Victor Hugo",
+        "title": "Jogo Rápido com Victor Hugo",
         "url": "https://www.youtube.com/watch?v=BNMg2ksiDFw",
         "live_status": null,
         "duration": 345,
@@ -17461,7 +17469,7 @@
       },
       {
         "id": "waR2JsniR7U",
-        "title": "Ayrton Lucas discusses his great form and high-scoring season with Flamengo",
+        "title": "Ayrton Lucas fala sobre bom momento e temporada artilheira no Flamengo",
         "url": "https://www.youtube.com/watch?v=waR2JsniR7U",
         "live_status": null,
         "duration": 820,
@@ -17573,7 +17581,7 @@
       },
       {
         "id": "L05CTj3wzLU",
-        "title": "Flamengo wins artistic swimming championship",
+        "title": "Flamengo campeão do nado artístico",
         "url": "https://www.youtube.com/watch?v=L05CTj3wzLU",
         "live_status": null,
         "duration": 802,
@@ -17597,7 +17605,7 @@
       },
       {
         "id": "ncRZXtSaQnA",
-        "title": "Retro League launch in official stores.",
+        "title": "Lançamento Liga Retrô nas lojas oficiais",
         "url": "https://www.youtube.com/watch?v=ncRZXtSaQnA",
         "live_status": null,
         "duration": 560,
@@ -17645,7 +17653,7 @@
       },
       {
         "id": "MPvzthX9WvY",
-        "title": "Under-15 team tours Maracanã.",
+        "title": "Sub-15 faz tour no Maracanã",
         "url": "https://www.youtube.com/watch?v=MPvzthX9WvY",
         "live_status": null,
         "duration": 356,
@@ -17709,7 +17717,7 @@
       },
       {
         "id": "vb_7pxqEcMw",
-        "title": "Rubro-Negro Angels Lineup",
+        "title": "Escalação dos Anjos Rubro-Negros",
         "url": "https://www.youtube.com/watch?v=vb_7pxqEcMw",
         "live_status": null,
         "duration": 534,
@@ -17869,7 +17877,7 @@
       },
       {
         "id": "6iZONhPj6bk",
-        "title": "Behind the Scenes | Bahia 2x3 Flamengo",
+        "title": "Bastidores | Bahia 2x3 Flamengo",
         "url": "https://www.youtube.com/watch?v=6iZONhPj6bk",
         "live_status": null,
         "duration": 950,
@@ -18013,7 +18021,7 @@
       },
       {
         "id": "q6AkoMIlA60",
-        "title": "Flamengo participates in the Carioca Judo Championship",
+        "title": "Flamengo participa do Carioca de Judô",
         "url": "https://www.youtube.com/watch?v=q6AkoMIlA60",
         "live_status": null,
         "duration": 573,
@@ -18205,7 +18213,7 @@
       },
       {
         "id": "bh8tw1MRBRc",
-        "title": "PixBet Challenge - Laura Miccuci (Artistic Swimming) vs. Rafaela Silva (Judo)",
+        "title": "Desafio PixBet - Laura Miccuci (Nado Artístico) x Rafaela Silva (Judô)",
         "url": "https://www.youtube.com/watch?v=bh8tw1MRBRc",
         "live_status": null,
         "duration": 378,
@@ -18285,7 +18293,7 @@
       },
       {
         "id": "ywGAlmXGwKk",
-        "title": "Holiday training and technology that promises to speed up player recovery",
+        "title": "Feriado com treino e tecnologia que promete acelerar recuperação de jogadores",
         "url": "https://www.youtube.com/watch?v=ywGAlmXGwKk",
         "live_status": null,
         "duration": 636,
@@ -18349,7 +18357,7 @@
       },
       {
         "id": "OPbSraPO7Kw",
-        "title": "Abertura Circuito Gávea de Duplas de Tênis",
+        "title": "Gávea Tennis Doubles Circuit Opening",
         "url": "https://www.youtube.com/watch?v=OPbSraPO7Kw",
         "live_status": null,
         "duration": 657,
@@ -18613,7 +18621,7 @@
       },
       {
         "id": "-pmI433UpTs",
-        "title": "FlaTV Profile - Marcelo Gomes (Judo)",
+        "title": "Perfil FlaTV - Marcelo Gomes (Judô)",
         "url": "https://www.youtube.com/watch?v=-pmI433UpTs",
         "live_status": null,
         "duration": 543,
@@ -19109,7 +19117,7 @@
       },
       {
         "id": "BbbeSjdkDgI",
-        "title": "U-16 Media Day Behind the Scenes",
+        "title": "Making Of Media Day do Sub-16",
         "url": "https://www.youtube.com/watch?v=BbbeSjdkDgI",
         "live_status": null,
         "duration": 452,
@@ -19117,7 +19125,7 @@
       },
       {
         "id": "NLlJcCcKWwU",
-        "title": "Behind the Scenes - Botafogo 0x1 Flamengo",
+        "title": "Bastidores - Botafogo 0x1 Flamengo",
         "url": "https://www.youtube.com/watch?v=NLlJcCcKWwU",
         "live_status": null,
         "duration": 1008,
@@ -19197,7 +19205,7 @@
       },
       {
         "id": "JZrFmRExVjI",
-        "title": "FlaTV Profile - Thais Regina (Women's Soccer)",
+        "title": "Perfil FlaTV - Thais Regina (Futebol Feminino)",
         "url": "https://www.youtube.com/watch?v=JZrFmRExVjI",
         "live_status": null,
         "duration": 358,
@@ -19245,7 +19253,7 @@
       },
       {
         "id": "IaN4h181Zos",
-        "title": "Water polo team holds training session on the beach",
+        "title": "Polo aquático realiza treino na praia",
         "url": "https://www.youtube.com/watch?v=IaN4h181Zos",
         "live_status": null,
         "duration": 269,
@@ -19413,7 +19421,7 @@
       },
       {
         "id": "v6py3frOYaE",
-        "title": "FlaTV in Morocco - Morocco Bound - Saara Challenge",
+        "title": "FlaTV no Marrocos - Partiu Marrocos - Desafio da Saara",
         "url": "https://www.youtube.com/watch?v=v6py3frOYaE",
         "live_status": null,
         "duration": 519,
@@ -19453,7 +19461,7 @@
       },
       {
         "id": "ytis0awuj-s",
-        "title": "Zico holds autograph session at Gávea.",
+        "title": "Zico faz noite de autógrafos na Gávea",
         "url": "https://www.youtube.com/watch?v=ytis0awuj-s",
         "live_status": null,
         "duration": 699,
@@ -20309,7 +20317,7 @@
       },
       {
         "id": "xsDufiFqhmI",
-        "title": "Flatrospective 2022 - Episode 2",
+        "title": "Flatrospectiva 2022 - Episódio 2",
         "url": "https://www.youtube.com/watch?v=xsDufiFqhmI",
         "live_status": null,
         "duration": 2348,
@@ -20989,7 +20997,7 @@
       },
       {
         "id": "6X8bezC05QQ",
-        "title": "Embassies Host Traditional End-of-Year Party at Gávea",
+        "title": "Embaixadas Fazem Tradicional Festa de Final de Ano na Gávea",
         "url": "https://www.youtube.com/watch?v=6X8bezC05QQ",
         "live_status": null,
         "duration": 767,
@@ -21109,7 +21117,7 @@
       },
       {
         "id": "tyKS_AMdSo0",
-        "title": "Making Of - Women's Adult Volleyball Media Day",
+        "title": "Making Of - Media Day do Vôlei Feminino Adulto",
         "url": "https://www.youtube.com/watch?v=tyKS_AMdSo0",
         "live_status": null,
         "duration": 639,
@@ -21181,7 +21189,7 @@
       },
       {
         "id": "i7Ay9kcfFZM",
-        "title": "Behind the Scenes | Flamengo 3-2 Santos",
+        "title": "Bastidores | Flamengo 3x2 Santos",
         "url": "https://www.youtube.com/watch?v=i7Ay9kcfFZM",
         "live_status": null,
         "duration": 936,
@@ -21237,7 +21245,7 @@
       },
       {
         "id": "fWXgwdRmiJs",
-        "title": "Behind the Scenes | América-MG 1-2 Flamengo",
+        "title": "Bastidores | América-MG 1x2 Flamengo",
         "url": "https://www.youtube.com/watch?v=fWXgwdRmiJs",
         "live_status": null,
         "duration": 630,
@@ -21333,7 +21341,7 @@
       },
       {
         "id": "YfRVGUvll44",
-        "title": "Rowing medalists talk to FlaTV",
+        "title": "Medalhistas do Remo conversam com a FlaTV",
         "url": "https://www.youtube.com/watch?v=YfRVGUvll44",
         "live_status": null,
         "duration": 520,
@@ -21429,7 +21437,7 @@
       },
       {
         "id": "48MYPSlOdR0",
-        "title": "Behind the Scenes | Flamengo 1x0 Atlético Mineiro",
+        "title": "Bastidores | Flamengo 1x0 Atlético Mineiro",
         "url": "https://www.youtube.com/watch?v=48MYPSlOdR0",
         "live_status": null,
         "duration": 806,
@@ -21525,7 +21533,7 @@
       },
       {
         "id": "eHPhnVKFGPA",
-        "title": "Behind the Scenes | Corinthians 0x0 Flamengo",
+        "title": "Bastidores | Corinthians 0x0 Flamengo",
         "url": "https://www.youtube.com/watch?v=eHPhnVKFGPA",
         "live_status": null,
         "duration": 525,
@@ -21541,7 +21549,7 @@
       },
       {
         "id": "nH8lZRYWD6E",
-        "title": "Highlights 3 - Charanga 80th Anniversary Special",
+        "title": "Cortes 3 - Especial Charanga 80 Anos",
         "url": "https://www.youtube.com/watch?v=nH8lZRYWD6E",
         "live_status": null,
         "duration": 526,
@@ -21589,7 +21597,7 @@
       },
       {
         "id": "HU_T2jZIYJc",
-        "title": "Clips - Charanga 80th Anniversary Special",
+        "title": "Cortes - Especial Charanga 80 Anos",
         "url": "https://www.youtube.com/watch?v=HU_T2jZIYJc",
         "live_status": null,
         "duration": 529,
@@ -21677,7 +21685,7 @@
       },
       {
         "id": "8eaTaTA968I",
-        "title": "Behind the Scenes | Cuiabá 1 vs. 2 Flamengo",
+        "title": "Bastidores | Cuiabá 1 x 2 Flamengo",
         "url": "https://www.youtube.com/watch?v=8eaTaTA968I",
         "live_status": null,
         "duration": 662,
@@ -21877,7 +21885,7 @@
       },
       {
         "id": "AwZtpbYISBw",
-        "title": "Fla Tennis kicks off new circuit in Gávea",
+        "title": "Fla Tênis abre novo circuito na Gávea",
         "url": "https://www.youtube.com/watch?v=AwZtpbYISBw",
         "live_status": null,
         "duration": 634,
@@ -22045,7 +22053,7 @@
       },
       {
         "id": "CGG1TnLon1A",
-        "title": "Our U-15s visit the Maraca!",
+        "title": "Nosso sub-15 visita o Maraca!",
         "url": "https://www.youtube.com/watch?v=CGG1TnLon1A",
         "live_status": null,
         "duration": 627,
@@ -22221,7 +22229,7 @@
       },
       {
         "id": "zg3PPVgHig8",
-        "title": "Highlights 2 - Flamengo Beyond Sport - The story of the girl Gabi",
+        "title": "Cortes 2 - Flamengo Além do Esporte - A história da menina Gabi",
         "url": "https://www.youtube.com/watch?v=zg3PPVgHig8",
         "live_status": null,
         "duration": 374,
@@ -22381,7 +22389,7 @@
       },
       {
         "id": "gpMLvgVvDaY",
-        "title": "Flamengo wins the Brazilian Button Soccer Championship",
+        "title": "Flamengo campeão brasileiro de futebol de botão",
         "url": "https://www.youtube.com/watch?v=gpMLvgVvDaY",
         "live_status": null,
         "duration": 620,
@@ -22581,7 +22589,7 @@
       },
       {
         "id": "Ku5MW7ftvew",
-        "title": "“Win, Win, Win” Highlights. Original FlaTV production about the 2019/20 FlaBasquete season",
+        "title": "Cortes “Vencer, Vencer, Vencer”. Produção Original FlaTV sobre a temporada 2019/20 do FlaBasquete",
         "url": "https://www.youtube.com/watch?v=Ku5MW7ftvew",
         "live_status": null,
         "duration": 528,
@@ -22701,7 +22709,7 @@
       },
       {
         "id": "o0D7gfKo8b8",
-        "title": "Behind the Scenes | Botafogo 0-1 Flamengo",
+        "title": "Bastidores | Botafogo 0 x 1 Flamengo",
         "url": "https://www.youtube.com/watch?v=o0D7gfKo8b8",
         "live_status": null,
         "duration": 598,
@@ -22765,7 +22773,7 @@
       },
       {
         "id": "yJJZofcproE",
-        "title": "Behind the Scenes | São Paulo 1 vs. 3 Flamengo",
+        "title": "Bastidores | São Paulo 1 x 3 Flamengo",
         "url": "https://www.youtube.com/watch?v=yJJZofcproE",
         "live_status": null,
         "duration": 662,
@@ -22837,7 +22845,7 @@
       },
       {
         "id": "BuzqugjjThU",
-        "title": "Flamengo Beyond Sports Clips - João and the Hidden Jersey Surprise",
+        "title": "Cortes Flamengo Além do Esporte - João e a Surpresa do Manto Escondido",
         "url": "https://www.youtube.com/watch?v=BuzqugjjThU",
         "live_status": null,
         "duration": 303,
@@ -22869,7 +22877,7 @@
       },
       {
         "id": "OhgTDsksNTk",
-        "title": "Highlights 3 - Fla Press with Tino Marcos",
+        "title": "Cortes 3 - Fla Press com Tino Marcos",
         "url": "https://www.youtube.com/watch?v=OhgTDsksNTk",
         "live_status": null,
         "duration": 721,
@@ -22893,7 +22901,7 @@
       },
       {
         "id": "XGMcwdamnsg",
-        "title": "Clips 3 - Riding with Smigol - Monique and Michelle (volleyball)",
+        "title": "Cortes 3 - De Carona com Smigol - Monique e Michelle (vôlei)",
         "url": "https://www.youtube.com/watch?v=XGMcwdamnsg",
         "live_status": null,
         "duration": 308,
@@ -22981,7 +22989,7 @@
       },
       {
         "id": "c_vipEUXFjg",
-        "title": "FlaTV Profile with Celso Rezende (Soccer Physical Trainer)",
+        "title": "Perfil FlaTV com Celso Rezende (Preparador Físico do Futebol)",
         "url": "https://www.youtube.com/watch?v=c_vipEUXFjg",
         "live_status": null,
         "duration": 612,
@@ -23005,7 +23013,7 @@
       },
       {
         "id": "unb4h2jtBvg",
-        "title": "Youth Academy Gems with Shaiane Ucker (U-23 Rowing)",
+        "title": "Joias da Base com Shaiane Ucker (Remo Sub-23)",
         "url": "https://www.youtube.com/watch?v=unb4h2jtBvg",
         "live_status": null,
         "duration": 437,
@@ -23149,7 +23157,7 @@
       },
       {
         "id": "HcvD313e7Xg",
-        "title": "Highlights - Chat with the Star featuring Léo Pereira",
+        "title": "Cortes - Resenha do Craque com Léo Pereira",
         "url": "https://www.youtube.com/watch?v=HcvD313e7Xg",
         "live_status": null,
         "duration": 590,
@@ -23165,7 +23173,7 @@
       },
       {
         "id": "f9sEYhEIP7I",
-        "title": "FlaTV Profile - Pedro Sotero (Professional Football Assistant Coach)",
+        "title": "Perfil FlaTV - Pedro Sotero (auxiliar técnico do futebol profissional)",
         "url": "https://www.youtube.com/watch?v=f9sEYhEIP7I",
         "live_status": null,
         "duration": 742,
@@ -23269,7 +23277,7 @@
       },
       {
         "id": "91TzID9soLE",
-        "title": "Behind the Scenes | São Paulo 0 x 2 Flamengo",
+        "title": "Bastidores | São Paulo 0 x 2 Flamengo",
         "url": "https://www.youtube.com/watch?v=91TzID9soLE",
         "live_status": null,
         "duration": 451,
@@ -23525,7 +23533,7 @@
       },
       {
         "id": "ECATYvwcs94",
-        "title": "Behind the scenes - Avaí 1 x 2 Flamengo",
+        "title": "Bastidores - Avaí 1 x 2 Flamengo",
         "url": "https://www.youtube.com/watch?v=ECATYvwcs94",
         "live_status": null,
         "duration": 752,
@@ -23629,7 +23637,7 @@
       },
       {
         "id": "r14vH4RFoMw",
-        "title": "Women's Soccer Practice on the beach",
+        "title": "Treino do Futebol Feminino na praia",
         "url": "https://www.youtube.com/watch?v=r14vH4RFoMw",
         "live_status": null,
         "duration": 583,
@@ -23741,7 +23749,7 @@
       },
       {
         "id": "KCUgUNYTdww",
-        "title": "Cortes: The Conquest of the Penta - 30 Years",
+        "title": "Cortes A Conquista do Penta - 30 Anos",
         "url": "https://www.youtube.com/watch?v=KCUgUNYTdww",
         "live_status": null,
         "duration": 660,
@@ -23877,7 +23885,7 @@
       },
       {
         "id": "qv1p3TNwg60",
-        "title": "Obrigado, Willian Arão! | Cortes FlaTV+",
+        "title": "Thank you, Willian Arão! | FlaTV+ Clips",
         "url": "https://www.youtube.com/watch?v=qv1p3TNwg60",
         "live_status": null,
         "duration": 211,
@@ -23917,7 +23925,7 @@
       },
       {
         "id": "1jWyr43ATf4",
-        "title": "Youth Academy Gems with Wesley",
+        "title": "Joias da Base com Wesley",
         "url": "https://www.youtube.com/watch?v=1jWyr43ATf4",
         "live_status": null,
         "duration": 602,
@@ -23965,7 +23973,7 @@
       },
       {
         "id": "joZRGf0IqKQ",
-        "title": "Flamiguinhos It’s Possible",
+        "title": "Flamiguinhos É Possível",
         "url": "https://www.youtube.com/watch?v=joZRGf0IqKQ",
         "live_status": null,
         "duration": 1070,
@@ -23989,7 +23997,7 @@
       },
       {
         "id": "oUBFYmDW9Z0",
-        "title": "Flamengo Open Doors - Talk by Diego Ribas",
+        "title": "Flamengo de Portas Abertas - Palestra de Diego Ribas",
         "url": "https://www.youtube.com/watch?v=oUBFYmDW9Z0",
         "live_status": null,
         "duration": 730,
@@ -24109,7 +24117,7 @@
       },
       {
         "id": "AxppSWZLRuw",
-        "title": "Quick Game with Diego",
+        "title": "Jogo Rápido com Diego",
         "url": "https://www.youtube.com/watch?v=AxppSWZLRuw",
         "live_status": null,
         "duration": 647,
@@ -24373,7 +24381,7 @@
       },
       {
         "id": "NUzBAjM3OFA",
-        "title": "\"I've never cried that much\" - Leandro Ávila on the first Carioca three-peat - \"Flala, Vegeta!\" C...",
+        "title": "\"Eu nunca chorei tanto\" - Leandro Ávila sobre primeiro tri carioca - \"Flala, Vegeta!\" Cortes",
         "url": "https://www.youtube.com/watch?v=NUzBAjM3OFA",
         "live_status": null,
         "duration": 511,
@@ -24461,7 +24469,7 @@
       },
       {
         "id": "C_QUdXijsi8",
-        "title": "FLAMENGO TRAINING - Squad prepares for clash against Atlético-MG",
+        "title": "TREINO FLAMENGO - Elenco se prepara para confronto contra o Atlético-MG",
         "url": "https://www.youtube.com/watch?v=C_QUdXijsi8",
         "live_status": null,
         "duration": 258,
@@ -24485,7 +24493,7 @@
       },
       {
         "id": "SpfTg2LYMMY",
-        "title": "\"I couldn't even jump to celebrate a goal\" - Zico talks about playing after an injury on Flala, V...",
+        "title": "\"Até pra comemorar gol eu não podia saltar\" -Zico fala sobre jogar após lesão no Flala,Vegeta Cortes",
         "url": "https://www.youtube.com/watch?v=SpfTg2LYMMY",
         "live_status": null,
         "duration": 537,
@@ -24501,7 +24509,7 @@
       },
       {
         "id": "goOLdD6BBX4",
-        "title": "Flamengo 2-0 Cuiabá Behind the Scenes",
+        "title": "Bastidores Flamengo 2 x 0 Cuiabá",
         "url": "https://www.youtube.com/watch?v=goOLdD6BBX4",
         "live_status": null,
         "duration": 577,
@@ -24669,7 +24677,7 @@
       },
       {
         "id": "JpRi15nwSEU",
-        "title": "Flamengo defender Fernando on the Copa do Brasil final against Vasco - Flala Vegeta Cortes",
+        "title": "Zagueiro Fernando do Flamengo sobre a decisão da Copa do Brasil contra o Vasco - Flala Vegeta Cortes",
         "url": "https://www.youtube.com/watch?v=JpRi15nwSEU",
         "live_status": null,
         "duration": 261,
@@ -24733,7 +24741,7 @@
       },
       {
         "id": "94wl9aXYEMc",
-        "title": "Behind the Scenes - Fluminense 1 vs. 2 Flamengo",
+        "title": "Bastidores - Fluminense 1 x 2 Flamengo",
         "url": "https://www.youtube.com/watch?v=94wl9aXYEMc",
         "live_status": null,
         "duration": 747,
@@ -24805,7 +24813,7 @@
       },
       {
         "id": "DPoRobZxWKc",
-        "title": "Behind the Scenes - Flamengo 2-1 Sporting",
+        "title": "Bastidores - Flamengo 2x1 Sporting",
         "url": "https://www.youtube.com/watch?v=DPoRobZxWKc",
         "live_status": null,
         "duration": 494,
@@ -24917,7 +24925,7 @@
       },
       {
         "id": "UKVBGvhuWdM",
-        "title": "Riding Along with Smigol - Lucas Top",
+        "title": "De Carona com Smigol - Lucas Top",
         "url": "https://www.youtube.com/watch?v=UKVBGvhuWdM",
         "live_status": null,
         "duration": 467,
@@ -24941,7 +24949,7 @@
       },
       {
         "id": "u0GsrXM1CdM",
-        "title": "Behind the Scenes - Flamengo 3-0 Universidad Católica",
+        "title": "Bastidores - Flamengo 3x0 Universidad Católica",
         "url": "https://www.youtube.com/watch?v=u0GsrXM1CdM",
         "live_status": null,
         "duration": 624,
@@ -24981,7 +24989,7 @@
       },
       {
         "id": "HVQg0opfuHU",
-        "title": "Last artistic gymnastics practice before the Troféu Brasil",
+        "title": "Último treino dos atletas da ginástica artística antes do Troféu Brasil",
         "url": "https://www.youtube.com/watch?v=HVQg0opfuHU",
         "live_status": null,
         "duration": 361,
@@ -24997,7 +25005,7 @@
       },
       {
         "id": "vCPcsiOtGHg",
-        "title": "\"The weight of the Copa do Brasil was different in 2006\" - Renato Abreu on Flala, Vegeta! Clips",
+        "title": "\"O peso da Copa do Brasil era outro em 2006\" - Renato Abreu no Flala, Vegeta! Cortes",
         "url": "https://www.youtube.com/watch?v=vCPcsiOtGHg",
         "live_status": null,
         "duration": 622,
@@ -25021,7 +25029,7 @@
       },
       {
         "id": "bQwnMqAP9sE",
-        "title": "Indigenous school visits the Gávea headquarters",
+        "title": "Escola Indígena faz visita à sede da Gávea",
         "url": "https://www.youtube.com/watch?v=bQwnMqAP9sE",
         "live_status": null,
         "duration": 748,
@@ -25045,7 +25053,7 @@
       },
       {
         "id": "w7K7QjloVzg",
-        "title": "Behind the Scenes - Flamengo 2-0 Altos-PI",
+        "title": "Bastidores - Flamengo 2x0 Altos-PI",
         "url": "https://www.youtube.com/watch?v=w7K7QjloVzg",
         "live_status": null,
         "duration": 760,
@@ -25109,7 +25117,7 @@
       },
       {
         "id": "d9JLBkloAMQ",
-        "title": "The History of the Busts Honoring World Champions - Fala Vegeta with Sandro Rilho and Marinho",
+        "title": "\"A história dos bustos em homenagem aos campeões mundiais\"- Flala Vegeta com Sandro Rilho e Marinho",
         "url": "https://www.youtube.com/watch?v=d9JLBkloAMQ",
         "live_status": null,
         "duration": 739,
@@ -25149,7 +25157,7 @@
       },
       {
         "id": "p0mBDe5-EYI",
-        "title": "\"IT WAS TERRIFYING\" - Arthur Picoli on not being able to watch Flamengo while on BBB - Flala Vege...",
+        "title": "\"FOI ATERRORIZANTE\" - Arthur Picoli sobre não assistir ao Flamengo no BBB - Flala Vegeta Cortes",
         "url": "https://www.youtube.com/watch?v=p0mBDe5-EYI",
         "live_status": null,
         "duration": 363,
@@ -25221,7 +25229,7 @@
       },
       {
         "id": "sCV3u-ZVPbo",
-        "title": "Remo wraps up preparation for the Brazilian Championship",
+        "title": "Remo encerra preparação para o Brasileiro",
         "url": "https://www.youtube.com/watch?v=sCV3u-ZVPbo",
         "live_status": null,
         "duration": 359,
@@ -25269,7 +25277,7 @@
       },
       {
         "id": "shAXM0KJkAQ",
-        "title": "U-20 Women's Soccer wraps up preparation for the category's first Brazilian Championship",
+        "title": "Futebol Feminino Sub-20 encerra preparação para o primeiro Brasileiro da categoria",
         "url": "https://www.youtube.com/watch?v=shAXM0KJkAQ",
         "live_status": null,
         "duration": 704,
@@ -25317,7 +25325,7 @@
       },
       {
         "id": "bfTjocNJYKQ",
-        "title": "Behind the Scenes | UDC 2-3 Flamengo",
+        "title": "Bastidores | UDC 2x3 Flamengo",
         "url": "https://www.youtube.com/watch?v=bfTjocNJYKQ",
         "live_status": null,
         "duration": 619,
@@ -25389,7 +25397,7 @@
       },
       {
         "id": "DOX-ivxJ0z0",
-        "title": "Jogo Rápido com Marinho",
+        "title": "Quick Fire Round with Marinho",
         "url": "https://www.youtube.com/watch?v=DOX-ivxJ0z0",
         "live_status": null,
         "duration": 653,
@@ -25445,7 +25453,7 @@
       },
       {
         "id": "4V4lSTTu0Kk",
-        "title": "João Ramalho tells the story of Zopilote - Flala, Vegeta! Clips",
+        "title": "João Ramalho conta a história do Zopilote - Cortes Flala, Vegeta!",
         "url": "https://www.youtube.com/watch?v=4V4lSTTu0Kk",
         "live_status": null,
         "duration": 673,
@@ -25485,7 +25493,7 @@
       },
       {
         "id": "ymC2I5ASGSM",
-        "title": "\"Bruno Henrique is the best human being in this world\" - Flala Vegeta cuts with Zopilote",
+        "title": "\"O Bruno Henrique é o melhor ser humano de pessoa desse mundo\" - Flala Vegeta cortes com Zopilote",
         "url": "https://www.youtube.com/watch?v=ymC2I5ASGSM",
         "live_status": null,
         "duration": 350,
@@ -25517,7 +25525,7 @@
       },
       {
         "id": "XFgpN14kkik",
-        "title": "Solidary Nation – Goal Tree Project",
+        "title": "Nação Solidária – Projeto Pé de Gol",
         "url": "https://www.youtube.com/watch?v=XFgpN14kkik",
         "live_status": null,
         "duration": 503,
@@ -25525,7 +25533,7 @@
       },
       {
         "id": "m0L78jqU240",
-        "title": "Flamengo Beyond the Sport - Fan travels to Lima but doesn't get to see the match in the stadium",
+        "title": "Flamengo Além do Esporte - Torcedor vai a Lima, mas não assiste jogo no estádio",
         "url": "https://www.youtube.com/watch?v=m0L78jqU240",
         "live_status": null,
         "duration": 1039,
@@ -25541,7 +25549,7 @@
       },
       {
         "id": "XSZ9NvNfdJ4",
-        "title": "\"The nickname 'Vini Malvadeza' was the one that really stuck\" - Flala Vegeta Cortes with Zopilote",
+        "title": "\"O apelido Vini Malvadeza foi o que mais pegou\" - Flala Vegeta Cortes com Zopilote",
         "url": "https://www.youtube.com/watch?v=XSZ9NvNfdJ4",
         "live_status": null,
         "duration": 386,
@@ -25605,7 +25613,7 @@
       },
       {
         "id": "D5nyPNiTJuI",
-        "title": "\"When Zico left, we were left widowed\" - Leandro on Flala Vegeta Cortes",
+        "title": "\"Quando o Zico saiu nós ficamos viúvos\" - Leandro no Flala Vegeta Cortes",
         "url": "https://www.youtube.com/watch?v=D5nyPNiTJuI",
         "live_status": null,
         "duration": 649,
@@ -25613,7 +25621,7 @@
       },
       {
         "id": "s1-644B8_Ow",
-        "title": "Behind the Scenes | Flamengo 3-1 Talleres",
+        "title": "Bastidores | Flamengo 3x1 Talleres",
         "url": "https://www.youtube.com/watch?v=s1-644B8_Ow",
         "live_status": null,
         "duration": 903,
@@ -25661,7 +25669,7 @@
       },
       {
         "id": "mCCx2GwGHDY",
-        "title": "\"Flamengo Is Everything\" - Leandro on Flala Vegeta Cortes",
+        "title": "\"Flamengo é Tudo\" - Leandro no Flala Vegeta Cortes",
         "url": "https://www.youtube.com/watch?v=mCCx2GwGHDY",
         "live_status": null,
         "duration": 478,
@@ -25765,7 +25773,7 @@
       },
       {
         "id": "YWXlnw00w4M",
-        "title": "A Media Day full of art.",
+        "title": "Um Media Day repleto de arte",
         "url": "https://www.youtube.com/watch?v=YWXlnw00w4M",
         "live_status": null,
         "duration": 502,
@@ -25805,7 +25813,7 @@
       },
       {
         "id": "iXVchHQ4BrI",
-        "title": "Quick Game with Wesley",
+        "title": "Jogo Rápido com Wesley",
         "url": "https://www.youtube.com/watch?v=iXVchHQ4BrI",
         "live_status": null,
         "duration": 335,
@@ -25821,7 +25829,7 @@
       },
       {
         "id": "o8PUfEeSBKk",
-        "title": "Flamengo Beyond the Sport with Dona Lelê",
+        "title": "Flamengo Além do Esporte com Dona Lelê",
         "url": "https://www.youtube.com/watch?v=o8PUfEeSBKk",
         "live_status": null,
         "duration": 824,
@@ -25869,7 +25877,7 @@
       },
       {
         "id": "YIE5kh0S5WE",
-        "title": "Let's go, Fla! Diego and Bruna Ribas",
+        "title": "Partiu Fla! Diego e Bruna Ribas",
         "url": "https://www.youtube.com/watch?v=YIE5kh0S5WE",
         "live_status": null,
         "duration": 1353,
@@ -25893,7 +25901,7 @@
       },
       {
         "id": "bdO7xENBv6E",
-        "title": "\"Not on my watch!\" - Juan Maldonado on his argument with Maicosuel on Flala Vegeta Cortes",
+        "title": "\"Aqui não!\" - Juan Maldonado sobre  discussão com Maicosuel no Flala Vegeta Cortes",
         "url": "https://www.youtube.com/watch?v=bdO7xENBv6E",
         "live_status": null,
         "duration": 758,
@@ -25949,7 +25957,7 @@
       },
       {
         "id": "FohC96uLyFc",
-        "title": "Mengão's U-20s kill it at Media Day",
+        "title": "Sub-20 do Mengão manda bem no Media Day",
         "url": "https://www.youtube.com/watch?v=FohC96uLyFc",
         "live_status": null,
         "duration": 717,
@@ -25973,7 +25981,7 @@
       },
       {
         "id": "DrfwiDz7iz0",
-        "title": "Flamengo Beyond Sports with Renan and the Arrasca jersey",
+        "title": "Flamengo Além do Esporte com Renan e a camisa do Arrasca",
         "url": "https://www.youtube.com/watch?v=DrfwiDz7iz0",
         "live_status": null,
         "duration": 897,
@@ -26077,7 +26085,7 @@
       },
       {
         "id": "6oGe7GNqbcQ",
-        "title": "Behind the Scenes - Vasco 0-1 Flamengo",
+        "title": "Bastidores Bastidores - Vasco 0x1 Flamengo",
         "url": "https://www.youtube.com/watch?v=6oGe7GNqbcQ",
         "live_status": null,
         "duration": 815,
@@ -26269,7 +26277,7 @@
       },
       {
         "id": "62wZBR5nGFs",
-        "title": "Quick Fire with Maria Alves",
+        "title": "Jogo Rápido com Maria Alves",
         "url": "https://www.youtube.com/watch?v=62wZBR5nGFs",
         "live_status": null,
         "duration": 486,
@@ -26309,7 +26317,7 @@
       },
       {
         "id": "bJaI6AbNgoo",
-        "title": "Behind the Scenes: Flamengo 2-1 Vasco",
+        "title": "Bastidores Flamengo 2 x 1 Vasco",
         "url": "https://www.youtube.com/watch?v=bJaI6AbNgoo",
         "live_status": null,
         "duration": 791,
@@ -26373,7 +26381,7 @@
       },
       {
         "id": "isS15x4w4Fk",
-        "title": "FlaTV Profile: Matheus Gonçalves",
+        "title": "Perfil FlaTv com Matheus Gonçalves",
         "url": "https://www.youtube.com/watch?v=isS15x4w4Fk",
         "live_status": null,
         "duration": 501,
@@ -26429,7 +26437,7 @@
       },
       {
         "id": "7JHK5IJT6AY",
-        "title": "O dia que o Flamengo de Sávio \"destruiu\" o Real Madrid - Flala Vegeta Cortes com Sávio",
+        "title": "The day Sávio's Flamengo \"destroyed\" Real Madrid - Flala Vegeta Clips with Sávio",
         "url": "https://www.youtube.com/watch?v=7JHK5IJT6AY",
         "live_status": null,
         "duration": 297,
@@ -26717,7 +26725,7 @@
       },
       {
         "id": "aIsRJHHSjyw",
-        "title": "Behind the Scenes - Madureira 1-2 Flamengo",
+        "title": "Bastidores - Madureira 1x2 Flamengo",
         "url": "https://www.youtube.com/watch?v=aIsRJHHSjyw",
         "live_status": null,
         "duration": 693,
@@ -26797,7 +26805,7 @@
       },
       {
         "id": "6JEiJJzKmXk",
-        "title": "Behind the scenes - Flamengo 94x71 Lakeland Magic",
+        "title": "Bastidores - Flamengo 94x71 Lakeland Magic",
         "url": "https://www.youtube.com/watch?v=6JEiJJzKmXk",
         "live_status": null,
         "duration": 1195,
@@ -26957,7 +26965,7 @@
       },
       {
         "id": "E9IK8_FS6qU",
-        "title": "U-20 Women's Soccer Team Kickoff for 2022",
+        "title": "Reapresentação do futebol feminino Sub-20 para 2022",
         "url": "https://www.youtube.com/watch?v=E9IK8_FS6qU",
         "live_status": null,
         "duration": 368,
@@ -26981,7 +26989,7 @@
       },
       {
         "id": "frK64q96HiA",
-        "title": "\"I think it's one of the greatest teams in Flamengo's history\" - Zinho on the '87 team on Flala V...",
+        "title": "\"Eu acho que é um dos grandes times da história do Flamengo\" - Zinho sobre 87 no Flala Vegeta Cortes",
         "url": "https://www.youtube.com/watch?v=frK64q96HiA",
         "live_status": null,
         "duration": 596,
@@ -27037,7 +27045,7 @@
       },
       {
         "id": "GxB7i-eLU7w",
-        "title": "\"I can't believe I'm naked in the shower with Zico\" - Flala Vegeta Clips with Paulinho Gogó",
+        "title": "\"Eu não acredito que to pelado com o Zico tomando banho\" - Flala Vegeta Cortes com Paulinho Gogó",
         "url": "https://www.youtube.com/watch?v=GxB7i-eLU7w",
         "live_status": null,
         "duration": 650,
@@ -27125,7 +27133,7 @@
       },
       {
         "id": "_0TAkdNyU-c",
-        "title": "FlaTV Profile: Monalisa",
+        "title": "Perfil FlaTv com Monalisa",
         "url": "https://www.youtube.com/watch?v=_0TAkdNyU-c",
         "live_status": null,
         "duration": 448,
@@ -27141,7 +27149,7 @@
       },
       {
         "id": "P96vq2YYKE0",
-        "title": "Behind the scenes - Flamengo 2-1 Portuguesa",
+        "title": "Bastidores - Flamengo 2x1 Portuguesa",
         "url": "https://www.youtube.com/watch?v=P96vq2YYKE0",
         "live_status": null,
         "duration": 976,
@@ -27205,7 +27213,7 @@
       },
       {
         "id": "L-b6FnMTkKU",
-        "title": "Quick Chat with Kika Brandino",
+        "title": "Jogo Rápido com Kika Brandino",
         "url": "https://www.youtube.com/watch?v=L-b6FnMTkKU",
         "live_status": null,
         "duration": 428,
@@ -27285,7 +27293,7 @@
       },
       {
         "id": "YGiZgVsA6l8",
-        "title": "Quick Fire Round with Ingrid",
+        "title": "Jogo Rápido com Ingrid",
         "url": "https://www.youtube.com/watch?v=YGiZgVsA6l8",
         "live_status": null,
         "duration": 375,
@@ -27341,7 +27349,7 @@
       },
       {
         "id": "eJwnZCt5nO8",
-        "title": "Autograph session with Zico",
+        "title": "Tarde de autógrafos com Zico",
         "url": "https://www.youtube.com/watch?v=eJwnZCt5nO8",
         "live_status": null,
         "duration": 476,
@@ -27437,7 +27445,7 @@
       },
       {
         "id": "yCYQszisg48",
-        "title": "Ana Luísa visits the artistic gymnastics Sports School",
+        "title": "Ana Luísa conhece Escola de Esportes da ginástica artística",
         "url": "https://www.youtube.com/watch?v=yCYQszisg48",
         "live_status": null,
         "duration": 794,
@@ -27509,7 +27517,7 @@
       },
       {
         "id": "lf-Cpk-FseY",
-        "title": "Flamengo Fut7 2022 Team Presentation",
+        "title": "Apresentação do Flamengo Fut7 para 2022",
         "url": "https://www.youtube.com/watch?v=lf-Cpk-FseY",
         "live_status": null,
         "duration": 308,
@@ -27581,7 +27589,7 @@
       },
       {
         "id": "WR908bY3dNQ",
-        "title": "First on-field training for women's soccer",
+        "title": "Primeiro treino de campo do futebol feminino",
         "url": "https://www.youtube.com/watch?v=WR908bY3dNQ",
         "live_status": null,
         "duration": 306,
@@ -27637,7 +27645,7 @@
       },
       {
         "id": "XxHKIn_qExs",
-        "title": "Women's Soccer Team Returns to Practice",
+        "title": "Reapresentação do Futebol Feminino",
         "url": "https://www.youtube.com/watch?v=XxHKIn_qExs",
         "live_status": null,
         "duration": 459,
@@ -27781,7 +27789,7 @@
       },
       {
         "id": "XF9EL1P7I7U",
-        "title": "Pratique Flamengo! com Arthur Picoli no Remo",
+        "title": "Practice Flamengo! with Arthur Picoli at Remo.",
         "url": "https://www.youtube.com/watch?v=XF9EL1P7I7U",
         "live_status": null,
         "duration": 1169,
@@ -27893,7 +27901,7 @@
       },
       {
         "id": "FLg83pZyBIk",
-        "title": "Volleyball legend Fabi honored during Sesc RJ Flamengo victory",
+        "title": "Fabi do vôlei recebe homenagem em vitória do Sesc RJ Flamengo",
         "url": "https://www.youtube.com/watch?v=FLg83pZyBIk",
         "live_status": null,
         "duration": 393,
@@ -27901,7 +27909,7 @@
       },
       {
         "id": "oUFelhsAXns",
-        "title": "Pratique Flamengo! with Arthur Picoli in artistic swimming",
+        "title": "Pratique Flamengo! com Arthur Picoli no nado artístico",
         "url": "https://www.youtube.com/watch?v=oUFelhsAXns",
         "live_status": null,
         "duration": 997,
@@ -27957,7 +27965,7 @@
       },
       {
         "id": "CCrdEqTcV-8",
-        "title": "Event for New Benefactor, Emeritus, and Honorary Members",
+        "title": "Evento Novos Sócios Beneméritos, Eméritos e Honorários",
         "url": "https://www.youtube.com/watch?v=CCrdEqTcV-8",
         "live_status": null,
         "duration": 753,
@@ -28029,7 +28037,7 @@
       },
       {
         "id": "W_1-IsIb2pY",
-        "title": "Cine Fla Red and Black Legends with Mozer",
+        "title": "Cine Fla Lendas Rubro-Negras com Mozer",
         "url": "https://www.youtube.com/watch?v=W_1-IsIb2pY",
         "live_status": null,
         "duration": 2239,
@@ -28053,7 +28061,7 @@
       },
       {
         "id": "GDVGDOwhJJc",
-        "title": "Flamengo 88-66 Boca Juniors",
+        "title": "Flamengo 88x66 Boca Juniors",
         "url": "https://www.youtube.com/watch?v=GDVGDOwhJJc",
         "live_status": null,
         "duration": 846,
@@ -28109,7 +28117,7 @@
       },
       {
         "id": "mFLhXeVu7j4",
-        "title": "Behind the Scenes: Flamengo State Rowing Champions",
+        "title": "Bastidores-Flamengo Campeão Estadual de Remo",
         "url": "https://www.youtube.com/watch?v=mFLhXeVu7j4",
         "live_status": null,
         "duration": 396,
@@ -28133,7 +28141,7 @@
       },
       {
         "id": "DsKQvIqXkVA",
-        "title": "Flamengo Inaugurates Children's Water Park",
+        "title": "Flamengo Inaugura Parque Aquático Infantil",
         "url": "https://www.youtube.com/watch?v=DsKQvIqXkVA",
         "live_status": null,
         "duration": 285,
@@ -28189,7 +28197,7 @@
       },
       {
         "id": "QGe8LMD16z8",
-        "title": "Behind the Scenes - Flamengo 2x1 Ceará",
+        "title": "Bastidores - Flamengo 2x1 Ceará",
         "url": "https://www.youtube.com/watch?v=QGe8LMD16z8",
         "live_status": null,
         "duration": 861,
@@ -28269,7 +28277,7 @@
       },
       {
         "id": "wFJPC8xYdXw",
-        "title": "Uruguayans in Mengão's History",
+        "title": "Uruguaios da História do Mengão",
         "url": "https://www.youtube.com/watch?v=wFJPC8xYdXw",
         "live_status": null,
         "duration": 932,
@@ -28333,7 +28341,7 @@
       },
       {
         "id": "bfANjAmF5UI",
-        "title": "Flamengo Beyond Sports - The story of commentator Vinícius Magalhães",
+        "title": "Flamengo Além do Esporte - A história do narrador Vinícius Magalhães",
         "url": "https://www.youtube.com/watch?v=bfANjAmF5UI",
         "live_status": null,
         "duration": 1018,
@@ -28525,7 +28533,7 @@
       },
       {
         "id": "oykBGND9mhE",
-        "title": "Quick Game with Giovana from Volleyball",
+        "title": "Jogo Rápido com Giovana do Vôlei",
         "url": "https://www.youtube.com/watch?v=oykBGND9mhE",
         "live_status": null,
         "duration": 468,
@@ -28541,7 +28549,7 @@
       },
       {
         "id": "RMEuSXt0HSw",
-        "title": "Behind the Scenes - Flamengo 3-0 Bahia",
+        "title": "Bastidores - Flamengo 3x0 Bahia",
         "url": "https://www.youtube.com/watch?v=RMEuSXt0HSw",
         "live_status": null,
         "duration": 1346,
@@ -28565,7 +28573,7 @@
       },
       {
         "id": "oPPETzUxcBg",
-        "title": "Behind the scenes of the U-17 Copa do Brasil Final - São Paulo 1 vs. 3 Flamengo",
+        "title": "Bastidores final da Copa do Brasil Sub-17 - São Paulo 1 x 3 Flamengo",
         "url": "https://www.youtube.com/watch?v=oPPETzUxcBg",
         "live_status": null,
         "duration": 864,
@@ -28613,7 +28621,7 @@
       },
       {
         "id": "HIpOdWh4oo8",
-        "title": "FlaTV Challenge - Vangelys (Rowing) vs. Laval (Judo) - The Rematch",
+        "title": "Desafio FlaTV - Vangelys (Remo) x Laval (Judô) - A Revanche",
         "url": "https://www.youtube.com/watch?v=HIpOdWh4oo8",
         "live_status": null,
         "duration": 1047,
@@ -28789,7 +28797,7 @@
       },
       {
         "id": "chnbBtpGkcs",
-        "title": "U-20 Behind the Scenes - Flamengo 3-0 Vasco",
+        "title": "Bastidores Sub-20 - Flamengo3x0 Vasco",
         "url": "https://www.youtube.com/watch?v=chnbBtpGkcs",
         "live_status": null,
         "duration": 815,
@@ -28821,7 +28829,7 @@
       },
       {
         "id": "bBybecbxI9M",
-        "title": "Flamengo Beyond Sports - Featuring Gustavo and a Love for Flamengo Beyond Life",
+        "title": "Flamengo Além do Esporte - com Gustavo e o Rubro Negrismo Além da Vida",
         "url": "https://www.youtube.com/watch?v=bBybecbxI9M",
         "live_status": null,
         "duration": 1046,
@@ -28941,7 +28949,7 @@
       },
       {
         "id": "TUt3ybrxSxI",
-        "title": "A representative from Socios.com presents the $MENGO Fan Token.",
+        "title": "Representante da Socios.com apresenta o Fan Token $MENGO",
         "url": "https://www.youtube.com/watch?v=TUt3ybrxSxI",
         "live_status": null,
         "duration": 1007,
@@ -29005,7 +29013,7 @@
       },
       {
         "id": "SP4HOuwkVUU",
-        "title": "FlaTV Profile - Mario Jorge",
+        "title": "Perfil FlaTV - Mario Jorge",
         "url": "https://www.youtube.com/watch?v=SP4HOuwkVUU",
         "live_status": null,
         "duration": 719,
@@ -29061,7 +29069,7 @@
       },
       {
         "id": "Y0omuyfK0dk",
-        "title": "Children's Day Special - Kids from Morro São Carlos visit the Flamengo Museum",
+        "title": "Especial Dia das Crianças - Crianças do Morro São Carlos visitam Museu do Flamengo",
         "url": "https://www.youtube.com/watch?v=Y0omuyfK0dk",
         "live_status": null,
         "duration": 443,
@@ -29077,7 +29085,7 @@
       },
       {
         "id": "tjjL5CLqzQs",
-        "title": "Solidary Nation - We Will Play Together Project",
+        "title": "Nação Solidária - Projeto Jogaremos Juntos",
         "url": "https://www.youtube.com/watch?v=tjjL5CLqzQs",
         "live_status": null,
         "duration": 595,
@@ -29149,7 +29157,7 @@
       },
       {
         "id": "DBtKW6k7JGA",
-        "title": "U-17 Behind the Scenes - Flamengo 7x3 Palmeiras",
+        "title": "Bastidores Sub-17 - Flamengo 7x3 Palmeiras",
         "url": "https://www.youtube.com/watch?v=DBtKW6k7JGA",
         "live_status": null,
         "duration": 868,
@@ -29189,7 +29197,7 @@
       },
       {
         "id": "zsCkCjZV5T4",
-        "title": "Flamengo Beyond the Sport with the Red-and-Black Knight",
+        "title": "Flamengo Além do Esporte com Cavaleiro Rubro-Negro",
         "url": "https://www.youtube.com/watch?v=zsCkCjZV5T4",
         "live_status": null,
         "duration": 1086,
@@ -29597,7 +29605,7 @@
       },
       {
         "id": "8n_MoiPCo5Q",
-        "title": "Flamengo Beyond Sports with the youth of the Onda Solidária NGO",
+        "title": "Flamengo Além do Esporte com os jovens da ONG Onda Solidária",
         "url": "https://www.youtube.com/watch?v=8n_MoiPCo5Q",
         "live_status": null,
         "duration": 928,
@@ -29645,7 +29653,7 @@
       },
       {
         "id": "jVru5K7ZyTg",
-        "title": "Quick Game with Vitor Faverani",
+        "title": "Jogo Rápido com Vitor Faverani",
         "url": "https://www.youtube.com/watch?v=jVru5K7ZyTg",
         "live_status": null,
         "duration": 385,
@@ -29701,7 +29709,7 @@
       },
       {
         "id": "QWoymVcWGwk",
-        "title": "FlaTV Challenge - Rower Vangelys Reinke calls out judoka João Laval",
+        "title": "Desafio FlaTV - Remador Vangelys Reinke convoca o judoca João Laval",
         "url": "https://www.youtube.com/watch?v=QWoymVcWGwk",
         "live_status": null,
         "duration": 604,
@@ -30181,7 +30189,7 @@
       },
       {
         "id": "f_iLHKAOVR0",
-        "title": "Behind the scenes - ABC 0x1 Flamengo",
+        "title": "Bastidores - ABC 0x1 Flamengo",
         "url": "https://www.youtube.com/watch?v=f_iLHKAOVR0",
         "live_status": null,
         "duration": 1143,
@@ -30501,7 +30509,7 @@
       },
       {
         "id": "usP0Bi7MFfM",
-        "title": "Solidarity Nation - Recycle Nation Project",
+        "title": "Nação Solidária - Projeto Recicla Nação",
         "url": "https://www.youtube.com/watch?v=usP0Bi7MFfM",
         "live_status": null,
         "duration": 734,
@@ -30565,7 +30573,7 @@
       },
       {
         "id": "vs0t0iYe0xg",
-        "title": "Artistic Gymnastics Exchange",
+        "title": "Intercâmbio Ginástica Artística",
         "url": "https://www.youtube.com/watch?v=vs0t0iYe0xg",
         "live_status": null,
         "duration": 1115,
@@ -30773,7 +30781,7 @@
       },
       {
         "id": "6pTUHufuWQQ",
-        "title": "Our Pan American Medalist Athletes",
+        "title": "Nossas Atletas Medalhistas no Pan",
         "url": "https://www.youtube.com/watch?v=6pTUHufuWQQ",
         "live_status": null,
         "duration": 706,
@@ -30813,7 +30821,7 @@
       },
       {
         "id": "veq4bznLLgk",
-        "title": "Heading to Tokyo with Flavia Saraiva",
+        "title": "Rumo a Tóquio com Flavia Saraiva",
         "url": "https://www.youtube.com/watch?v=veq4bznLLgk",
         "live_status": null,
         "duration": 295,
@@ -30829,7 +30837,7 @@
       },
       {
         "id": "XNeav7rvAdY",
-        "title": "Quick Chat with Yuri de Oliveira",
+        "title": "Jogo Rápido com Yuri de Oliveira",
         "url": "https://www.youtube.com/watch?v=XNeav7rvAdY",
         "live_status": null,
         "duration": 462,
@@ -30989,7 +30997,7 @@
       },
       {
         "id": "N3abfM6h2nM",
-        "title": "71 Years of Maracanã",
+        "title": "71 Anos do Maracanã",
         "url": "https://www.youtube.com/watch?v=N3abfM6h2nM",
         "live_status": null,
         "duration": 559,
@@ -31037,7 +31045,7 @@
       },
       {
         "id": "D7UXreOCLrk",
-        "title": "Behind the Scenes - Flamengo 2x0 Coritiba",
+        "title": "Bastidores - Flamengo 2x0 Coritiba",
         "url": "https://www.youtube.com/watch?v=D7UXreOCLrk",
         "live_status": null,
         "duration": 1439,
@@ -31125,7 +31133,7 @@
       },
       {
         "id": "JCaqol-4dW8",
-        "title": "Star Player Interview with Rodrigo Muniz",
+        "title": "Resenha do Craque com Rodrigo Muniz",
         "url": "https://www.youtube.com/watch?v=JCaqol-4dW8",
         "live_status": null,
         "duration": 531,
@@ -31149,7 +31157,7 @@
       },
       {
         "id": "1nPvdPrECsE",
-        "title": "Behind the Scenes - Coritiba 0x1 Flamengo",
+        "title": "Bastidores - Coritiba 0x1 Flamengo",
         "url": "https://www.youtube.com/watch?v=1nPvdPrECsE",
         "live_status": null,
         "duration": 1242,
@@ -31213,7 +31221,7 @@
       },
       {
         "id": "vnZjsc_mYhM",
-        "title": "Flamengo Beyond the Sport with Eduarda and Christiano",
+        "title": "Flamengo Além do Esporte com Eduarda e Christiano",
         "url": "https://www.youtube.com/watch?v=vnZjsc_mYhM",
         "live_status": null,
         "duration": 906,
@@ -31325,7 +31333,7 @@
       },
       {
         "id": "W0Lu77Gt1EQ",
-        "title": "Review of the Star Player with Bruno Henrique",
+        "title": "Resenha do Craque com Bruno Henrique",
         "url": "https://www.youtube.com/watch?v=W0Lu77Gt1EQ",
         "live_status": null,
         "duration": 1148,
@@ -31469,7 +31477,7 @@
       },
       {
         "id": "2fhfRxnj_kc",
-        "title": "Riding Along with Smigol - Yuri de Oliveira",
+        "title": "De Carona com Smigol - Yuri de Oliveira",
         "url": "https://www.youtube.com/watch?v=2fhfRxnj_kc",
         "live_status": null,
         "duration": 827,
@@ -32109,7 +32117,7 @@
       },
       {
         "id": "E1AbLgpt1zg",
-        "title": "Quick Game with Georgette Vidor",
+        "title": "Jogo Rápido com Georgette Vidor",
         "url": "https://www.youtube.com/watch?v=E1AbLgpt1zg",
         "live_status": null,
         "duration": 623,
@@ -32157,7 +32165,7 @@
       },
       {
         "id": "fqswsOZDVHA",
-        "title": "Behind the Scenes - LDU 2-3 Flamengo",
+        "title": "Bastidores - LDU 2x3 Flamengo",
         "url": "https://www.youtube.com/watch?v=fqswsOZDVHA",
         "live_status": null,
         "duration": 1495,
@@ -32181,7 +32189,7 @@
       },
       {
         "id": "z2L638AJrGU",
-        "title": "Solidary Nation - Field of Dreams Project",
+        "title": "Nação Solidária - Projeto Campo dos Sonhos",
         "url": "https://www.youtube.com/watch?v=z2L638AJrGU",
         "live_status": null,
         "duration": 644,
@@ -32253,7 +32261,7 @@
       },
       {
         "id": "sy0t-iPJVow",
-        "title": "Quick Play with Letícia Renata",
+        "title": "Jogo Rápido com Letícia Renata",
         "url": "https://www.youtube.com/watch?v=sy0t-iPJVow",
         "live_status": null,
         "duration": 443,
@@ -32429,7 +32437,7 @@
       },
       {
         "id": "N4w7AyoJ5j8",
-        "title": "Star Player Chat with Renê",
+        "title": "Resenha do Craque com Renê",
         "url": "https://www.youtube.com/watch?v=N4w7AyoJ5j8",
         "live_status": null,
         "duration": 1147,
@@ -32509,7 +32517,7 @@
       },
       {
         "id": "fUcNVNyO-1g",
-        "title": "Star Player Chat with Diego Ribas",
+        "title": "Resenha do Craque com Diego Ribas",
         "url": "https://www.youtube.com/watch?v=fUcNVNyO-1g",
         "live_status": null,
         "duration": 1009,
@@ -32581,7 +32589,7 @@
       },
       {
         "id": "9xcgS5XTNck",
-        "title": "Special 20th Anniversary of the Volleyball Super League - Episode 02",
+        "title": "Especial 20 Anos da Superliga de Vôlei - Episódio 02",
         "url": "https://www.youtube.com/watch?v=9xcgS5XTNck",
         "live_status": null,
         "duration": 840,
@@ -32797,7 +32805,7 @@
       },
       {
         "id": "PZXw1byg6_0",
-        "title": "FlaTV Challenge | Lázaro vs. Gabriel Noga",
+        "title": "Desafio FlaTV | Lázaro x Gabriel Noga",
         "url": "https://www.youtube.com/watch?v=PZXw1byg6_0",
         "live_status": null,
         "duration": 451,
@@ -32821,7 +32829,7 @@
       },
       {
         "id": "DriJubsn_Xk",
-        "title": "Quick Play with Maria Clara Carvalhaes",
+        "title": "Jogo Rápido com Maria Clara Carvalhaes",
         "url": "https://www.youtube.com/watch?v=DriJubsn_Xk",
         "live_status": null,
         "duration": 498,
@@ -32941,7 +32949,7 @@
       },
       {
         "id": "Upxk9tWOkSM",
-        "title": "Heading to Tokyo with Stephan Steverink",
+        "title": "Rumo a Tóquio com Stephan Steverink",
         "url": "https://www.youtube.com/watch?v=Upxk9tWOkSM",
         "live_status": null,
         "duration": 429,
@@ -33533,7 +33541,7 @@
       },
       {
         "id": "vA2sXCLJd_g",
-        "title": "Artistic swimming duet in Gávea",
+        "title": "Dueto de nado artístico na Gávea",
         "url": "https://www.youtube.com/watch?v=vA2sXCLJd_g",
         "live_status": null,
         "duration": 434,
@@ -33589,7 +33597,7 @@
       },
       {
         "id": "CKbD1Dy276I",
-        "title": "Flamengo artistic swimming seeks new talent in underprivileged youth",
+        "title": "Nado artístico do Flamengo busca novos talentos em jovens carentes",
         "url": "https://www.youtube.com/watch?v=CKbD1Dy276I",
         "live_status": null,
         "duration": 442,
@@ -33677,7 +33685,7 @@
       },
       {
         "id": "5bo9rIQPfy8",
-        "title": "Quick Game with Juma Fernandes",
+        "title": "Jogo Rápido com Juma Fernandes",
         "url": "https://www.youtube.com/watch?v=5bo9rIQPfy8",
         "live_status": null,
         "duration": 318,
@@ -33725,7 +33733,7 @@
       },
       {
         "id": "9tOu6wXAuRY",
-        "title": "A day in the life of an artistic gymnastics athlete from Flamengo.",
+        "title": "Dia de atleta da ginástica artística do Flamengo",
         "url": "https://www.youtube.com/watch?v=9tOu6wXAuRY",
         "live_status": null,
         "duration": 777,
@@ -33789,7 +33797,7 @@
       },
       {
         "id": "Xqo6i1NlXKM",
-        "title": "FlaTV Profile - New Women's Soccer Signings",
+        "title": "Perfil FlaTV  - Novas contratações do Futebol Feminino",
         "url": "https://www.youtube.com/watch?v=Xqo6i1NlXKM",
         "live_status": null,
         "duration": 962,
@@ -33845,7 +33853,7 @@
       },
       {
         "id": "yLLXY-Fn1S8",
-        "title": "A Meeting of Generations - Virna and Aline Segato",
+        "title": "Encontro de Gerações - Virna e Aline Segato",
         "url": "https://www.youtube.com/watch?v=yLLXY-Fn1S8",
         "live_status": null,
         "duration": 1396,
@@ -33949,7 +33957,7 @@
       },
       {
         "id": "-Hm94d7J_PE",
-        "title": "Smigol receives his customized Beetle.",
+        "title": "Smigol recebe seu Fusca customizado",
         "url": "https://www.youtube.com/watch?v=-Hm94d7J_PE",
         "live_status": null,
         "duration": 412,
@@ -34205,7 +34213,7 @@
       },
       {
         "id": "o6M7-4nEBrc",
-        "title": "FLAMENGO TRAINING – Squad prepares for clash with Corinthians",
+        "title": "TREINO FLAMENGO – Elenco faz preparação para confronto com Corinthians",
         "url": "https://www.youtube.com/watch?v=o6M7-4nEBrc",
         "live_status": null,
         "duration": 363,
@@ -34229,7 +34237,7 @@
       },
       {
         "id": "ydInBWfiwCY",
-        "title": "Artistic Swimming Battles - Episode 03",
+        "title": "Batalhas Nado Artístico - Episódio 03",
         "url": "https://www.youtube.com/watch?v=ydInBWfiwCY",
         "live_status": null,
         "duration": 1034,
@@ -34245,7 +34253,7 @@
       },
       {
         "id": "E9IgIut4GKU",
-        "title": "Quick Game with Carol Mazzo",
+        "title": "Jogo Rápido com Carol Mazzo",
         "url": "https://www.youtube.com/watch?v=E9IgIut4GKU",
         "live_status": null,
         "duration": 375,
@@ -34293,7 +34301,7 @@
       },
       {
         "id": "jTRDOvmJ1-I",
-        "title": "Artistic Swimming Battles – Episode 1",
+        "title": "Batalhas Nado Artístico – Episódio 1",
         "url": "https://www.youtube.com/watch?v=jTRDOvmJ1-I",
         "live_status": null,
         "duration": 973,
@@ -34301,7 +34309,7 @@
       },
       {
         "id": "0Dth8QK2Bws",
-        "title": "Flamengo Beyond Sports with Tia Ainé",
+        "title": "Flamengo Além do Esporte com Tia Ainé",
         "url": "https://www.youtube.com/watch?v=0Dth8QK2Bws",
         "live_status": null,
         "duration": 656,
@@ -34733,7 +34741,7 @@
       },
       {
         "id": "Vz1L0gbeL9M",
-        "title": "Desafio FlaTV - Natação",
+        "title": "FlaTV Challenge - Swimming",
         "url": "https://www.youtube.com/watch?v=Vz1L0gbeL9M",
         "live_status": null,
         "duration": 839,
@@ -34821,7 +34829,7 @@
       },
       {
         "id": "HP1PtHXuH9I",
-        "title": "Apresentação no polo aquático - Guilherme Gomes e Bernardo Gomes",
+        "title": "Water Polo Presentation - Guilherme Gomes and Bernardo Gomes",
         "url": "https://www.youtube.com/watch?v=HP1PtHXuH9I",
         "live_status": null,
         "duration": 332,
@@ -34893,7 +34901,7 @@
       },
       {
         "id": "plHSSA-rKCY",
-        "title": "Flamengo anuncia contratação da nadadora Larissa Oliveira",
+        "title": "Flamengo announces the signing of swimmer Larissa Oliveira",
         "url": "https://www.youtube.com/watch?v=plHSSA-rKCY",
         "live_status": null,
         "duration": 343,
@@ -34901,7 +34909,7 @@
       },
       {
         "id": "Y7IsiOVcCgE",
-        "title": "Perfil FlaTV com Charles Hembert",
+        "title": "FlaTV Profile with Charles Hembert",
         "url": "https://www.youtube.com/watch?v=Y7IsiOVcCgE",
         "live_status": null,
         "duration": 322,
@@ -35285,7 +35293,7 @@
       },
       {
         "id": "L3A_8fvz-Dk",
-        "title": "Nação vs. Time - Rowing Challenge – Vangelys Reinke",
+        "title": "Nação contra o Tempo - Desafio de Remo – Vangelys Reinke",
         "url": "https://www.youtube.com/watch?v=L3A_8fvz-Dk",
         "live_status": null,
         "duration": 341,
@@ -35365,7 +35373,7 @@
       },
       {
         "id": "qp9dQQwItk4",
-        "title": "Jogo Rápido com Gabriel Noga",
+        "title": "Rapid Fire with Gabriel Noga",
         "url": "https://www.youtube.com/watch?v=qp9dQQwItk4",
         "live_status": null,
         "duration": 352,
@@ -36565,7 +36573,7 @@
       },
       {
         "id": "_4uzlOuy1Fg",
-        "title": "BEHIND THE SCENES - Flamengo 3 x 1 Athletico-PR | 2020 Brasileirão",
+        "title": "BASTIDORES - Flamengo 3 x 1 Athletico-PR | Brasileiro 2020",
         "url": "https://www.youtube.com/watch?v=_4uzlOuy1Fg",
         "live_status": null,
         "duration": 957,
@@ -36653,7 +36661,7 @@
       },
       {
         "id": "pMFZdO4gZc0",
-        "title": "3-POINT CHALLENGE with Jhonatan and Rafael Mineiro | FlaTV",
+        "title": "DESAFIO CESTA DE 3 PONTOS com Jhonatan e Rafael Mineiro | FlaTV",
         "url": "https://www.youtube.com/watch?v=pMFZdO4gZc0",
         "live_status": null,
         "duration": 440,
@@ -37157,7 +37165,7 @@
       },
       {
         "id": "qjLCIBKwZJ0",
-        "title": "Dia do Patrimônio Histórico",
+        "title": "Historical Heritage Day",
         "url": "https://www.youtube.com/watch?v=qjLCIBKwZJ0",
         "live_status": null,
         "duration": 552,
@@ -37677,7 +37685,7 @@
       },
       {
         "id": "ZCGh0lLU7iw",
-        "title": "Especial Maracanã 70 Anos: Episódio 03 - A Torcida",
+        "title": "Maracanã 70th Anniversary Special: Episode 03 - The Fans",
         "url": "https://www.youtube.com/watch?v=ZCGh0lLU7iw",
         "live_status": null,
         "duration": 1752,
@@ -38341,7 +38349,7 @@
       },
       {
         "id": "B1RlOC6GtzE",
-        "title": "My Unforgettable Game with Júlio César \"Uri Geller\"",
+        "title": "Meu Jogo Inesquecível com Júlio Cesar \"Uri Geller\"",
         "url": "https://www.youtube.com/watch?v=B1RlOC6GtzE",
         "live_status": null,
         "duration": 720,
@@ -38709,7 +38717,7 @@
       },
       {
         "id": "0ReKxejD7WA",
-        "title": "Flamengo beyond the sport - Flamengo Women's Soccer team visits the State Children's Hospital",
+        "title": "Flamengo além do esporte - Futebol Feminino do Flamengo visita o Hospital Estadual da Criança",
         "url": "https://www.youtube.com/watch?v=0ReKxejD7WA",
         "live_status": null,
         "duration": 437,
@@ -38741,7 +38749,7 @@
       },
       {
         "id": "ScIaBEwJ4vE",
-        "title": "Flamengo Training Session - 03/12/2020",
+        "title": "Treino do Flamengo - 12/03/2020",
         "url": "https://www.youtube.com/watch?v=ScIaBEwJ4vE",
         "live_status": null,
         "duration": 303,
@@ -38749,7 +38757,7 @@
       },
       {
         "id": "rOIcAJbRrmw",
-        "title": "Nação te Leva: Flamengo vs. Barcelona (ECU) - 03/11/2020",
+        "title": "Nação te Leva: Flamengo x Barcelona (EQU) - 11/03/2020",
         "url": "https://www.youtube.com/watch?v=rOIcAJbRrmw",
         "live_status": null,
         "duration": 643,
@@ -38789,7 +38797,7 @@
       },
       {
         "id": "MZiqsyLq7c0",
-        "title": "Bate-papo com Raul Plassmann",
+        "title": "Chat with Raul Plassmann",
         "url": "https://www.youtube.com/watch?v=MZiqsyLq7c0",
         "live_status": null,
         "duration": 408,
@@ -39141,7 +39149,7 @@
       },
       {
         "id": "k5ngpmszYYk",
-        "title": "Swimming Team Presentation",
+        "title": "Apresentação da Equipe de Natação",
         "url": "https://www.youtube.com/watch?v=k5ngpmszYYk",
         "live_status": null,
         "duration": 847,
@@ -39293,7 +39301,7 @@
       },
       {
         "id": "Yjiv6TWvn_Y",
-        "title": "Diego Alves and Rodrigo Caio give tips to the team for the U-20 Libertadores",
+        "title": "Diego Alves e Rodrigo Caio dão dicas para o time na Libertadores Sub-20",
         "url": "https://www.youtube.com/watch?v=Yjiv6TWvn_Y",
         "live_status": null,
         "duration": 731,
@@ -39581,7 +39589,7 @@
       },
       {
         "id": "GmXb6MEHspM",
-        "title": "2020 Training and Travel Kit Launch",
+        "title": "Lançamento dos uniformes de treino e viagem 2020",
         "url": "https://www.youtube.com/watch?v=GmXb6MEHspM",
         "live_status": null,
         "duration": 458,
@@ -39685,7 +39693,7 @@
       },
       {
         "id": "yWhVa2c-E1I",
-        "title": "Special Feature: Flamengo's Young Goalkeepers",
+        "title": "Especial jovens goleiros do Flamengo",
         "url": "https://www.youtube.com/watch?v=yWhVa2c-E1I",
         "live_status": null,
         "duration": 700,
@@ -40165,7 +40173,7 @@
       },
       {
         "id": "ajfXJLVmxZU",
-        "title": "Landim Speaks! - Part 1",
+        "title": "Fala, Landim! - Parte 1",
         "url": "https://www.youtube.com/watch?v=ajfXJLVmxZU",
         "live_status": null,
         "duration": 1210,
@@ -40405,7 +40413,7 @@
       },
       {
         "id": "x8mOfBB_yGE",
-        "title": "PRESS CONFERENCE: PABLO MARÍ",
+        "title": "COLETIVA : PABLO MARÍ",
         "url": "https://www.youtube.com/watch?v=x8mOfBB_yGE",
         "live_status": null,
         "duration": 1039,
@@ -40517,7 +40525,7 @@
       },
       {
         "id": "2pVCQHkGAoQ",
-        "title": "Flamengo 124 years",
+        "title": "Flamengo 124 anos",
         "url": "https://www.youtube.com/watch?v=2pVCQHkGAoQ",
         "live_status": null,
         "duration": 468,
@@ -40621,7 +40629,7 @@
       },
       {
         "id": "WCDmLxwKHvk",
-        "title": "Annual Meeting of Embassies and Consulates",
+        "title": "Encontro anual de Embaixadas e Consulados",
         "url": "https://www.youtube.com/watch?v=WCDmLxwKHvk",
         "live_status": null,
         "duration": 506,
@@ -41101,7 +41109,7 @@
       },
       {
         "id": "-NB4jUeDA0E",
-        "title": "Mengão is the Carioca Rowing Champion!",
+        "title": "Mengão é Campeão Carioca de Remo!",
         "url": "https://www.youtube.com/watch?v=-NB4jUeDA0E",
         "live_status": null,
         "duration": 377,
@@ -42109,7 +42117,7 @@
       },
       {
         "id": "GueW2OiEDic",
-        "title": "Inauguração da Piscina Rômulo Arantes",
+        "title": "Rômulo Arantes Swimming Pool Reopening",
         "url": "https://www.youtube.com/watch?v=GueW2OiEDic",
         "live_status": null,
         "duration": 457,
@@ -42277,7 +42285,7 @@
       },
       {
         "id": "INEhT2gqCmk",
-        "title": "Angel's Challenges - Marcello Novaes",
+        "title": "Desafios do Anjinho - Marcello Novaes",
         "url": "https://www.youtube.com/watch?v=INEhT2gqCmk",
         "live_status": null,
         "duration": 1186,
@@ -42613,7 +42621,7 @@
       },
       {
         "id": "VSJ_yCuC5Xc",
-        "title": "PRESS CONFERENCE: WILLIAN ARÃO",
+        "title": "COLETIVA DE IMPRENSA: WILLIAN ARÃO",
         "url": "https://www.youtube.com/watch?v=VSJ_yCuC5Xc",
         "live_status": null,
         "duration": 757,
@@ -42797,7 +42805,7 @@
       },
       {
         "id": "HFdQtaG2QtA",
-        "title": "Rubro-Negro Artists - Dudu Nobre",
+        "title": "Artistas Rubro-Negros - Dudu Nobre",
         "url": "https://www.youtube.com/watch?v=HFdQtaG2QtA",
         "live_status": null,
         "duration": 930,
@@ -42829,7 +42837,7 @@
       },
       {
         "id": "JdqJknwafZA",
-        "title": "Bleacher Stories - Eduardo Vinícius - Part 2",
+        "title": "Histórias de Arquibancada - Eduardo Vinícius - Parte 2",
         "url": "https://www.youtube.com/watch?v=JdqJknwafZA",
         "live_status": null,
         "duration": 297,
@@ -43061,7 +43069,7 @@
       },
       {
         "id": "f-XIxeBwws4",
-        "title": "Bleacher Stories - Dona Zica - Part 2",
+        "title": "Histórias de Arquibancada - Dona Zica - Parte 2",
         "url": "https://www.youtube.com/watch?v=f-XIxeBwws4",
         "live_status": null,
         "duration": 273,
@@ -43085,7 +43093,7 @@
       },
       {
         "id": "Jfe9-NTOHII",
-        "title": "Foi Inesquecível - Tita",
+        "title": "It Was Unforgettable - Tita",
         "url": "https://www.youtube.com/watch?v=Jfe9-NTOHII",
         "live_status": null,
         "duration": 225,
@@ -43133,7 +43141,7 @@
       },
       {
         "id": "MEwFKO9pEj4",
-        "title": "Brasileiro Sub-17 - Flamengo 2x0 Corinthians - Bastidores",
+        "title": "U-17 Brazilian Championship - Flamengo 2-0 Corinthians - Behind the Scenes",
         "url": "https://www.youtube.com/watch?v=MEwFKO9pEj4",
         "live_status": null,
         "duration": 282,
@@ -43285,7 +43293,7 @@
       },
       {
         "id": "z8OyMv30gpE",
-        "title": "Go Paulinho! Carioca Final - Part 1",
+        "title": "Vai Paulinho! Final do Carioca  - Parte 1",
         "url": "https://www.youtube.com/watch?v=z8OyMv30gpE",
         "live_status": null,
         "duration": 771,
@@ -43429,7 +43437,7 @@
       },
       {
         "id": "eo7mtNJIxMs",
-        "title": "Women's: Flamengo 1x0 Audax-SP - Behind the Scenes",
+        "title": "Feminino: Flamengo 1x0 Audax-SP - Bastidores",
         "url": "https://www.youtube.com/watch?v=eo7mtNJIxMs",
         "live_status": null,
         "duration": 488,
@@ -43629,7 +43637,7 @@
       },
       {
         "id": "sAq5ZZAAkm4",
-        "title": "Flamengo wins the 1st Stage of the State Rowing Championship",
+        "title": "Flamengo conquista 1ª Etapa do Estadual de Remo",
         "url": "https://www.youtube.com/watch?v=sAq5ZZAAkm4",
         "live_status": null,
         "duration": 969,
@@ -44053,7 +44061,7 @@
       },
       {
         "id": "lHmbn4wgkQo",
-        "title": "Eternal boys of the nest!",
+        "title": "ETERNOS GAROTOS DO NINHO !",
         "url": "https://www.youtube.com/watch?v=lHmbn4wgkQo",
         "live_status": null,
         "duration": 300,
@@ -44909,7 +44917,7 @@
       },
       {
         "id": "OIYqjHunvP0",
-        "title": "NAÇÃO BROUGHT A PAID-IN-FULL CLUB MEMBER TO RIO",
+        "title": "O NAÇÃO TROUXE UM SÓCIO-TORCEDOR PRO RIO COM TUDO PAGO",
         "url": "https://www.youtube.com/watch?v=OIYqjHunvP0",
         "live_status": null,
         "duration": 354,
@@ -45549,7 +45557,7 @@
       },
       {
         "id": "JBjCMRvhOgY",
-        "title": "YOUTH ACADEMY ACHIEVEMENTS: INTERNATIONAL YEAR - U-16",
+        "title": "CONQUISTAS DA BASE: ANO INTERNACIONAL - SUB-16",
         "url": "https://www.youtube.com/watch?v=JBjCMRvhOgY",
         "live_status": null,
         "duration": 608,
@@ -45717,7 +45725,7 @@
       },
       {
         "id": "krMJFiBJ6wk",
-        "title": "Meet the three sisters and Flamengo athletes",
+        "title": "Conheça as três irmãs e atletas do Flamengo",
         "url": "https://www.youtube.com/watch?v=krMJFiBJ6wk",
         "live_status": null,
         "duration": 290,
@@ -46149,7 +46157,7 @@
       },
       {
         "id": "FLyuCwYIHoU",
-        "title": "YOUTHS FROM THE FUTURO OLÍMPICO PROJECT VISIT THE FLAMENGO TRAINING CENTER",
+        "title": "JOVENS DO PROJETO FUTURO OLÍMPICO VISITAM O CT DO FLAMENGO",
         "url": "https://www.youtube.com/watch?v=FLyuCwYIHoU",
         "live_status": null,
         "duration": 252,
@@ -47357,7 +47365,7 @@
       },
       {
         "id": "5h9q0vuFC4o",
-        "title": "#ThankYouCaptain! - Anderson Varejão",
+        "title": "#ObrigadoC4pitão! - Anderson Varejão",
         "url": "https://www.youtube.com/watch?v=5h9q0vuFC4o",
         "live_status": null,
         "duration": 318,
@@ -47853,7 +47861,7 @@
       },
       {
         "id": "UHVMoN37rbM",
-        "title": "#ThankYouCaptain | Marquinhos",
+        "title": "#ObrigadoC4pitão | Marquinhos",
         "url": "https://www.youtube.com/watch?v=UHVMoN37rbM",
         "live_status": null,
         "duration": 255,
@@ -48189,7 +48197,7 @@
       },
       {
         "id": "e_2rGOmn4DQ",
-        "title": "#ThankYouCaptain - JP Batista",
+        "title": "#ObrigadoC4pitão - JP Batista",
         "url": "https://www.youtube.com/watch?v=e_2rGOmn4DQ",
         "live_status": null,
         "duration": 352,
@@ -48245,7 +48253,7 @@
       },
       {
         "id": "3LYMvjoJxHw",
-        "title": "#ThankYouCaptain - Ricardo Fischer",
+        "title": "#ObrigadoC4pitão - Ricardo Fischer",
         "url": "https://www.youtube.com/watch?v=3LYMvjoJxHw",
         "live_status": null,
         "duration": 414,
@@ -48349,7 +48357,7 @@
       },
       {
         "id": "Dc-j7A0RltI",
-        "title": "Grand Reopening of the Flamengo Mega Store in Gávea",
+        "title": "Reinauguração da Mega Store Flamengo na Gávea",
         "url": "https://www.youtube.com/watch?v=Dc-j7A0RltI",
         "live_status": null,
         "duration": 162,
@@ -49821,7 +49829,7 @@
       },
       {
         "id": "3CEshW8QnBo",
-        "title": "#ThankYouCaptain - Vitor Amorim",
+        "title": "#ObrigadoC4pitão - Vitor Amorim",
         "url": "https://www.youtube.com/watch?v=3CEshW8QnBo",
         "live_status": null,
         "duration": 256,
@@ -52325,7 +52333,7 @@
       },
       {
         "id": "fW08Vz1RMqc",
-        "title": "Vinicius Junior talks about his first professional goal",
+        "title": "Vinicius Junior comenta o primeiro gol como profissional",
         "url": "https://www.youtube.com/watch?v=fW08Vz1RMqc",
         "live_status": null,
         "duration": 61,
@@ -52653,7 +52661,7 @@
       },
       {
         "id": "9cfW02H-LeI",
-        "title": "Goals - Flamengo 6 x 0 Goias - U-20 Brazilian Championship",
+        "title": "Gols - Flamengo 6 x 0 Goias - Campeonato Brasileiro SUB-20",
         "url": "https://www.youtube.com/watch?v=9cfW02H-LeI",
         "live_status": null,
         "duration": 151,
@@ -53061,7 +53069,7 @@
       },
       {
         "id": "S5Az2swI8CI",
-        "title": "FLA TV on Premiere - Flamengo vs. Chapecoense - Pre-game",
+        "title": "FLA TV no Premiere - Flamengo x Chapecoense - Pré-jogo",
         "url": "https://www.youtube.com/watch?v=S5Az2swI8CI",
         "live_status": null,
         "duration": 1516,
@@ -53141,7 +53149,7 @@
       },
       {
         "id": "jN0vKGaK9t0",
-        "title": "U-20 - Flamengo 2 x 1 Nova Iguaçu",
+        "title": "SUB 20 - Flamengo 2 x 1 Nova Iguaçu",
         "url": "https://www.youtube.com/watch?v=jN0vKGaK9t0",
         "live_status": null,
         "duration": 106,
@@ -53461,7 +53469,7 @@
       },
       {
         "id": "euj0U2ZStQ8",
-        "title": "Virna recalls title with Flamengo volleyball",
+        "title": "Virna relembra título pelo vôlei do Flamengo",
         "url": "https://www.youtube.com/watch?v=euj0U2ZStQ8",
         "live_status": null,
         "duration": 404,
@@ -55781,7 +55789,7 @@
       },
       {
         "id": "cSg-5fx49N8",
-        "title": "Pré-temporada | A importância da Nutrição",
+        "title": "Pre-season | The Importance of Nutrition",
         "url": "https://www.youtube.com/watch?v=cSg-5fx49N8",
         "live_status": null,
         "duration": 349,
@@ -56637,7 +56645,7 @@
       },
       {
         "id": "ckP1SEcrnj0",
-        "title": "CHAMPIONS! Behind the scenes - Flamengo 6 x 1 Vasco - U-17 Taça Rio",
+        "title": "CAMPEÃO! Bastidores - Flamengo 6 x 1 Vasco - Taça Rio Sub-17",
         "url": "https://www.youtube.com/watch?v=ckP1SEcrnj0",
         "live_status": null,
         "duration": 279,
@@ -56853,7 +56861,7 @@
       },
       {
         "id": "Fx59dLjCWdU",
-        "title": "Flamengo's Charanga turns 74",
+        "title": "Charanga do Flamengo completa 74 anos",
         "url": "https://www.youtube.com/watch?v=Fx59dLjCWdU",
         "live_status": null,
         "duration": 504,
@@ -58237,7 +58245,7 @@
       },
       {
         "id": "X-rsDufhUXk",
-        "title": "Press conference - Diego (09/12)",
+        "title": "Entrevista coletiva - Diego (12/09)",
         "url": "https://www.youtube.com/watch?v=X-rsDufhUXk",
         "live_status": null,
         "duration": 1025,
@@ -59229,7 +59237,7 @@
       },
       {
         "id": "4Ys0s09ARB0",
-        "title": "Rivaldo visits Flamengo's training center.",
+        "title": "Rivaldo visita CT do Flamengo",
         "url": "https://www.youtube.com/watch?v=4Ys0s09ARB0",
         "live_status": null,
         "duration": 158,
@@ -61117,7 +61125,7 @@
       },
       {
         "id": "9YNTz0SKbAg",
-        "title": "Flamengo fans show off their collections",
+        "title": "Torcedores exibem suas coleções do Flamengo",
         "url": "https://www.youtube.com/watch?v=9YNTz0SKbAg",
         "live_status": null,
         "duration": 443,
@@ -62269,7 +62277,7 @@
       },
       {
         "id": "YtmulODFhNw",
-        "title": "Zico three times - Flamengo 4 vs. 1 Fluminense - 02/16/1986",
+        "title": "Três vezes Zico - Flamengo 4 x 1 Fluminense - 16/02/1986",
         "url": "https://www.youtube.com/watch?v=YtmulODFhNw",
         "live_status": null,
         "duration": 60,
@@ -62965,7 +62973,7 @@
       },
       {
         "id": "ish-ula4bn8",
-        "title": "FARM launches Flamengo women's collection",
+        "title": "FARM lança coleção feminina do Flamengo",
         "url": "https://www.youtube.com/watch?v=ish-ula4bn8",
         "live_status": null,
         "duration": 206,
@@ -63517,7 +63525,7 @@
       },
       {
         "id": "S9_0KYmEv64",
-        "title": "Goalkeeper Training - 03/31",
+        "title": "Treino de Goleiros - 31.03",
         "url": "https://www.youtube.com/watch?v=S9_0KYmEv64",
         "live_status": null,
         "duration": 145,
@@ -64429,7 +64437,7 @@
       },
       {
         "id": "kY_aFpJmvJs",
-        "title": "EXCLUSIVE: Júlio César opens his heart to TVFLA and looks back on his time at Gávea",
+        "title": "EXCLUSIVO: Júlio César abriu o coração para a TVFLA e relembrou seus tempos de Gávea",
         "url": "https://www.youtube.com/watch?v=kY_aFpJmvJs",
         "live_status": null,
         "duration": 476,
@@ -64821,7 +64829,7 @@
       },
       {
         "id": "46OePJPl1HA",
-        "title": "2012 Balance Sheet Press Conference and 100 Days of Management",
+        "title": "Coletiva do balanço 2012 e 100 dias de gestão",
         "url": "https://www.youtube.com/watch?v=46OePJPl1HA",
         "live_status": null,
         "duration": 902,
@@ -65229,7 +65237,7 @@
       },
       {
         "id": "Qj9uaEY2VWg",
-        "title": "Press Conference: President Eduardo Bandeira de Mello gives an overview of the current situation.",
+        "title": "Coletiva de Imprensa: Presidente Eduardo Bandeira de Mello faz um balanço da atual situação",
         "url": "https://www.youtube.com/watch?v=Qj9uaEY2VWg",
         "live_status": null,
         "duration": 340,
@@ -65605,7 +65613,7 @@
       },
       {
         "id": "wgzr2QZC_C4",
-        "title": "From Nietzsche to Schopenhauer, Wallace reveals his love for literature and philosophy",
+        "title": "De Nietzsche a Schopenhauer, Wallace revela seu amor pela literatura e filosofia",
         "url": "https://www.youtube.com/watch?v=wgzr2QZC_C4",
         "live_status": null,
         "duration": 103,
@@ -65717,7 +65725,7 @@
       },
       {
         "id": "qwpR-d-pfR4",
-        "title": "Press Conference: Léo Moura talks about Rafinha and Carlos Eduardo",
+        "title": "Coletiva de Imprensa: Léo Moura fala sobre Rafinha e Carlos Eduardo",
         "url": "https://www.youtube.com/watch?v=qwpR-d-pfR4",
         "live_status": null,
         "duration": 261,
@@ -66085,7 +66093,7 @@
       },
       {
         "id": "aOta4GSmX_0",
-        "title": "Sunny Sunday and lots of sweat at the training center in Vargem Grande",
+        "title": "Domingo de sol e muito suor  no CT em Vargem Grande",
         "url": "https://www.youtube.com/watch?v=aOta4GSmX_0",
         "live_status": null,
         "duration": 311,
@@ -66277,7 +66285,7 @@
       },
       {
         "id": "XUpKqiQ9Zyo",
-        "title": "Nixon and Vagner Love discuss the draw with Botafogo",
+        "title": "Nixon e Vagner Love comentam o empate com o Botafogo",
         "url": "https://www.youtube.com/watch?v=XUpKqiQ9Zyo",
         "live_status": null,
         "duration": 128,
@@ -66381,7 +66389,7 @@
       },
       {
         "id": "lnt3h04v7p4",
-        "title": "Renato invites the boy to the next game.",
+        "title": "Renato convida menino para o próximo jogo",
         "url": "https://www.youtube.com/watch?v=lnt3h04v7p4",
         "live_status": null,
         "duration": 91,
@@ -66613,7 +66621,7 @@
       },
       {
         "id": "Ot-5hBxvUHc",
-        "title": "Relaxed atmosphere at this Wednesday's physical training session at the training center",
+        "title": "Descontração marca o treino físico desta quarta-feira no CT",
         "url": "https://www.youtube.com/watch?v=Ot-5hBxvUHc",
         "live_status": null,
         "duration": 333,
@@ -66981,7 +66989,7 @@
       },
       {
         "id": "2p5wCtGmrBU",
-        "title": "Behind the Scenes: With the fans' support, Flamengo defeats São Paulo",
+        "title": "Bastidores: Com apoio da torcida, Flamengo derrota São Paulo",
         "url": "https://www.youtube.com/watch?v=2p5wCtGmrBU",
         "live_status": null,
         "duration": 235,
@@ -67077,7 +67085,7 @@
       },
       {
         "id": "9Z5pfMWajXc",
-        "title": "Iranildo: \"You have to run twice as hard for the fans\"",
+        "title": "Iranildo: \"Tem que correr dobrado pela torcida\"",
         "url": "https://www.youtube.com/watch?v=9Z5pfMWajXc",
         "live_status": null,
         "duration": 232,
@@ -67333,7 +67341,7 @@
       },
       {
         "id": "0wVwttgCNco",
-        "title": "Rematch: Renato Abreu challenges goalkeeper Douglas for the second time",
+        "title": "Revanche: Renato Abreu desafia o goleiro Douglas pela segunda vez",
         "url": "https://www.youtube.com/watch?v=0wVwttgCNco",
         "live_status": null,
         "duration": 104,
@@ -67413,7 +67421,7 @@
       },
       {
         "id": "DIKSDTLcB-o",
-        "title": "Behind the Scenes: Flamengo 2-1 Atlético-MG",
+        "title": "Bastidores: Flamengo 2 a 1 Atlético-MG",
         "url": "https://www.youtube.com/watch?v=DIKSDTLcB-o",
         "live_status": null,
         "duration": 586,
@@ -67549,7 +67557,7 @@
       },
       {
         "id": "pyav5-mEKes",
-        "title": "Cleber Santana makes his debut as a starter in tactical training.",
+        "title": "Cleber Santana estréia como titular em treino tático",
         "url": "https://www.youtube.com/watch?v=pyav5-mEKes",
         "live_status": null,
         "duration": 294,
@@ -67589,7 +67597,7 @@
       },
       {
         "id": "Olvvv5yg9qY",
-        "title": "Renato stirs up trouble in the locker room after Tuesday's physical training",
+        "title": "Renato apronta no vestiário após treino físico desta terça",
         "url": "https://www.youtube.com/watch?v=Olvvv5yg9qY",
         "live_status": null,
         "duration": 340,
@@ -67701,7 +67709,7 @@
       },
       {
         "id": "LL3bHiwK1wM",
-        "title": "Behind the Scenes: Follow Flamengo's trip to Santos",
+        "title": "Bastidores: Acompanhe a viagem do Flamengo à Santos",
         "url": "https://www.youtube.com/watch?v=LL3bHiwK1wM",
         "live_status": null,
         "duration": 354,
@@ -68333,7 +68341,7 @@
       },
       {
         "id": "4QfXdXSXLDc",
-        "title": "Official presentation of Liedson",
+        "title": "Apresentação oficial de Liedson",
         "url": "https://www.youtube.com/watch?v=4QfXdXSXLDc",
         "live_status": null,
         "duration": 1071,
@@ -68741,7 +68749,7 @@
       },
       {
         "id": "y_mqleb7Fa8",
-        "title": "Changing the car oil with Amaral at the wheel",
+        "title": "Trocando o óleo do carro com o volante Amaral",
         "url": "https://www.youtube.com/watch?v=y_mqleb7Fa8",
         "live_status": null,
         "duration": 239,
@@ -69181,7 +69189,7 @@
       },
       {
         "id": "rm42rcsSHdo",
-        "title": "Luiz Antônio crashes Renato Abreu's press conference at the training center",
+        "title": "Luiz Antônio invade a entrevista coletiva de Renato Abreu no CT",
         "url": "https://www.youtube.com/watch?v=rm42rcsSHdo",
         "live_status": null,
         "duration": 148,
@@ -69285,7 +69293,7 @@
       },
       {
         "id": "vykG3xluzVw",
-        "title": "Felipe: Hard work to fight for a spot on the team",
+        "title": "Felipe: Muito trabalho para brigar por vaga no time",
         "url": "https://www.youtube.com/watch?v=vykG3xluzVw",
         "live_status": null,
         "duration": 183,
@@ -69429,7 +69437,7 @@
       },
       {
         "id": "Tmm27v9n4NM",
-        "title": "Negueba, Luiz Antônio, and Renato Abreu race Gatorade electric cars",
+        "title": "Negueba, Luiz Antônio e Renato Abreu apostam corrida com carros elétricos da Gatorade",
         "url": "https://www.youtube.com/watch?v=Tmm27v9n4NM",
         "live_status": null,
         "duration": 223,
@@ -70005,6 +70013,46 @@
       }
     ],
     "shorts": [
+      {
+        "id": "kun1LAkyTTI",
+        "title": "Our stars have already given the heads-up: visit flamengo.com.br/mengo-estudio and check out all ...",
+        "url": "https://www.youtube.com/shorts/kun1LAkyTTI",
+        "live_status": null,
+        "duration": null,
+        "thumbnail": null
+      },
+      {
+        "id": "tmm4hYeoDnI",
+        "title": "Olha a explosão do Sesc RJ Flamengo no Tijuca, na 8ª rodada da Superliga Feminina ❤️🖤🔥",
+        "url": "https://www.youtube.com/shorts/tmm4hYeoDnI",
+        "live_status": null,
+        "duration": null,
+        "thumbnail": null
+      },
+      {
+        "id": "dsK-IHvF8IY",
+        "title": "Tradition calls for white on New Year's and your heart calls for Flamengo! Get yours now at flame...",
+        "url": "https://www.youtube.com/shorts/dsK-IHvF8IY",
+        "live_status": null,
+        "duration": null,
+        "thumbnail": null
+      },
+      {
+        "id": "g4xrum5IxMY",
+        "title": "You have until the end of December to choose to support the future of the Rubro-Negro: anjo.flame...",
+        "url": "https://www.youtube.com/shorts/g4xrum5IxMY",
+        "live_status": null,
+        "duration": null,
+        "thumbnail": null
+      },
+      {
+        "id": "wnyp5irIpa8",
+        "title": "Jorginho on the title win at Palmeiras' stadium: \"it wasn't just another game\"",
+        "url": "https://www.youtube.com/shorts/wnyp5irIpa8",
+        "live_status": null,
+        "duration": null,
+        "thumbnail": null
+      },
       {
         "id": "swf-n2Xe-pU",
         "title": "Jorginho reveals what turned things around for Flamengo in the Brasileirão",
@@ -72223,7 +72271,7 @@
       },
       {
         "id": "8kDSpdhHUe8",
-        "title": "DERBY AT HOME + 3 CARRASCA! 🇨🇴",
+        "title": "CLÁSSICO EM CASA + 3 CARRASCA! 🇨🇴",
         "url": "https://www.youtube.com/shorts/8kDSpdhHUe8",
         "live_status": null,
         "duration": null,
@@ -72303,7 +72351,7 @@
       },
       {
         "id": "iDUbhE6YVCU",
-        "title": "ZICOS, ANDRADES, AND MOZERS MEET ON THE MENGOCAST IN PARTNERSHIP WITH LUBRAX! 🔴⚫",
+        "title": "ZICOS, ANDRADES E MOZERS SE CONHECEM NO MENGOCAST EM PARCERIA COM A LUBRAX! 🔴⚫",
         "url": "https://www.youtube.com/shorts/iDUbhE6YVCU",
         "live_status": null,
         "duration": null,
@@ -72687,7 +72735,7 @@
       },
       {
         "id": "Deg_3fv5k5g",
-        "title": "\"NÃO VAMOS BUSCAR NENHUM OUTRO PATROCINADOR\". BAP DEFENDE RESPEITO E APRECIAÇÃO PELA PARCERIA.",
+        "title": "\"WE WILL NOT SEEK ANY OTHER SPONSOR\". BAP DEFENDS RESPECT AND APPRECIATION FOR THE PARTNERSHIP.",
         "url": "https://www.youtube.com/shorts/Deg_3fv5k5g",
         "live_status": null,
         "duration": null,
@@ -72783,7 +72831,7 @@
       },
       {
         "id": "9hdbQ08qPGs",
-        "title": "QUEM DO ELENCO DO MENGÃO DE DARIA BEM JOGANDO FUTEBOL AMERICANO? 🏈⚽️",
+        "title": "WHICH PLAYERS ON THE MENGÃO SQUAD WOULD BE GOOD AT PLAYING AMERICAN FOOTBALL? 🏈⚽️",
         "url": "https://www.youtube.com/shorts/9hdbQ08qPGs",
         "live_status": null,
         "duration": null,
@@ -72919,7 +72967,7 @@
       },
       {
         "id": "lcGHgPVC1nc",
-        "title": "EVERYTHING BUT SPORTS WITH DIDI! 🏀",
+        "title": "TUDO MENOS ESPORTE COM DIDI! 🏀",
         "url": "https://www.youtube.com/shorts/lcGHgPVC1nc",
         "live_status": null,
         "duration": null,
@@ -74615,7 +74663,7 @@
       },
       {
         "id": "ib7bKKPmxHY",
-        "title": "FLAMENGO VS. SÃO PAULO TACTICAL BREAKDOWN AT THE MARACA! #flamengo #flamengotv",
+        "title": "EXPOSED TÁTICO DE FLAMENGO X SÃO PAULO NO MARACA! #flamengo #flamengotv",
         "url": "https://www.youtube.com/shorts/ib7bKKPmxHY",
         "live_status": null,
         "duration": null,
@@ -74775,7 +74823,7 @@
       },
       {
         "id": "ux1_3r6FpF0",
-        "title": "ARIELE IS BACK! ✨🏐 Leave your welcome in the comments! ❤️🖤",
+        "title": "ARIELE TÁ DE VOLTA! ✨🏐 Deixe suas boas-vindas nos comentários! ❤️🖤",
         "url": "https://www.youtube.com/shorts/ux1_3r6FpF0",
         "live_status": null,
         "duration": null,
@@ -74855,7 +74903,7 @@
       },
       {
         "id": "v-RyvX4PJSI",
-        "title": "The new Gávea collection is here: the lifestyle brand for the Rubro-Negro fan base!",
+        "title": "Chegaram as novas peças de Gávea: a marca de lifestyle da torcida rubro-negra!",
         "url": "https://www.youtube.com/shorts/v-RyvX4PJSI",
         "live_status": null,
         "duration": null,
@@ -74887,7 +74935,7 @@
       },
       {
         "id": "BXm_3sgTahw",
-        "title": "Raul Plassmann, the legend who immortalized the yellow jersey, wants to know: who will you pay tr...",
+        "title": "Raul Plassmann, a lenda que eternizou o Manto amarelo quer saber: quem você vai homenagear?",
         "url": "https://www.youtube.com/shorts/BXm_3sgTahw",
         "live_status": null,
         "duration": null,
@@ -74895,7 +74943,7 @@
       },
       {
         "id": "GmkjGflNb4I",
-        "title": "@everttonaraujo__ sent the message: the Nation creates, the Nation chooses, the Nation wears!",
+        "title": "O @everttonaraujo__ mandou o recado: a Nação cria, a Nação escolhe, a Nação veste!",
         "url": "https://www.youtube.com/shorts/GmkjGflNb4I",
         "live_status": null,
         "duration": null,
@@ -75103,7 +75151,7 @@
       },
       {
         "id": "sZb05AM4nvs",
-        "title": "THE DOMINICAN MENU IS SERVED…🇩🇴👀 #FlaBasquete #flamengo",
+        "title": "O MENU DOMINICANO ESTÁ SERVIDO…🇩🇴👀 #FlaBasquete #flamengo",
         "url": "https://www.youtube.com/shorts/sZb05AM4nvs",
         "live_status": null,
         "duration": null,
@@ -75239,7 +75287,7 @@
       },
       {
         "id": "i-fqkIUbMC0",
-        "title": "ONE MONTH UNTIL THE BRAZILIAN GYMNASTICS CHAMPIONSHIPS! ⌛ And #FlaGinástica training is in full s...",
+        "title": "FALTA UM MÊS PRO BRASILEIRO DE GINÁSTICA! ⌛E o treinamento da #FlaGinástica segue a todo vapor!",
         "url": "https://www.youtube.com/shorts/i-fqkIUbMC0",
         "live_status": null,
         "duration": null,
@@ -75407,7 +75455,7 @@
       },
       {
         "id": "BrBWOQJ-40o",
-        "title": "GUI DEODATO AND JHONATAN LUZ, THANK YOU FOR EVERYTHING! FLAMENGO WILL ALWAYS BE YOUR HOME ❤️🖤",
+        "title": "GUI DEODATO E JHONATAN LUZ, OBRIGADO POR TUDO! O FLAMENGO SERÁ SEMPRE A CASA DE VOCÊS ❤️🖤",
         "url": "https://www.youtube.com/shorts/BrBWOQJ-40o",
         "live_status": null,
         "duration": null,
@@ -75583,7 +75631,7 @@
       },
       {
         "id": "Qy8Z9CorMDw",
-        "title": "IT WAS NEVER A GOODBYE. ALWAYS A SEE YOU LATER 😈 YAGO IS BAAAAACK! #FlaBasketball",
+        "title": "NUNCA FOI UM ADEUS. SEMPRE FOI UM ATÉ LOGO 😈 O YAGO TÁ DE VOLTAAAAAAAAAAA! #FlaBasquete",
         "url": "https://www.youtube.com/shorts/Qy8Z9CorMDw",
         "live_status": null,
         "duration": null,
@@ -75615,7 +75663,7 @@
       },
       {
         "id": "wkBPjCNx3zs",
-        "title": "THE STUDIO GOES WILD WITH @CanaldoEmershow's GOAL AT SELEFLA 🤯🤣 #flamengo #flamengotv",
+        "title": "E O ESTÚDIO VAI A LOUCURA COM O GOL DO ⁨@CanaldoEmershow⁩  NO SELEFLA 🤯🤣 #flamengo #flamengotv",
         "url": "https://www.youtube.com/shorts/wkBPjCNx3zs",
         "live_status": null,
         "duration": null,
@@ -75647,7 +75695,7 @@
       },
       {
         "id": "dP5mUOpsPFM",
-        "title": "FLAMENGO TV WENT TO WATCH LA CELESTE WITH THE FANS, CHECK OUT THIS BANTER 🇺🇾🤣 #flamengo #flamengotv",
+        "title": "A FLAMENGO TV FOI ASSISTIR LA CELESTE COM A TORCIDA, PEGA SÓ ESSA RESENHA 🇺🇾🤣 #flamengo #flamengotv",
         "url": "https://www.youtube.com/shorts/dP5mUOpsPFM",
         "live_status": null,
         "duration": null,
@@ -75671,7 +75719,7 @@
       },
       {
         "id": "2igi045TOTc",
-        "title": "REBECA ANDRADE IS BACK! ✨ #flamengo #teamflamengo",
+        "title": "REBECA ANDRADE ESTÁ DE VOLTA! ✨ #flamengo #timeflamengo",
         "url": "https://www.youtube.com/shorts/2igi045TOTc",
         "live_status": null,
         "duration": null,
@@ -75679,7 +75727,7 @@
       },
       {
         "id": "S3nFTp_Mx7w",
-        "title": "THE FANS ROASTED THE KING ON THE DEBUT LIVE STREAM OF SELEFLA 🔴⚫🤣 #flamengo #flamengotv",
+        "title": "A GALERA PEGOU NO PÉ DO REI NA LIVE DE ESTREIA DO SELEFLA 🔴⚫🤣 #flamengo #flamengotv",
         "url": "https://www.youtube.com/shorts/S3nFTp_Mx7w",
         "live_status": null,
         "duration": null,
@@ -75711,7 +75759,7 @@
       },
       {
         "id": "o5GrDex51P4",
-        "title": "WHAT IF BRAZIL WINS A SIXTH TITLE? 🇧🇷 THE FLAMENGO SQUAD SHARES WHAT THEY’LL DO IF BRAZIL WINS TH...",
+        "title": "E SE O BRASIL FOR HEXA? 🇧🇷 O TIME FLAMENGO CONTA O QUE ELES VÃO FAZER SE O BRASIL GANHAR A COPA.",
         "url": "https://www.youtube.com/shorts/o5GrDex51P4",
         "live_status": null,
         "duration": null,
@@ -75727,7 +75775,7 @@
       },
       {
         "id": "ScmYhl_SzpE",
-        "title": "MEMORY CHALLENGE ON FLAMENGO TV! 🔴⚫ #flamengo #flamengotv",
+        "title": "DESAFIO DA MEMÓRIA NA FLAMENGO TV! 🔴⚫ #flamengo #flamengotv",
         "url": "https://www.youtube.com/shorts/ScmYhl_SzpE",
         "live_status": null,
         "duration": null,
@@ -75735,7 +75783,7 @@
       },
       {
         "id": "klDzx_-9TKE",
-        "title": "TACTICAL EXPOSED: BRAZIL VS. MOROCCO ON FLAMENGO TV! 🏆🔴⚫ THE CUP HAS BEGUN! #flamengo #flamengotv",
+        "title": "EXPOSED TÁTICO DE BRASIL X MARROCOS NA FLAMENGO TV! 🏆🔴⚫ COMEÇOU A COPA! #flamengo #flamengotv",
         "url": "https://www.youtube.com/shorts/klDzx_-9TKE",
         "live_status": null,
         "duration": null,
@@ -75807,7 +75855,7 @@
       },
       {
         "id": "6zLia2ZvmLM",
-        "title": "RONDINELLI EXPLAINS HOW HE ENDED UP IN DEFENSE! MENGOCAST ON FLAMENGO TV! 🔴⚫ #flamengo #flamengotv",
+        "title": "RONDINELLI EXPLICA COMO FOI PARAR NA ZAGA! MENGOCAST NA FLAMENGO TV! 🔴⚫ #flamengo #flamengotv",
         "url": "https://www.youtube.com/shorts/6zLia2ZvmLM",
         "live_status": null,
         "duration": null,
@@ -75839,7 +75887,7 @@
       },
       {
         "id": "B94ACzSbLv8",
-        "title": "EXTRA SPECIAL MENGOCAST WITH NEGUINHO DA BEIJA-FLOR! ❤️🖤 #flamengo #flamengotv",
+        "title": "MENGOCAST ESPECIAL DEMAIS COM NEGUINHO DA BEIJA-FLOR! ❤️🖤 #flamengo #flamengotv",
         "url": "https://www.youtube.com/shorts/B94ACzSbLv8",
         "live_status": null,
         "duration": null,
@@ -75855,7 +75903,7 @@
       },
       {
         "id": "J_N1w0q5h-8",
-        "title": "OS CONVOCADOS. A SELEFLA VAI ENTRAR EM CAMPO! 🇧🇷🇺🇾🇪🇨🇨🇴 #flamengo #flamengotv",
+        "title": "THE SELECTED PLAYERS. THE SELECTION IS ABOUT TO TAKE THE FIELD! 🇧🇷🇺🇾🇪🇨🇨🇴 #flamengo #flamengotv",
         "url": "https://www.youtube.com/shorts/J_N1w0q5h-8",
         "live_status": null,
         "duration": null,
@@ -76303,7 +76351,7 @@
       },
       {
         "id": "du1qBWS8-Ks",
-        "title": "WHAT CAN'T BE MISSING FROM YOUR SUITCASE? 💼 INTRODUCING: THE STARS OF #flaginástica AT THE TROFÉU...",
+        "title": "O QUE NÃO PODE FALTAR NA SUA MALA? 💼 APRESENTANDO: AS ESTRELAS DA #flaginástica NO TROFÉU BRASIL!",
         "url": "https://www.youtube.com/shorts/du1qBWS8-Ks",
         "live_status": null,
         "duration": null,
@@ -76751,7 +76799,7 @@
       },
       {
         "id": "Zfz0suWCZBQ",
-        "title": "MENGOCAST COM JOSÉ BOTO NO AR, NAÇÃO! 🔴⚫ #flamengo #flamengotv #mengocast",
+        "title": "MENGOCAST WITH JOSÉ BOTO IS ON AIR, NATION! 🔴⚫ #flamengo #flamengotv #mengocast",
         "url": "https://www.youtube.com/shorts/Zfz0suWCZBQ",
         "live_status": null,
         "duration": null,
@@ -76863,7 +76911,7 @@
       },
       {
         "id": "RfEuJjEYfM8",
-        "title": "FLAPRESS IS ON AIR WITH ALL THE HIGHLIGHTS FROM MENGÃO'S WEEK! 🔴⚫ #flamengo #flamengotv",
+        "title": "FLAPRESS NO AR COM TUDO DA SEMANA DO MENGÃO! 🔴⚫ #flamengo #flamengotv",
         "url": "https://www.youtube.com/shorts/RfEuJjEYfM8",
         "live_status": null,
         "duration": null,
@@ -77223,7 +77271,7 @@
       },
       {
         "id": "egM1AoShVgo",
-        "title": "REVIEW AND MANY STORIES WITH FERNANDO ON MENGOCAST! FULL EPISODE ON FLAMENGOTV! 🔴⚫",
+        "title": "RESENHA E MUITAS HISTÓRIAS COM FERNANDO NO MENGOCAST! EPISÓDIO COMPLETO NA FLAMENGOTV!” 🔴⚫",
         "url": "https://www.youtube.com/shorts/egM1AoShVgo",
         "live_status": null,
         "duration": null,
@@ -77287,7 +77335,7 @@
       },
       {
         "id": "ZVKf1oQIkw4",
-        "title": "Strategic Partnerships. Understand how Flamengo chooses the brands that appear on our jersey! #fl...",
+        "title": "PARCERIAS ESTRATÉGICAS. ENTENDA COMO O MENGÃO ESCOLHE AS MARCAS QUE ESTAMPAM NOSSO MANTO! #flamengo",
         "url": "https://www.youtube.com/shorts/ZVKf1oQIkw4",
         "live_status": null,
         "duration": null,
@@ -77327,7 +77375,7 @@
       },
       {
         "id": "HDVg6GjoYfU",
-        "title": "TREINO DE UM JEITO DIFERENTE HOJE, COM JORGINHO MICROFONADO 🤣💪 #treino #flamengo #flamengotv",
+        "title": "Training in a different way today, with Jorginho on the microphone 🤣💪 #training #flamengo #flamen...",
         "url": "https://www.youtube.com/shorts/HDVg6GjoYfU",
         "live_status": null,
         "duration": null,
@@ -77335,7 +77383,7 @@
       },
       {
         "id": "DHN0cFex0CY",
-        "title": "\"We try to bring in the player who will play and who will perfectly fit into our squad.\"",
+        "title": "\"NÓS TENTAMOS TRAZER AQUELE JOGADOR QUE VAI JOGAR E QUE VAI COMPOR PERFEITAMENTE O ELENCO DA GENTE\"",
         "url": "https://www.youtube.com/shorts/DHN0cFex0CY",
         "live_status": null,
         "duration": null,
@@ -77407,7 +77455,7 @@
       },
       {
         "id": "snpKuJ9CROU",
-        "title": "João Guilherme and Reikrauss welcome Toró to Mengocast! 🎙️🔴⚫ #mengocast #flamengo #flamengotv",
+        "title": "JOÃO GUILHERME E REIKRAUSS RECEBEM TORÓ NO MENGOCAST! 🎙️🔴⚫ #mengocast #flamengo #flamengotv",
         "url": "https://www.youtube.com/shorts/snpKuJ9CROU",
         "live_status": null,
         "duration": null,
@@ -77431,7 +77479,7 @@
       },
       {
         "id": "EP_H0XKIyg8",
-        "title": "O JOGO TATICAMENTE PERFEITO! 🔴⚫ #flamengo #flamengotv #mengocast",
+        "title": "The tactically perfect game! 🔴⚫ #flamengo #flamengotv #mengocast",
         "url": "https://www.youtube.com/shorts/EP_H0XKIyg8",
         "live_status": null,
         "duration": null,
@@ -77447,7 +77495,7 @@
       },
       {
         "id": "Ptedbx67rw4",
-        "title": "RAIO-X DA LIBERTADORES, ARBITRAGEM POLÊMICA E TUDO SOBRE A SEMANA DO FLAMENGO NO FLAPRESS!",
+        "title": "X-RAY OF THE LIBERTADORES CUP, CONTROVERSIAL REFEREEING AND EVERYTHING ABOUT FLAMENGO'S WEEK ON F...",
         "url": "https://www.youtube.com/shorts/Ptedbx67rw4",
         "live_status": null,
         "duration": null,
@@ -77751,7 +77799,7 @@
       },
       {
         "id": "ygV5z0XZWIQ",
-        "title": "Zico and Pet's taunts paid off! 🤣 What a goal, my defender! #flamengo #flamengotv",
+        "title": "A CORNETADA DO ZICO E DO PET DEU RESULTADO! 🤣 QUE GOLAÇO, MEU ZAGUEIRO!  #flamengo #flamengotv",
         "url": "https://www.youtube.com/shorts/ygV5z0XZWIQ",
         "live_status": null,
         "duration": null,
@@ -77783,7 +77831,7 @@
       },
       {
         "id": "HlWq8Ic5SQE",
-        "title": "Don't keep an eye on it, you'll see... Lino will go there and save it! 🤪 #flamengo #mengaomalvada...",
+        "title": "NÃO FICA DE OLHO PRA TU VER… O LINO VAI LÁ E GUARDA! 🤪 #flamengo #mengaomalvadao #flamengotv",
         "url": "https://www.youtube.com/shorts/HlWq8Ic5SQE",
         "live_status": null,
         "duration": null,
@@ -78135,7 +78183,7 @@
       },
       {
         "id": "GvKMybBN9go",
-        "title": "MENGOCAST IS ON AIR, NATION! JOÃO GUILHERME AND REIKRAUSS WELCOME BIA TAVARES, ROWING ATHLETE FRO...",
+        "title": "MENGOCAST NO AR, NAÇÃO! JOÃO GUILHERME E REIKRAUSS RECEBEM BIA TAVARES, ATLETA DO REMO DO MENGÃO🚣‍♀️",
         "url": "https://www.youtube.com/shorts/GvKMybBN9go",
         "live_status": null,
         "duration": null,
@@ -78247,7 +78295,7 @@
       },
       {
         "id": "gP4Zayeicqk",
-        "title": "The day Olivinha scored 96 points in a historic performance 🏀🔥 #flamengo #flabasquete",
+        "title": "O DIA EM QUE OLIVINHA ANOTOU 96 PONTOS EM UMA ATUAÇÃO HISTÓRICA 🏀🔥 #flamengo #flabasquete",
         "url": "https://www.youtube.com/shorts/gP4Zayeicqk",
         "live_status": null,
         "duration": null,
@@ -78583,7 +78631,7 @@
       },
       {
         "id": "952jikjmZ98",
-        "title": "BASTIDORES DE UM DIA DE GRAVAÇÃO COM ZICO, FLÁVIA SARAIVA E REBECA ANDRADE 🤸‍♀️🔴⚫️ #flamengo",
+        "title": "Behind the scenes of a day of filming with Zico, Flávia Saraiva and Rebeca Andrade 🤸‍♀️🔴⚫️ #flamengo",
         "url": "https://www.youtube.com/shorts/952jikjmZ98",
         "live_status": null,
         "duration": null,
@@ -78695,7 +78743,7 @@
       },
       {
         "id": "koA0rIU0-nk",
-        "title": "CHEGADA NO MARACA! HOJE É DIA DE FLAMENGO ❤️🖤 #flamengo #flamengotv",
+        "title": "ARRIVAL AT MARACANÃ! TODAY IS FLAMENGO DAY ❤️🖤 #flamengo #flamengotv",
         "url": "https://www.youtube.com/shorts/koA0rIU0-nk",
         "live_status": null,
         "duration": null,
@@ -78711,7 +78759,7 @@
       },
       {
         "id": "OpawWlLzYqc",
-        "title": "Tactical analysis of the Flamengo vs. Internacional match, for the second round of the 2026 Brazi...",
+        "title": "EXPOSED TÁTICO DO CONFRONTO FLAMENGO X INTERNACIONAL, PELA SEGUNDA RODADA DO BRASILEIRÃO 2026 🔴⚫",
         "url": "https://www.youtube.com/shorts/OpawWlLzYqc",
         "live_status": null,
         "duration": null,
@@ -78735,7 +78783,7 @@
       },
       {
         "id": "6p-n7Rsr6gI",
-        "title": "PRONUNCIAMENTO DO PRESIDENTE BAP EM DEFESA DOS CLUBES ASSOCIATIVOS. ASSISTA COMPLETO NA FLAMENGO TV!",
+        "title": "Statement by President BAP in defense of association-based clubs. Watch the full video on Flameng...",
         "url": "https://www.youtube.com/shorts/6p-n7Rsr6gI",
         "live_status": null,
         "duration": null,
@@ -78927,7 +78975,7 @@
       },
       {
         "id": "xHyZInV6M2Q",
-        "title": "RONDINELLI'S REVIEW: RONDINELLI TALKS ABOUT THE FORMATION OF THE ZICO GENERATION! 🔴⚫ #flamengo #f...",
+        "title": "RESENHA DO GALINHO: RONDINELLI FALA SOBRE FORMAÇÃO DA GERAÇÃO ZICO! 🔴⚫ #flamengo #flamengotv",
         "url": "https://www.youtube.com/shorts/xHyZInV6M2Q",
         "live_status": null,
         "duration": null,
@@ -79199,7 +79247,7 @@
       },
       {
         "id": "H8PlYO5jwtw",
-        "title": "Giovanna Santos tells on Mengocast how she started in judo! 🥋🔴⚫ #flamengo #flamengotv #mengocast",
+        "title": "GIOVANNA SANTOS CONTA NO MENGOCAST COMO COMEÇOU NO JUDÔ! 🥋🔴⚫ #flamengo #flamengotv #mengocast",
         "url": "https://www.youtube.com/shorts/H8PlYO5jwtw",
         "live_status": null,
         "duration": null,
@@ -79399,7 +79447,7 @@
       },
       {
         "id": "cTYupxLp4_8",
-        "title": "LEARN MORE ABOUT 'THE WALLS OF GÁVEA - BEING FLAMENGO' 🔴⚫ #flamengo #flamengotv",
+        "title": "CONHEÇA MAIS SOBRE OS 'MUROS DA GÁVEA - SER FLAMENGO' 🔴⚫ #flamengo #flamengotv",
         "url": "https://www.youtube.com/shorts/cTYupxLp4_8",
         "live_status": null,
         "duration": null,
@@ -79999,7 +80047,7 @@
       },
       {
         "id": "qB-BjZYFY_0",
-        "title": "A message from Léo Pereira after winning the fourth Libertadores title 🏆❤️🖤 #flamengo #flamengotv",
+        "title": "RECADO DO LÉO PEREIRA APÓS A CONQUISTA DO TETRA DA LIBERTADORES 🏆❤️🖤 #flamengo #flamengotv",
         "url": "https://www.youtube.com/shorts/qB-BjZYFY_0",
         "live_status": null,
         "duration": null,
@@ -80007,7 +80055,7 @@
       },
       {
         "id": "nWu8dDZBTQE",
-        "title": "YOU'RE FORGIVEN, CHAMPION! 😂❤️🖤 #flamengo #flamengotv",
+        "title": "TÁ PERDOADO, CRAQUE! 😂❤️🖤 #flamengo #flamengotv",
         "url": "https://www.youtube.com/shorts/nWu8dDZBTQE",
         "live_status": null,
         "duration": null,
@@ -80303,7 +80351,7 @@
       },
       {
         "id": "RPC_HoPrBZo",
-        "title": "HOJE É DIA DE FLAMENGO NA FINAL DA LIBERTADORES 🏆🔴⚫ #flamengo #flamengotv",
+        "title": "TODAY IS FLAMENGO DAY IN THE LIBERTADORES FINAL 🏆🔴⚫ #flamengo #flamengotv",
         "url": "https://www.youtube.com/shorts/RPC_HoPrBZo",
         "live_status": null,
         "duration": null,
@@ -80351,7 +80399,7 @@
       },
       {
         "id": "zslEHVM0dVg",
-        "title": "QUIZ DO @marcovitor15 COM A TORCIDA EM LIMA: SERÁ QUE ACERTARAM TODOS OS JOGADORES? 😂 #flamengo",
+        "title": "QUIZ BY @marcovitor15 WITH THE FANS IN LIMA: DID THEY GUESS ALL THE PLAYERS RIGHT? 😂 #flamengo",
         "url": "https://www.youtube.com/shorts/zslEHVM0dVg",
         "live_status": null,
         "duration": null,
@@ -80511,7 +80559,7 @@
       },
       {
         "id": "tHJ-UDvBvPg",
-        "title": "6 DAYS! THE FINAL IS JUST AROUND THE CORNER! 🔴⚫🏆 #flamengo #flamengotv",
+        "title": "6 DIAS! A FINAL TÁ LOGO ALI! 🔴⚫🏆 #flamengo #flamengotv",
         "url": "https://www.youtube.com/shorts/tHJ-UDvBvPg",
         "live_status": null,
         "duration": null,
@@ -80519,7 +80567,7 @@
       },
       {
         "id": "OTXu5uahpS8",
-        "title": "That pre-game chat with @marcovitor15 🔴⚫ #flamengo #flamengotv",
+        "title": "AQUELA RESENHINHA PRÉ-JOGO COM O @marcovitor15 🔴⚫#flamengo #flamengotv",
         "url": "https://www.youtube.com/shorts/OTXu5uahpS8",
         "live_status": null,
         "duration": null,
@@ -80583,7 +80631,7 @@
       },
       {
         "id": "OhcLvPhWsSM",
-        "title": "THREE MORE POINTS. WE CONTINUE! #gameday #flamengo #flamengotv",
+        "title": "MAIS TRÊS PONTOS. SEGUIMOS! #diadejogo #flamengo #flamengotv",
         "url": "https://www.youtube.com/shorts/OhcLvPhWsSM",
         "live_status": null,
         "duration": null,
@@ -80623,7 +80671,7 @@
       },
       {
         "id": "Ix47zDea_OM",
-        "title": "Black Awareness Day 🔴⚫ #flamengo #flamengotv",
+        "title": "DIA DA CONSCIÊNCIA NEGRA 🔴⚫ #flamengo #flamengotv",
         "url": "https://www.youtube.com/shorts/Ix47zDea_OM",
         "live_status": null,
         "duration": null,
@@ -80663,7 +80711,7 @@
       },
       {
         "id": "RNtgi5ck_eI",
-        "title": "O DESAFIO MAIOR ESTAVA AQUI NO FLAMENGO 🔴⚫ #resenhadogalinho #flamengo #flamengotv",
+        "title": "The biggest challenge was here at Flamengo 🔴⚫ #resenhadogalinho #flamengo #flamengotv",
         "url": "https://www.youtube.com/shorts/RNtgi5ck_eI",
         "live_status": null,
         "duration": null,
@@ -80767,7 +80815,7 @@
       },
       {
         "id": "vulpSgCnVm4",
-        "title": "ALL ABOUT FLAMENGO'S WEEK. FLAPRESS IS ON AIR!",
+        "title": "TUDO SOBRE A SEMANA DO MENGÃO. FLAPRESS NO AR!",
         "url": "https://www.youtube.com/shorts/vulpSgCnVm4",
         "live_status": null,
         "duration": null,
@@ -80791,7 +80839,7 @@
       },
       {
         "id": "MxCW8QyaKYo",
-        "title": "Hesitate in front of BH and you'll see! ⚡️ #flamengo #flamengotv",
+        "title": "VACILA NA FRENTE DO BH PRA TU VER! ⚡️ #flamengo #flamengotv",
         "url": "https://www.youtube.com/shorts/MxCW8QyaKYo",
         "live_status": null,
         "duration": null,
@@ -81271,7 +81319,7 @@
       },
       {
         "id": "fsJVj4tdfX0",
-        "title": "TEMOS UMA SELEÇÃO URUGUAIA NO MENGÃO! 🇺🇾 #mengocast #flamengotv #flamengo",
+        "title": "WE HAVE A URUGUAYAN TEAM AT MENGÃO! 🇺🇾 #mengocast #flamengotv #flamengo",
         "url": "https://www.youtube.com/shorts/fsJVj4tdfX0",
         "live_status": null,
         "duration": null,
@@ -81423,7 +81471,7 @@
       },
       {
         "id": "dD9ueG_KwiY",
-        "title": "FÉ NO MENGO! VAI SER NA RAÇA! 🔴⚫ #memengo #flamengotv #flamengo",
+        "title": "FAITH IN MENGO! IT WILL BE BY RACE! 🔴⚫ #memengo #flamengotv #flamengo",
         "url": "https://www.youtube.com/shorts/dD9ueG_KwiY",
         "live_status": null,
         "duration": null,
@@ -81431,7 +81479,7 @@
       },
       {
         "id": "eCtRm_dA298",
-        "title": "MARCELO CAMPOS PINTO EXPLAINS THAT CLUBS CAN VETO SITUATIONS, ACCORDING TO THE LIBRA STATUTE.",
+        "title": "MARCELO CAMPOS PINTO EXPLICA QUE CLUBES PODEM VETAR SITUAÇÕES, SEGUNDO O ESTATUTO DA LIBRA.",
         "url": "https://www.youtube.com/shorts/eCtRm_dA298",
         "live_status": null,
         "duration": null,
@@ -81455,7 +81503,7 @@
       },
       {
         "id": "68IhCX5Bgx4",
-        "title": "DOES FLAMENGO WANT EVERYTHING FOR THEMSELVES? #mengocast #flamengotv #flamengo",
+        "title": "O FLAMENGO QUER TUDO PARA SI? #mengocast #flamengotv #flamengo",
         "url": "https://www.youtube.com/shorts/68IhCX5Bgx4",
         "live_status": null,
         "duration": null,
@@ -81511,7 +81559,7 @@
       },
       {
         "id": "q46t4ln8t04",
-        "title": "CONFIRA A APRESENTAÇÃO DO COMPARATIVO ENTRE AS PROPOSTAS PARA A DIVISÃO DAS RECEITAS DE TRANSMISSÃO.",
+        "title": "CHECK OUT THE PRESENTATION OF THE COMPARISON BETWEEN THE PROPOSALS FOR THE DIVISION OF TRANSMISSI...",
         "url": "https://www.youtube.com/shorts/q46t4ln8t04",
         "live_status": null,
         "duration": null,
@@ -81519,7 +81567,7 @@
       },
       {
         "id": "nGpcHAlmSBQ",
-        "title": "QUEM ROSSI E RAUL JÁ ENFRENTARAM EM CAMPO? 🥅🔴⚫ #resenhadogalinho #flamengotv #flamengo",
+        "title": "WHO HAVE ROSSI AND RAUL FACED ON THE FIELD? 🥅🔴⚫ #resenhadogalinho #flamengotv #flamengo",
         "url": "https://www.youtube.com/shorts/nGpcHAlmSBQ",
         "live_status": null,
         "duration": null,
@@ -81567,7 +81615,7 @@
       },
       {
         "id": "hk22tZT0pug",
-        "title": "JOGAR A LIBERTADORES É UMA ADRENALINA DIFERENTE! 🏆🔴⚫ #mengocast #flamengo #flamengotv",
+        "title": "PLAYING THE LIBERTADORES IS A DIFFERENT ADRENALINE! 🏆🔴⚫ #mengocast #flamengo #flamengotv",
         "url": "https://www.youtube.com/shorts/hk22tZT0pug",
         "live_status": null,
         "duration": null,
@@ -81615,7 +81663,7 @@
       },
       {
         "id": "9yzFusnnceI",
-        "title": "KEEP WORKING AND SHOWING CONFIDENCE ON THE FIELD 💪🔴⚫ #training #flamengo #flamengotv",
+        "title": "CONTINUAR TRABALHANDO E DEMONSTRANDO CONFIANÇA DENTRO DE CAMPO 💪🔴⚫ #treino #flamengo #flamengotv",
         "url": "https://www.youtube.com/shorts/9yzFusnnceI",
         "live_status": null,
         "duration": null,
@@ -81647,7 +81695,7 @@
       },
       {
         "id": "Si4iW0GC2D4",
-        "title": "PÓS-JOGO CONTRA O GRÊMIO ERA DM NA CERTA 😂 #flamengo #flamengotv #mengocast",
+        "title": "POST-GAME AGAINST GRÊMIO IT WAS DEFINITELY A DM 😂 #flamengo #flamengotv #mengocast",
         "url": "https://www.youtube.com/shorts/Si4iW0GC2D4",
         "live_status": null,
         "duration": null,
@@ -81679,7 +81727,7 @@
       },
       {
         "id": "-FK00muCprI",
-        "title": "ISAQUIAS CONTA UM POUCO DE SUA ROTINA, DA SUA HISTÓRIA NO ESPORTE E DOS SEUS PROJETOS PARA O FUTURO!",
+        "title": "ISAQUIAS TELLS US A LITTLE ABOUT HIS ROUTINE, HIS HISTORY IN SPORTS AND HIS PROJECTS FOR THE FUTURE!",
         "url": "https://www.youtube.com/shorts/-FK00muCprI",
         "live_status": null,
         "duration": null,
@@ -81687,7 +81735,7 @@
       },
       {
         "id": "horMdmGyCjs",
-        "title": "BEST GAMES OF SÁVIO WEARING THE SACRED MANTLE ❤️🖤 #flamengo #flamengotv #mengocast",
+        "title": "MELHORES JOGOS DO SÁVIO VESTINDO O MANTO SAGRADO ❤️🖤 #flamengo #flamengotv #mengocast",
         "url": "https://www.youtube.com/shorts/horMdmGyCjs",
         "live_status": null,
         "duration": null,
@@ -81703,7 +81751,7 @@
       },
       {
         "id": "Qscn4muoZcU",
-        "title": "SÁVIO TELLS WHAT IT WAS LIKE TO BE ON THE FIELD WITH ROMÁRIO ⚽🔴⚫ #flamengo #flamengotv #mengocast",
+        "title": "SÁVIO CONTA COMO ERA ESTAR EM CAMPO COM ROMÁRIO ⚽🔴⚫ #flamengo #flamengotv #mengocast",
         "url": "https://www.youtube.com/shorts/Qscn4muoZcU",
         "live_status": null,
         "duration": null,
@@ -81759,7 +81807,7 @@
       },
       {
         "id": "vTA3d2UnUYU",
-        "title": "CLUBE DE REGATAS DO FLAMENGO CLASSIFICADO PARA A SEMIFINAL DA LIBERTADORES 🔴⚫ #flamengo #flamengotv",
+        "title": "FLAMENGO REGATAS CLUB QUALIFIED FOR THE LIBERTADORES SEMI-FINAL 🔴⚫ #flamengo #flamengotv",
         "url": "https://www.youtube.com/shorts/vTA3d2UnUYU",
         "live_status": null,
         "duration": null,
@@ -81839,7 +81887,7 @@
       },
       {
         "id": "F2OUfmEoZCo",
-        "title": "JORGINHO IS BACK TO HELP MENGÃO CONFIRM THEIR PLACE IN THE SEMI-FINAL OF THE LIBERTA! #flamengo",
+        "title": "O JORGINHO TÁ DE VOLTA PRA AJUDAR O MENGÃO A CONFIRMAR A VAGA NAS SEMI DA LIBERTA! #flamengo",
         "url": "https://www.youtube.com/shorts/F2OUfmEoZCo",
         "live_status": null,
         "duration": null,
@@ -81975,7 +82023,7 @@
       },
       {
         "id": "7gwinRHfti8",
-        "title": "AYRTON LUCAS SPEAKS OUT: THE FANS MAKE THE DIFFERENCE! #flamengo #flamengotv #soccer",
+        "title": "O AYRTON LUCAS DEU O PAPO: A NAÇÃO FAZ A DIFERENÇA!  #flamengo #flamengotv #futebol",
         "url": "https://www.youtube.com/shorts/7gwinRHfti8",
         "live_status": null,
         "duration": null,
@@ -82007,7 +82055,7 @@
       },
       {
         "id": "E36YAEUzyOs",
-        "title": "#flabasquete's debut game at the World Cup in Singapore is on #flamengotv, live and with images! 🏀❤🖤",
+        "title": "JOGO DE ESTREIA DO #flabasquete NO MUNDIAL EM SINGAPURA É NA #flamengotv, AO VIVO E COM IMAGENS! 🏀❤🖤",
         "url": "https://www.youtube.com/shorts/E36YAEUzyOs",
         "live_status": null,
         "duration": null,
@@ -82055,7 +82103,7 @@
       },
       {
         "id": "S1G5E5yHiqY",
-        "title": "The strength of the Nation! ❤️🖤 Visit peticao.flamengo.com.br and sign now #NacaoNaONU #flamengo",
+        "title": "A força da Nação! ❤️🖤 Acesse peticao.flamengo.com.br e assine agora #NacaoNaONU  #flamengo",
         "url": "https://www.youtube.com/shorts/S1G5E5yHiqY",
         "live_status": null,
         "duration": null,
@@ -82095,7 +82143,7 @@
       },
       {
         "id": "ju89OB3tw8c",
-        "title": "New goal: 1 million signatures! Visit peticao.flamengo.com.br and sign! #NacaoNaONU #flamengo",
+        "title": "Nova meta: 1 milhão de assinaturas! Acesse peticao.flamengo.com.br e assine! #NacaoNaONU  #flamengo",
         "url": "https://www.youtube.com/shorts/ju89OB3tw8c",
         "live_status": null,
         "duration": null,
@@ -82119,7 +82167,7 @@
       },
       {
         "id": "lwCtijzI02E",
-        "title": "LEO ORTIZ AND ALEXEY GAVE THE CHAT, PEOPLE! #flabasquete GAMES IN THE WORLD CUP ARE ON #flamengot...",
+        "title": "O LÉO ORTIZ E O ALEXEY DERAM O PAPO, NAÇÃO! JOGOS DO #flabasquete  NO MUNDIAL É NA #flamengotv! ❤🖤",
         "url": "https://www.youtube.com/shorts/lwCtijzI02E",
         "live_status": null,
         "duration": null,
@@ -82127,7 +82175,7 @@
       },
       {
         "id": "2O6HHzLB2ms",
-        "title": "#flabasquete LEAVING FOR SINGAPORE TO COMPETE IN THE INTERCONTINENTAL BASKETBALL CUP 🏀🔴⚫",
+        "title": "O #flabasquete EMBARCANDO PARA SINGAPURA PARA DISPUTAR A COPA INTERCONTINENTAL DE BASQUETE 🏀🔴⚫",
         "url": "https://www.youtube.com/shorts/2O6HHzLB2ms",
         "live_status": null,
         "duration": null,
@@ -82231,7 +82279,7 @@
       },
       {
         "id": "JlQeiQ-G17U",
-        "title": "GETTING TO KNOW A LITTLE MORE ABOUT OUR CT INSIDE THE NEST 🔴⚫ #flamengo",
+        "title": "CONHECENDO UM POUCO MAIS DO NOSSO CT NO POR DENTRO DO NINHO 🔴⚫ #flamengo",
         "url": "https://www.youtube.com/shorts/JlQeiQ-G17U",
         "live_status": null,
         "duration": null,
@@ -82271,7 +82319,7 @@
       },
       {
         "id": "j63iE3zAKvI",
-        "title": "\"ARTIFICIAL INTELLIGENCE WILL NEVER BE ABLE TO REPLACE A SPORT\" 🔴⚫ #resenhadogalinho",
+        "title": "\"A INTELIGÊNCIA ARTIFICIAL NUNCA VAI CONSEGUIR SUBSTITUIR UM ESPORTE\" 🔴⚫ #resenhadogalinho",
         "url": "https://www.youtube.com/shorts/j63iE3zAKvI",
         "live_status": null,
         "duration": null,
@@ -82311,7 +82359,7 @@
       },
       {
         "id": "YKWLk9qsuY0",
-        "title": "TER VENCIDO MUITAS VEZES PELO FLAMENGO FOI TÃO IMPORTANTE QUANTO A MINHA MEDALHA OLÍMPICA DE OURO ❤🖤",
+        "title": "HAVING WON MANY TIMES FOR FLAMENGO WAS AS IMPORTANT AS MY OLYMPIC GOLD MEDAL ❤🖤",
         "url": "https://www.youtube.com/shorts/YKWLk9qsuY0",
         "live_status": null,
         "duration": null,
@@ -82343,7 +82391,7 @@
       },
       {
         "id": "OA9W4m3R3vQ",
-        "title": "ADVICE ATHIRSON RECEIVED FROM ZICO 😉🔴⚫ #flamengo #flamengotv #mengocast",
+        "title": "CONSELHO QUE ATHIRSON RECEBEU DO ZICO 😉🔴⚫ #flamengo #flamengotv #mengocast",
         "url": "https://www.youtube.com/shorts/OA9W4m3R3vQ",
         "live_status": null,
         "duration": null,
@@ -82375,7 +82423,7 @@
       },
       {
         "id": "6eore54rDLI",
-        "title": "IT'S OFF TO THE WORLD! TELL ME, NATION: WHO WOULD YOU LIKE (OR WOULDN'T) TO TRAVEL TO SPAIN NEXT ...",
+        "title": "PARTIU MUNDIAL! DIZ AÍ, NAÇÃO: QUEM VOCÊS GOSTARIAM (OU NÃO) DE VIAJAR DO LADO PRA ESPANHA 😂",
         "url": "https://www.youtube.com/shorts/6eore54rDLI",
         "live_status": null,
         "duration": null,
@@ -82487,7 +82535,7 @@
       },
       {
         "id": "OHr_RNyMkoQ",
-        "title": "IT WAS MARKED IN HISTORY, CHILDREN! 🏆🌏 #flamengo #garotosdoninho",
+        "title": "FICOU MARCADO NA HISTÓRIA, CRIAS! 🏆🌏 #flamengo #garotosdoninho",
         "url": "https://www.youtube.com/shorts/OHr_RNyMkoQ",
         "live_status": null,
         "duration": null,
@@ -82567,7 +82615,7 @@
       },
       {
         "id": "YODNjRwq9g4",
-        "title": "HONORING THE MANTLE IS THE MAIN THING ON THE FIELD! 🔴⚫ #flamengo #flamengotv #resenhadogalinho",
+        "title": "HONRAR O MANTO É O PRINCIPAL DENTRO DE CAMPO! 🔴⚫ #flamengo #flamengotv #resenhadogalinho",
         "url": "https://www.youtube.com/shorts/YODNjRwq9g4",
         "live_status": null,
         "duration": null,
@@ -82623,7 +82671,7 @@
       },
       {
         "id": "nGtm7u9Au3c",
-        "title": "FILIPE LUÍS WAS BOUGHT BY ATLÉTICO DE MADRID EVEN THOUGH HE WAS INJURED, WITH A BROKEN LEG 🔴⚫ #fl...",
+        "title": "FILIPE LUÍS FOI COMPRADO PELO ATLÉTICO DE MADRID MESMO LESIONADO, COM A PERNA QUEBRADA 🔴⚫ #flamengo",
         "url": "https://www.youtube.com/shorts/nGtm7u9Au3c",
         "live_status": null,
         "duration": null,
@@ -82663,7 +82711,7 @@
       },
       {
         "id": "15NFuvZpxBA",
-        "title": "CELEBRATE, CHILDREN!! IT'S A TWO-TIME WORLD CHAMPIONSHIP! 🔴⚫ #flamengo #flamengotv #garotosdoninho",
+        "title": "COMEMOREM, CRIASSS!! É BICAMPEÃO MUNDIALLL! 🔴⚫ #flamengo #flamengotv #garotosdoninho",
         "url": "https://www.youtube.com/shorts/15NFuvZpxBA",
         "live_status": null,
         "duration": null,
@@ -84023,7 +84071,7 @@
       },
       {
         "id": "QJ4k2MCfuJk",
-        "title": "HAPPY BIRTHDAY AYRTON LUCAS! THE BOYS ONLY MESS WITH WHO THEY LOVE! 🎂🥳💋 #flamengo #training",
+        "title": "FELIZ ANIVERSÁRIO AYRTON LUCAS! A RAPAZIADA SÓ PERTURBA QUEM ELES AMAM! 🎂🥳💋 #flamengo #treino",
         "url": "https://www.youtube.com/shorts/QJ4k2MCfuJk",
         "live_status": null,
         "duration": null,
@@ -84743,7 +84791,7 @@
       },
       {
         "id": "7Hfq207b_WU",
-        "title": "OVEJA, FLAMENGO BASKETBALL COACH, RECALLS STORY WITH KOBE BRYANT 🏀🔴⚫ #flamengo #flabasquete",
+        "title": "OVEJA, TÉCNICO DO FLABASQUETE, RELEMBRA HISTÓRIA COM KOBE BRYANT 🏀🔴⚫ #flamengo #flabasquete",
         "url": "https://www.youtube.com/shorts/7Hfq207b_WU",
         "live_status": null,
         "duration": null,
@@ -85167,7 +85215,7 @@
       },
       {
         "id": "NdU3pC0Fn1M",
-        "title": "THE FAREWELL MATCH ♥️🖤 #flamengo",
+        "title": "O JOGO DE DESPEDIDA ♥️🖤  #flamengo",
         "url": "https://www.youtube.com/shorts/NdU3pC0Fn1M",
         "live_status": null,
         "duration": null,
@@ -85207,7 +85255,7 @@
       },
       {
         "id": "DRWqKayEblE",
-        "title": "Data? GPS vest? Find out more in the new episode of Inside the Nest 🔴⚫ #flamengo",
+        "title": "DADOS? COLETE GPS? VEM SABER MAIS NO NOVO EPISÓDEIO DE POR DENTRO DO NINHO 🔴⚫  #flamengo",
         "url": "https://www.youtube.com/shorts/DRWqKayEblE",
         "live_status": null,
         "duration": null,
@@ -85303,7 +85351,7 @@
       },
       {
         "id": "5smh7tQmKC4",
-        "title": "ZICO DURING HIS TIME WITH THE BRAZILIAN NATIONAL TEAM ⚽⚽",
+        "title": "ZICO EM TEMPOS DE SELEÇÃO BRASILEIRA ⚽⚽",
         "url": "https://www.youtube.com/shorts/5smh7tQmKC4",
         "live_status": null,
         "duration": null,
@@ -86407,7 +86455,7 @@
       },
       {
         "id": "Uqnnq31vU3M",
-        "title": "Arrascaeta scores the opener for Mengão! #flatv #flamengo #goals",
+        "title": "Arrascaeta marca o primeiro para o Mengão! #flatv #flamengo #gols",
         "url": "https://www.youtube.com/shorts/Uqnnq31vU3M",
         "live_status": null,
         "duration": null,
@@ -86455,7 +86503,7 @@
       },
       {
         "id": "TE0CIwkyI1E",
-        "title": "Petkovic talked about the relevance of #Flamengo in his career on the #FlaTV program Lance Livre",
+        "title": "Petkovic falou sobre a relevância do #Flamengo na carreira dele no programa Lance Livre da #FlaTV",
         "url": "https://www.youtube.com/shorts/TE0CIwkyI1E",
         "live_status": null,
         "duration": null,
@@ -86551,7 +86599,7 @@
       },
       {
         "id": "h7m9KXQhTCg",
-        "title": "Flamengo 4x2 Juventude - Brazilian Championship | 4x2 - Silver",
+        "title": "Flamengo 4x2 Juventude - Campeonato Brasileiro | 4x2 - Plata",
         "url": "https://www.youtube.com/shorts/h7m9KXQhTCg",
         "live_status": null,
         "duration": null,
@@ -86711,7 +86759,7 @@
       },
       {
         "id": "uBsu17er_Cs",
-        "title": "Flamengo 2-1 Fluminense - Women's Carioca Championship | 2-0 - Djeni",
+        "title": "Flamengo 2x1 Fluminense  - Campeonato Carioca Feminino | 2x0 - Djeni",
         "url": "https://www.youtube.com/shorts/uBsu17er_Cs",
         "live_status": null,
         "duration": null,
@@ -87079,7 +87127,7 @@
       },
       {
         "id": "VD5cWBecTfM",
-        "title": "Alex Sandro was a guest on FlaTV's \"Resenha do Jogo\" (Game Review) #flatv #flamengo #resenhadojogo",
+        "title": "Alex Sandro foi o convidado da FlaTV no Resenha do Jogo #flatv #flamengo #resenhadojogo",
         "url": "https://www.youtube.com/shorts/VD5cWBecTfM",
         "live_status": null,
         "duration": null,
@@ -87495,7 +87543,7 @@
       },
       {
         "id": "Og_s5ItAA_Q",
-        "title": "Flamengo 5-0 Madureira | U-15 - 3-0 - Luiz Guilherme #goals #flamengo #youthacademy",
+        "title": "Flamengo 5x0 Madureira | Sub-15 - 3x0 - Luiz Guilherme #gols #flamengo #base",
         "url": "https://www.youtube.com/shorts/Og_s5ItAA_Q",
         "live_status": null,
         "duration": null,
@@ -87551,7 +87599,7 @@
       },
       {
         "id": "HqKI4gXSm5U",
-        "title": "Flamengo 3x2 Fluminense | First goal - Mariana #state #womens #under20 #crf #goals #flamengo",
+        "title": "Flamengo 3x2 Fluminense | primeiro gol - Mariana #estadual #feminino #sub20 #crf #gols #flamengo",
         "url": "https://www.youtube.com/shorts/HqKI4gXSm5U",
         "live_status": null,
         "duration": null,
@@ -87879,7 +87927,7 @@
       },
       {
         "id": "o_49YB2Or08",
-        "title": "Flamengo 7-1 Portuguesa | Second goal - Daniel #CampeonatoCarioca #U15 #crf #youthacademy #flatv",
+        "title": "Flamengo 7x1 Portuguesa | segundo gol - Daniel #campeonatocarioca #sub15 #crf #base #flatv",
         "url": "https://www.youtube.com/shorts/o_49YB2Or08",
         "live_status": null,
         "duration": null,
@@ -88271,7 +88319,7 @@
       },
       {
         "id": "WnOBwVGRVRo",
-        "title": "Flamengo 5-0 Bangu | First goal - Luiz Guilherme #CariocaChampionship #U15 #crf #youthacademy #flatv",
+        "title": "Flamengo 5x0 Bangu | primeiro gol - Luiz Guilherme #campeonatocarioca #sub15 #crf #base #flatv",
         "url": "https://www.youtube.com/shorts/WnOBwVGRVRo",
         "live_status": null,
         "duration": null,
@@ -88327,7 +88375,7 @@
       },
       {
         "id": "mNom57-1sqs",
-        "title": "U-17 Brazilian Championship | Flamengo 2x0 Athletico-PR - Douglas Telles #goals #flatv #flamengo",
+        "title": "Campeonato Brasileiro Sub-17 | Flamengo 2x0 Athletico-PR - Douglas Telles #gols  #flatv #flamengo",
         "url": "https://www.youtube.com/shorts/mNom57-1sqs",
         "live_status": null,
         "duration": null,
@@ -88527,7 +88575,7 @@
       },
       {
         "id": "O4nDn2TU6Ws",
-        "title": "Isaquias Queiroz is an outlier in his sport and part of the \"Heróis da Nação\" series on FlaTV+",
+        "title": "Isaquias Queiroz é um ponto fora da curva na sua modalidade e faz parte do Heróis da Nação na FlaTV+",
         "url": "https://www.youtube.com/shorts/O4nDn2TU6Ws",
         "live_status": null,
         "duration": null,
@@ -88751,7 +88799,7 @@
       },
       {
         "id": "CZ1gfO6peYQ",
-        "title": "Flamengo 2-0 São Paulo | Second goal - Ingrid #Brasileirão #U20 #WomensSoccer #flatv #fla #goals",
+        "title": "Flamengo 2x0 São Paulo | segundo gol - Ingrid #Brasileirão #Sub-20 #Feminino #flatv #fla #gols",
         "url": "https://www.youtube.com/shorts/CZ1gfO6peYQ",
         "live_status": null,
         "duration": null,
@@ -88759,7 +88807,7 @@
       },
       {
         "id": "4HHnWYHiUwU",
-        "title": "Flamengo 2x0 São Paulo | primeiro gol - Pimenta #Brasileirão #Sub-20 #Feminino #flatv #fla #gols",
+        "title": "Flamengo 2x0 São Paulo | First goal - Pimenta #Brasileirão #U20 #WomensSoccer #flatv #fla #goals",
         "url": "https://www.youtube.com/shorts/4HHnWYHiUwU",
         "live_status": null,
         "duration": null,
@@ -90079,7 +90127,7 @@
       },
       {
         "id": "Gv0xeZukwTY",
-        "title": "Watch Mengão's first goal in the 4-0 victory against Bolívar, in the Conmebol Libertadores 2024",
+        "title": "Veja o primeiro gol do Mengão na vitória por 4 a 0 contra o Bolívar, pela Conmebol Libertadores 2024",
         "url": "https://www.youtube.com/shorts/Gv0xeZukwTY",
         "live_status": null,
         "duration": null,
@@ -93679,7 +93727,7 @@
       },
       {
         "id": "YjPR1CoMGEI",
-        "title": "Zinho, two-time Brazilian champion with Mengão, learned to drive in a VW Beetle. #decaronacomsmig...",
+        "title": "Zinho, bicampeão Brasileiro pelo Mengão, aprendeu a dirigir no fusca. #decaronacomsmigol #crf",
         "url": "https://www.youtube.com/shorts/YjPR1CoMGEI",
         "live_status": null,
         "duration": null,
@@ -93703,7 +93751,7 @@
       },
       {
         "id": "Xgt6Pwnjuto",
-        "title": "Meet Davi, a young fan of Matheus Cunha, on Flamengo Beyond Sport #crf #flatv+ #flamengo",
+        "title": "Conheça o menino Davi, fã do Matheus Cunha, no Flamengo Além do Esporte #crf #flatv+ #flamengo",
         "url": "https://www.youtube.com/shorts/Xgt6Pwnjuto",
         "live_status": null,
         "duration": null,
@@ -93879,7 +93927,7 @@
       },
       {
         "id": "K7oRURmvN7A",
-        "title": "Our new #FlaBasquete signing, Didi Louzada, is on FlaTV Profile #crf #flatv #flamengo",
+        "title": "Nosso novo reforço do #FlaBasquete, Didi Louzada, está no Perfil FlaTV #crf #flatv #flamengo",
         "url": "https://www.youtube.com/shorts/K7oRURmvN7A",
         "live_status": null,
         "duration": null,
@@ -94535,7 +94583,7 @@
       },
       {
         "id": "sfIp5xBc8qM",
-        "title": "Check out \"Meninas da Gávea\" with Celso Silva, coach of the women's under-20 team.",
+        "title": "Confira o \"Meninas da Gávea\" com Celso Silva, técnico do sub-20 feminino",
         "url": "https://www.youtube.com/shorts/sfIp5xBc8qM",
         "live_status": null,
         "duration": null,
@@ -94767,7 +94815,7 @@
       },
       {
         "id": "ir57bbjFSbg",
-        "title": "Matheus Cunha reveals the brotherhood he shares with fellow goalkeeper Santos",
+        "title": "Matheus Cunha revelou a relação de irmão que tem com o também goleiro Santos",
         "url": "https://www.youtube.com/shorts/ir57bbjFSbg",
         "live_status": null,
         "duration": null,
@@ -95495,7 +95543,7 @@
       },
       {
         "id": "htWEW8qzAYM",
-        "title": "One of the world's greatest players and a product of Mengão, Vini Jr. received tributes from Flam...",
+        "title": "Um dos maiores jogadores do mundo e cria do Mengão, Vini Jr. recebeu homenagens do Flamengo.",
         "url": "https://www.youtube.com/shorts/htWEW8qzAYM",
         "live_status": null,
         "duration": null,
@@ -95911,7 +95959,7 @@
       },
       {
         "id": "tRUNm-gRD0I",
-        "title": "Our homegrown talent, Victor Hugo, points out, for those who don't know, that he is not a defensi...",
+        "title": "Nosso Cria, Victor Hugo, alerta, para quem não sabe, que ele não é Volante.",
         "url": "https://www.youtube.com/shorts/tRUNm-gRD0I",
         "live_status": null,
         "duration": null,
@@ -95967,7 +96015,7 @@
       },
       {
         "id": "O-ymJsA9CgM",
-        "title": "Athirson comments on the advice he received from Frenchman Zinedine Zidane.",
+        "title": "Athirson comenta o conselho que recebeu do francês Zinedine Zidane",
         "url": "https://www.youtube.com/shorts/O-ymJsA9CgM",
         "live_status": null,
         "duration": null,
@@ -96007,7 +96055,7 @@
       },
       {
         "id": "1Awa_KDn8wE",
-        "title": "Check out Marcos's goal in the Garotos do Ninho U-15 victory",
+        "title": "Confira o gol de Marcos na vitória dos Garotos do Ninho Sub-15",
         "url": "https://www.youtube.com/shorts/1Awa_KDn8wE",
         "live_status": null,
         "duration": null,
@@ -96735,7 +96783,7 @@
       },
       {
         "id": "8u33r1jq9uw",
-        "title": "Olivinha recounts what it was like sharing the court with Oscar Schmidt.",
+        "title": "Olivinha conta como foi dividir a quadra com Oscar Schmidt",
         "url": "https://www.youtube.com/shorts/8u33r1jq9uw",
         "live_status": null,
         "duration": null,
@@ -96783,7 +96831,7 @@
       },
       {
         "id": "xL4qk5M_gko",
-        "title": "One of Zico's most beautiful goals",
+        "title": "Um dos gols mais bonitos de Zico",
         "url": "https://www.youtube.com/shorts/xL4qk5M_gko",
         "live_status": null,
         "duration": null,
@@ -96871,7 +96919,7 @@
       },
       {
         "id": "lL8i2aiHY-0",
-        "title": "European champions Liverpool paid for not knowing #Flamengo in 81",
+        "title": "O Liverpool, campeão europeu, pagou por desconhecer o #Flamengo em 81",
         "url": "https://www.youtube.com/shorts/lL8i2aiHY-0",
         "live_status": null,
         "duration": null,
@@ -102953,7 +103001,7 @@
       },
       {
         "id": "SWojN2XvdOk",
-        "title": "Garotos do Ninho | Daniel Franklin (U-17 coach) and Johnny (U-17 defender) - LIVE - 11/19",
+        "title": "Garotos do Ninho | Daniel Franklin (téc. do Sub-17) e Johnny (zag. do Sub-17)  - AO VIVO - 19/11",
         "url": "https://www.youtube.com/watch?v=SWojN2XvdOk",
         "live_status": "was_live",
         "duration": 3161,
@@ -103025,7 +103073,7 @@
       },
       {
         "id": "BJ_IF8z6qGk",
-        "title": "Post-Match Review with Rossi | LIVE - 11/12",
+        "title": "Resenha do Jogo com Rossi | AO VIVO - 12/11",
         "url": "https://www.youtube.com/watch?v=BJ_IF8z6qGk",
         "live_status": "was_live",
         "duration": 1678,
@@ -103217,7 +103265,7 @@
       },
       {
         "id": "LIpugyMkvBo",
-        "title": "Post-Match Review with Gonzalo Plata | LIVE - 10/28",
+        "title": "Resenha do Jogo com Gonzalo Plata | AO VIVO - 28/10",
         "url": "https://www.youtube.com/watch?v=LIpugyMkvBo",
         "live_status": "was_live",
         "duration": 1205,
@@ -103513,7 +103561,7 @@
       },
       {
         "id": "v4b_4MPWfq8",
-        "title": "Game Review with Alex Sandro | LIVE - 03/10",
+        "title": "Resenha do Jogo com Alex Sandro | AO VIVO - 03/10",
         "url": "https://www.youtube.com/watch?v=v4b_4MPWfq8",
         "live_status": "was_live",
         "duration": 1540,
@@ -103601,7 +103649,7 @@
       },
       {
         "id": "fN_fjizq5dY",
-        "title": "FIFA Club World Cup 2025 | Host Cities Announcement - LIVE - 09/28",
+        "title": "Copa do Mundo de Clubes FIFA 2025 | Anúncio das cidades-sede - AO VIVO - 28/09",
         "url": "https://www.youtube.com/watch?v=fN_fjizq5dY",
         "live_status": "was_live",
         "duration": 3261,
@@ -103673,7 +103721,7 @@
       },
       {
         "id": "_S1UZx3hesw",
-        "title": "Garotos do Ninho | Eduardo Zuma (U-17 Coach) - LIVE - 09/23",
+        "title": "Garotos do Ninho |  Eduardo Zuma (Técnico Sub-17) - AO VIVO - 23/09",
         "url": "https://www.youtube.com/watch?v=_S1UZx3hesw",
         "live_status": "was_live",
         "duration": 3956,
@@ -103761,7 +103809,7 @@
       },
       {
         "id": "nqPEytlZg_s",
-        "title": "Game Review | Léo Pereira Special 200 Games - Live - 09/13",
+        "title": "Resenha do Jogo | Especial Léo Pereira 200 Jogos - Ao Vivo - 13/09",
         "url": "https://www.youtube.com/watch?v=nqPEytlZg_s",
         "live_status": "was_live",
         "duration": 2145,
@@ -103921,7 +103969,7 @@
       },
       {
         "id": "XDKlNnuzAPI",
-        "title": "Game Review with Bruno Henrique | LIVE - 08/30",
+        "title": "Resenha do Jogo com Bruno Henrique | AO VIVO - 30/08",
         "url": "https://www.youtube.com/watch?v=XDKlNnuzAPI",
         "live_status": "was_live",
         "duration": 1870,
@@ -104361,7 +104409,7 @@
       },
       {
         "id": "PVDM8DfinJE",
-        "title": "Flamengo's Youth Team | Matheus Gonçalves and Igor Jesus - LIVE - 07/22",
+        "title": "Garotos do Ninho | Matheus Gonçalves e Igor Jesus - AO VIVO - 22/07",
         "url": "https://www.youtube.com/watch?v=PVDM8DfinJE",
         "live_status": "was_live",
         "duration": 2922,
@@ -105009,7 +105057,7 @@
       },
       {
         "id": "CGCIQU23EOs",
-        "title": "Meninas da Gávea | Karol Alves and Barbieri - LIVE - 05/30",
+        "title": "Meninas da Gávea | Karol Alves e Barbieri - AO VIVO - 30/05",
         "url": "https://www.youtube.com/watch?v=CGCIQU23EOs",
         "live_status": "was_live",
         "duration": 6321,
@@ -105033,7 +105081,7 @@
       },
       {
         "id": "NMf_605O3Vk",
-        "title": "Post-Match Breakdown with David Luiz | LIVE - 05/29",
+        "title": "Resenha do Jogo com David Luiz | AO VIVO - 29/05",
         "url": "https://www.youtube.com/watch?v=NMf_605O3Vk",
         "live_status": "was_live",
         "duration": 1461,
@@ -105105,7 +105153,7 @@
       },
       {
         "id": "dtPG_WvVpeE",
-        "title": "Garotos do Ninho | Junior Bezerra and Marcelo Pimentel - LIVE - 05/20",
+        "title": "Garotos do Ninho | Junior Bezerra e Marcelo Pimentel - AO VIVO - 20/05",
         "url": "https://www.youtube.com/watch?v=dtPG_WvVpeE",
         "live_status": "was_live",
         "duration": 3806,
@@ -105217,7 +105265,7 @@
       },
       {
         "id": "O7grJhb1GDQ",
-        "title": "Meninas da Gávea | Monalisa and Gisseli - LIVE - 05/09",
+        "title": "Meninas da Gávea | Monalisa e Gisseli - AO VIVO - 09/05",
         "url": "https://www.youtube.com/watch?v=O7grJhb1GDQ",
         "live_status": "was_live",
         "duration": 6382,
@@ -105761,7 +105809,7 @@
       },
       {
         "id": "wZ-jVUo4Dt0",
-        "title": "FF Cup (Live) - 03/09",
+        "title": "Copa FF (Ao Vivo) - 09/03",
         "url": "https://www.youtube.com/watch?v=wZ-jVUo4Dt0",
         "live_status": "was_live",
         "duration": 4205,
@@ -106113,7 +106161,7 @@
       },
       {
         "id": "jmvdK9nIdz0",
-        "title": "Flamengo vs LOUD - #CBLOL Academy ( AO VIVO ) - 05/02",
+        "title": "Flamengo vs LOUD - #CBLOL Academy ( LIVE ) - 02/05",
         "url": "https://www.youtube.com/watch?v=jmvdK9nIdz0",
         "live_status": "was_live",
         "duration": 3217,
@@ -106249,7 +106297,7 @@
       },
       {
         "id": "vQXIY9pQh4k",
-        "title": "Pixbet 2024 Pre-season | Mixed Zone Interview - Pedro - LIVE - 01/23",
+        "title": "Pré-temporada Pixbet 2024 | Entrevista da Zona Mista - Pedro - AO VIVO - 23/01",
         "url": "https://www.youtube.com/watch?v=vQXIY9pQh4k",
         "live_status": "was_live",
         "duration": 1040,
@@ -106425,7 +106473,7 @@
       },
       {
         "id": "v1cpvCIi-_4",
-        "title": "Garotos do Ninho with Mario Jorge (U-20 Coach) and Luiz Carlos Azevedo (Youth Academy Manager)",
+        "title": "Garotos do Ninho com Mario Jorge (Técnico do Sub-20) e Luiz Carlos Azevedo (Gerente da Base)",
         "url": "https://www.youtube.com/watch?v=v1cpvCIi-_4",
         "live_status": "was_live",
         "duration": 4946,
@@ -106769,7 +106817,7 @@
       },
       {
         "id": "Dy1UFfDsXrc",
-        "title": "Boys from the Ninho (Flamengo's training center) with Hélio Fleischhauer (PDI Coordinator)",
+        "title": "Garotos do Ninho com Hélio Fleischhauer (Coordenador do PDI)",
         "url": "https://www.youtube.com/watch?v=Dy1UFfDsXrc",
         "live_status": "was_live",
         "duration": 3000,
@@ -106873,7 +106921,7 @@
       },
       {
         "id": "X07Oby-yJYk",
-        "title": "Meninas da Gávea | Catarina Garcia (Doctor) and Letícia Ribas (Physical Therapist)",
+        "title": "Meninas da Gávea | Catarina Garcia (Médica) e Letícia Ribas (Fisioterapeuta)",
         "url": "https://www.youtube.com/watch?v=X07Oby-yJYk",
         "live_status": "was_live",
         "duration": 6771,
@@ -107065,7 +107113,7 @@
       },
       {
         "id": "aEBvQ9xb2RQ",
-        "title": "Meninas da Gávea - Ana Laura and Cecília",
+        "title": "Meninas da Gávea - Ana Laura e Cecília",
         "url": "https://www.youtube.com/watch?v=aEBvQ9xb2RQ",
         "live_status": "was_live",
         "duration": 6996,
@@ -107481,7 +107529,7 @@
       },
       {
         "id": "O7NvyuB_fwY",
-        "title": "Teqball Tour Rio de Janeiro - Quarter-finals | Men's Doubles",
+        "title": "Teqball Tour Rio de Janeiro - Quartas de Final | Duplas Masculinas",
         "url": "https://www.youtube.com/watch?v=O7NvyuB_fwY",
         "live_status": "was_live",
         "duration": 3296,
@@ -107569,7 +107617,7 @@
       },
       {
         "id": "hwBGpKSqL1A",
-        "title": "Garotos do Ninho - Cleiton (U-20)",
+        "title": "Garotos do Ninho - Cleiton (sub-20)",
         "url": "https://www.youtube.com/watch?v=hwBGpKSqL1A",
         "live_status": "was_live",
         "duration": 4156,
@@ -107617,7 +107665,7 @@
       },
       {
         "id": "oq_eccrtV6g",
-        "title": "Meninas da Gávea - Pimenta and Gica",
+        "title": "Meninas da Gávea - Pimenta e Gica",
         "url": "https://www.youtube.com/watch?v=oq_eccrtV6g",
         "live_status": "was_live",
         "duration": 6981,
@@ -107665,7 +107713,7 @@
       },
       {
         "id": "39ctSfcQj-o",
-        "title": "Game Review with Matheus Cunha",
+        "title": "Resenha do Jogo com Matheus Cunha",
         "url": "https://www.youtube.com/watch?v=39ctSfcQj-o",
         "live_status": "was_live",
         "duration": 1460,
@@ -107745,7 +107793,7 @@
       },
       {
         "id": "EEztlEv9L48",
-        "title": "Women's Water Polo Brazil Open - Semifinal | Flamengo vs. ABDA - LIVE",
+        "title": "Brasil Open de Polo Aquático Feminino - Semifinal | Flamengo x ABDA - AO VIVO",
         "url": "https://www.youtube.com/watch?v=EEztlEv9L48",
         "live_status": "was_live",
         "duration": 5291,
@@ -107777,7 +107825,7 @@
       },
       {
         "id": "x2azeixcRLI",
-        "title": "Women's Water Polo Brazil Open | Flamengo vs. Sesi - SP",
+        "title": "Brasil Open de Polo Aquático Feminino | Flamengo x Sesi - SP",
         "url": "https://www.youtube.com/watch?v=x2azeixcRLI",
         "live_status": "was_live",
         "duration": 6406,
@@ -108017,7 +108065,7 @@
       },
       {
         "id": "xZl8gt06Nuk",
-        "title": "Meninas da Gávea | Celso Silva (U-20 Coach)",
+        "title": "Meninas da Gávea | Celso Silva (Técnico Sub-20)",
         "url": "https://www.youtube.com/watch?v=xZl8gt06Nuk",
         "live_status": "was_live",
         "duration": 5905,
@@ -108025,7 +108073,7 @@
       },
       {
         "id": "8xbgWFY8SC0",
-        "title": "Copa 2 de Julho U-15 Final | Flamengo vs. Atlético-MG - LIVE",
+        "title": "Copa 2 de Julho Sub-15 - Final | Flamengo x Atlético-MG - AO VIVO",
         "url": "https://www.youtube.com/watch?v=8xbgWFY8SC0",
         "live_status": "was_live",
         "duration": 6660,
@@ -108201,7 +108249,7 @@
       },
       {
         "id": "dOlfbSUcIdk",
-        "title": "Post-Match Breakdown with Victor Hugo",
+        "title": "Resenha do Craque com Victor Hugo",
         "url": "https://www.youtube.com/watch?v=dOlfbSUcIdk",
         "live_status": "was_live",
         "duration": 1461,
@@ -108537,7 +108585,7 @@
       },
       {
         "id": "O0K9KDMpMT8",
-        "title": "Post-Match Chat with Léo Pereira",
+        "title": "Resenha do Craque com Léo Pereira",
         "url": "https://www.youtube.com/watch?v=O0K9KDMpMT8",
         "live_status": "was_live",
         "duration": 1291,
@@ -108785,7 +108833,7 @@
       },
       {
         "id": "_Osjm6xmkGg",
-        "title": "Review of the Star Player with Everton Cebolinha",
+        "title": "Resenha do Craque com Everton Cebolinha",
         "url": "https://www.youtube.com/watch?v=_Osjm6xmkGg",
         "live_status": "was_live",
         "duration": 1240,
@@ -109097,7 +109145,7 @@
       },
       {
         "id": "y4LELj8YUjs",
-        "title": "Review of the Star Player with Pedro",
+        "title": "Resenha do Craque com Pedro",
         "url": "https://www.youtube.com/watch?v=y4LELj8YUjs",
         "live_status": "was_live",
         "duration": 1315,
@@ -109329,7 +109377,7 @@
       },
       {
         "id": "_p9AiGXvNwM",
-        "title": "FlaTV Analysis | 02/20",
+        "title": "Análise FlaTV | 20/02",
         "url": "https://www.youtube.com/watch?v=_p9AiGXvNwM",
         "live_status": "was_live",
         "duration": 2580,
@@ -109361,7 +109409,7 @@
       },
       {
         "id": "pcLZOmz0tss",
-        "title": "Soccer Chat with Varela",
+        "title": "Resenha do Craque com Varela",
         "url": "https://www.youtube.com/watch?v=pcLZOmz0tss",
         "live_status": "was_live",
         "duration": 1185,
@@ -109441,7 +109489,7 @@
       },
       {
         "id": "xqZ95Y4PGXw",
-        "title": "Last Practice in Brazil | 02/02",
+        "title": "Ultimo Treino no Brasil | 02/02",
         "url": "https://www.youtube.com/watch?v=xqZ95Y4PGXw",
         "live_status": "was_live",
         "duration": 2001,
@@ -109529,7 +109577,7 @@
       },
       {
         "id": "w6nq77EwSP4",
-        "title": "Star Player Interview with Fabrício Bruno",
+        "title": "Resenha do Craque com Fabrício Bruno",
         "url": "https://www.youtube.com/watch?v=w6nq77EwSP4",
         "live_status": "was_live",
         "duration": 1896,
@@ -111161,7 +111209,7 @@
       },
       {
         "id": "-GTwljA6Q7A",
-        "title": "Flala, Vegeta! with Zopilote LIVE",
+        "title": "Flala, Vegeta! com Zopilote AO VIVO",
         "url": "https://www.youtube.com/watch?v=-GTwljA6Q7A",
         "live_status": "was_live",
         "duration": 4591,
@@ -111225,7 +111273,7 @@
       },
       {
         "id": "Hx3QlZ5WUpU",
-        "title": "Flamengo vs Fluminense | Brazilian Interclub Championship U-20 Women's - Semifinal LIVE",
+        "title": "Flamengo x Fluminense | Campeonato Brasileiro Interclubes Sub-20 Feminino - Semifinal AO VIVO",
         "url": "https://www.youtube.com/watch?v=Hx3QlZ5WUpU",
         "live_status": "was_live",
         "duration": 6031,
@@ -111361,7 +111409,7 @@
       },
       {
         "id": "vCJuI1dElmM",
-        "title": "Star Player Interview with Matheuzinho LIVE",
+        "title": "Resenha do Craque com Matheuzinho AO VIVO",
         "url": "https://www.youtube.com/watch?v=vCJuI1dElmM",
         "live_status": "was_live",
         "duration": 1166,
@@ -111713,7 +111761,7 @@
       },
       {
         "id": "-DLzjykhNOg",
-        "title": "Play with a Legend - Premiere - With Bin and Jessbeats | LIVE",
+        "title": "Play com Mito - Estreia - Com Bin e Jessbeats | AO VIVO",
         "url": "https://www.youtube.com/watch?v=-DLzjykhNOg",
         "live_status": "was_live",
         "duration": 4101,
@@ -111721,7 +111769,7 @@
       },
       {
         "id": "w7XH3zz5yNs",
-        "title": "Talking to Vegeta! With Fio LIVE",
+        "title": "Flala, Vegeta! com Fio AO VIVO",
         "url": "https://www.youtube.com/watch?v=w7XH3zz5yNs",
         "live_status": "was_live",
         "duration": 4016,
@@ -111745,7 +111793,7 @@
       },
       {
         "id": "C4e0gqJmpNM",
-        "title": "Flala, Vegeta! with Marcos Castro and Isaú from UTC LIVE",
+        "title": "Flala, Vegeta! com Marcos Castro e Isaú do UTC AO VIVO",
         "url": "https://www.youtube.com/watch?v=C4e0gqJmpNM",
         "live_status": "was_live",
         "duration": 4566,
@@ -111809,7 +111857,7 @@
       },
       {
         "id": "ykAAdvu1ag0",
-        "title": "World Champion Basketball Press Conference with Gustavo de Conti and Olivinha",
+        "title": "Coletiva Basquete Campeão do Mundo com Gustavo de Conti e Olivinha",
         "url": "https://www.youtube.com/watch?v=ykAAdvu1ag0",
         "live_status": "was_live",
         "duration": 4031,
@@ -111969,7 +112017,7 @@
       },
       {
         "id": "6YVeZ1STNd4",
-        "title": "Coletiva de apresentação do zagueiro Fabrício Bruno ao Flamengo - AO VIVO",
+        "title": "Press conference: Introducing defender Fabrício Bruno to Flamengo - LIVE",
         "url": "https://www.youtube.com/watch?v=6YVeZ1STNd4",
         "live_status": "was_live",
         "duration": 1451,
@@ -111977,7 +112025,7 @@
       },
       {
         "id": "81Uxu9dBcOM",
-        "title": "FlaTV LIVE in Egypt",
+        "title": "FlaTV no Egito AO VIVO",
         "url": "https://www.youtube.com/watch?v=81Uxu9dBcOM",
         "live_status": "was_live",
         "duration": 2316,
@@ -111985,7 +112033,7 @@
       },
       {
         "id": "fVvr1KvYojk",
-        "title": "Flamengo’s Tribute to the Garotos do Ninho",
+        "title": "Homenagem do Flamengo aos Garotos do Ninho",
         "url": "https://www.youtube.com/watch?v=fVvr1KvYojk",
         "live_status": "was_live",
         "duration": 991,
@@ -112185,7 +112233,7 @@
       },
       {
         "id": "WgvIhx59Qzc",
-        "title": "Flala, Vegeta! with Adriano “Joselito” from Hermes & Renato LIVE",
+        "title": "Flala, Vegeta! com Adriano “Joselito” do Hermes e Renato AO VIVO",
         "url": "https://www.youtube.com/watch?v=WgvIhx59Qzc",
         "live_status": "was_live",
         "duration": 4446,
@@ -112345,7 +112393,7 @@
       },
       {
         "id": "d6diRMBI-eI",
-        "title": "Niterói vs. Flamengo LIVE | Men's State Volleyball Championship",
+        "title": "Niterói x Flamengo AO VIVO | Campeonato Estadual de Vôlei Masculino",
         "url": "https://www.youtube.com/watch?v=d6diRMBI-eI",
         "live_status": "was_live",
         "duration": 6436,
@@ -112657,7 +112705,7 @@
       },
       {
         "id": "AL1DMc4ISAQ",
-        "title": "Brazilian Swimming Championship LIVE",
+        "title": "Campeonato Brasileiro de Natação AO VIVO",
         "url": "https://www.youtube.com/watch?v=AL1DMc4ISAQ",
         "live_status": "was_live",
         "duration": 6930,
@@ -112953,7 +113001,7 @@
       },
       {
         "id": "8cdHttKDZKU",
-        "title": "Flamengo vs Corinthians LIVE | Women's Fut 7 World Cup",
+        "title": "Flamengo x Corinthians AO VIVO | Mundial de Fut 7 Feminino",
         "url": "https://www.youtube.com/watch?v=8cdHttKDZKU",
         "live_status": "was_live",
         "duration": 1080,
@@ -112961,7 +113009,7 @@
       },
       {
         "id": "QqW6zW4qg3Q",
-        "title": "Flamengo vs. São Bernardo LIVE | Men's 7-a-Side World Club Championship - Quarterfinals",
+        "title": "Flamengo x São Bernardo AO VIVO | Mundial de Fut 7 Masculino - Quartas de final",
         "url": "https://www.youtube.com/watch?v=QqW6zW4qg3Q",
         "live_status": "was_live",
         "duration": 3871,
@@ -113425,7 +113473,7 @@
       },
       {
         "id": "7AlngWtNl9s",
-        "title": "Flamengo vs. Nova Iguaçu LIVE | U-15 Taça Guanabara",
+        "title": "Flamengo x Nova Iguaçu AO VIVO | Taça Guanabara Sub-15",
         "url": "https://www.youtube.com/watch?v=7AlngWtNl9s",
         "live_status": "was_live",
         "duration": 6621,
@@ -113665,7 +113713,7 @@
       },
       {
         "id": "gtvrJwm3ydo",
-        "title": "Star of the Week with Diego Alves | LIVE",
+        "title": "Craque da Semana com Diego Alves | AO VIVO",
         "url": "https://www.youtube.com/watch?v=gtvrJwm3ydo",
         "live_status": "was_live",
         "duration": 1316,
@@ -114393,7 +114441,7 @@
       },
       {
         "id": "Xrltm2eldrg",
-        "title": "Pinheiros vs. Flamengo LIVE | Women's Brazil Water Polo Trophy",
+        "title": "Pinheiros x Flamengo AO VIVO | Trofeu Brasil de Polo Aquatico Feminino",
         "url": "https://www.youtube.com/watch?v=Xrltm2eldrg",
         "live_status": "was_live",
         "duration": 5590,
@@ -114441,7 +114489,7 @@
       },
       {
         "id": "KsDSF4xPOjQ",
-        "title": "Flamengo vs. TTC LIVE | Women's Brazil Water Polo Trophy",
+        "title": "Flamengo x TTC AO VIVO | Trofeu Brasil de Polo Aquatico Feminino",
         "url": "https://www.youtube.com/watch?v=KsDSF4xPOjQ",
         "live_status": "was_live",
         "duration": 5281,
@@ -114785,7 +114833,7 @@
       },
       {
         "id": "iZuJzUiqmCg",
-        "title": "Copa Rio U-15 - Vasco vs. Flamengo | Live",
+        "title": "Copa Rio Sub-15 - Vasco x Flamengo | Ao Vivo",
         "url": "https://www.youtube.com/watch?v=iZuJzUiqmCg",
         "live_status": "was_live",
         "duration": 6556,
@@ -115065,7 +115113,7 @@
       },
       {
         "id": "zTqY0wMR5EE",
-        "title": "Fluminense vs. Flamengo LIVE | U-15 Rio Cup",
+        "title": "Fluminense x Flamengo AO VIVO | Copa Rio Sub-15",
         "url": "https://www.youtube.com/watch?v=zTqY0wMR5EE",
         "live_status": "was_live",
         "duration": 4302,
@@ -115673,7 +115721,7 @@
       },
       {
         "id": "4q0ZmPn2LME",
-        "title": "Olympic Rowing Qualifier",
+        "title": "Pré-olímpico de Remo",
         "url": "https://www.youtube.com/watch?v=4q0ZmPn2LME",
         "live_status": "was_live",
         "duration": 3177,
@@ -115977,7 +116025,7 @@
       },
       {
         "id": "MYyOkwVGYAc",
-        "title": "Coletiva de imprensa - Gabi",
+        "title": "Press conference - Gabi",
         "url": "https://www.youtube.com/watch?v=MYyOkwVGYAc",
         "live_status": "was_live",
         "duration": 1255,
@@ -116529,7 +116577,7 @@
       },
       {
         "id": "XBpCLDoOsos",
-        "title": "Red and Black Review: Djalminha, Paulo Nunes, Gottardo, and Gilmar Rinaldi | Fla TV",
+        "title": "Resenha em Vermelho e Preto: Djalminha, Paulo Nunes, Gottardo e Gilmar Rinaldi | Fla TV",
         "url": "https://www.youtube.com/watch?v=XBpCLDoOsos",
         "live_status": "was_live",
         "duration": 4931,
@@ -116953,7 +117001,7 @@
       },
       {
         "id": "OMkAXuxqGS8",
-        "title": "PES Challenge João Mércio/Ryan Luka vs. Diegão/Gabriel Noga (Live)",
+        "title": "Desafio PES João Mércio/Ryan Luka vs Diegão/Gabriel Noga (Ao Vivo)",
         "url": "https://www.youtube.com/watch?v=OMkAXuxqGS8",
         "live_status": "was_live",
         "duration": 3544,
@@ -116969,7 +117017,7 @@
       },
       {
         "id": "GBoiDNuyS20",
-        "title": "Desafio PES João Mércio x Sócio-Torcedor (Ao Vivo)",
+        "title": "PES Challenge: João Mércio vs. Member-Fan (Live)",
         "url": "https://www.youtube.com/watch?v=GBoiDNuyS20",
         "live_status": "was_live",
         "duration": 4275,
@@ -117033,7 +117081,7 @@
       },
       {
         "id": "1y-iTCUM95c",
-        "title": "Live with Duzão and Jorge - Menos é Mais Group - #MenosÉMaisNaFlaTV",
+        "title": "Live com Duzão e Jorge - Grupo Menos é Mais - #MenosÉMaisNaFlaTV",
         "url": "https://www.youtube.com/watch?v=1y-iTCUM95c",
         "live_status": "was_live",
         "duration": 4131,
@@ -118481,7 +118529,7 @@
       },
       {
         "id": "BrWzyDzRPDA",
-        "title": "PRESS CONFERENCE: EVERTON RIBEIRO",
+        "title": "COLETIVA DE IMPRENSA: EVERTON RIBEIRO",
         "url": "https://www.youtube.com/watch?v=BrWzyDzRPDA",
         "live_status": "was_live",
         "duration": 612,
@@ -118625,7 +118673,7 @@
       },
       {
         "id": "Iy4LjPC5rKA",
-        "title": "PRESS CONFERENCE: PARÁ (03/18/2019)",
+        "title": "COLETIVA DE IMPRENSA: PARÁ (18/03/2019)",
         "url": "https://www.youtube.com/watch?v=Iy4LjPC5rKA",
         "live_status": "was_live",
         "duration": 950,
@@ -119801,7 +119849,7 @@
       },
       {
         "id": "ggVBY9T9UnM",
-        "title": "Press Conference - Paulo César Carpegiani (02/15/2018)",
+        "title": "Coletiva de Imprensa - Paulo César Carpegiani (15/02/2018)",
         "url": "https://www.youtube.com/watch?v=ggVBY9T9UnM",
         "live_status": "was_live",
         "duration": 854,
@@ -126082,7 +126130,7 @@
         },
         {
           "id": "JEOhSpWPB-w",
-          "title": "THE FANS TOOK TO THE PITCH! FLAMENGO IN THE LIBERTADORES SEMIFINALS - MEMENGO #72",
+          "title": "THE FANS HIT THE FIELD! FLAMENGO IN THE LIBERTADORES SEMIFINALS - MEMENGO #72",
           "url": "https://www.youtube.com/watch?v=JEOhSpWPB-w",
           "live_status": null,
           "duration": 664,
