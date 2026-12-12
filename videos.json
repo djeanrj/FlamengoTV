@@ -4,8 +4,14 @@
     "name": "Flamengo TV",
     "uploadsPlaylist": "UUOa-WaNwQaoyFHLCDk7qKIw"
   },
-  "updatedAt": "2026-12-11T20:49:47.781939+00:00",
+  "updatedAt": "2026-12-12T11:02:56.741470+00:00",
   "videos": [
+    {
+      "id": "GLPmROr_c8M",
+      "title": "Diego Ribas: \"Eu tinha certeza\" na final de Lima",
+      "published": "2026-12-11T21:45:30+00:00",
+      "isShort": false
+    },
     {
       "id": "pC1IBow0NAA",
       "title": "Como nasceu o pulinho de Jorginho: a história de um treino no Napoli",
@@ -88,12 +94,6 @@
       "id": "U8KdlkNC26w",
       "title": "Jorginho conta em entrevista na FlamengoTV, como assiste aos próprios jogos e se faz autocrítica.",
       "published": "2026-12-10T17:00:11+00:00",
-      "isShort": false
-    },
-    {
-      "id": "FYamvTI9G74",
-      "title": "Alex Sandro lembra o frio de Curitiba e o pedido à mãe: \"me manda R$ 30 numa meia\"",
-      "published": "2026-12-10T15:00:37+00:00",
       "isShort": false
     }
   ]
