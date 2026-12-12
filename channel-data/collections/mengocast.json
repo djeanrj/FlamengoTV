@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-11T09:11:45.855395+00:00",
+  "updatedAt": "2026-12-12T03:20:12.829274+00:00",
   "title": "MengoCast",
   "playlistId": "PLRTMoJ6RWDVB0Zfnw3sWxKHxs3DEgT0MR",
   "entries": [
+    {
+      "id": "R1K5XkuRZkw",
+      "title": "11/30/2026 MENGOCAST DIEGO RIBAS",
+      "url": "https://www.youtube.com/watch?v=R1K5XkuRZkw",
+      "live_status": null,
+      "duration": 3169,
+      "thumbnail": null
+    },
     {
       "id": "rt2uGkWwsn4",
       "title": "ALEX SANDRO - MENGOCAST #75",
