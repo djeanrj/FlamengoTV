@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T12:38:55.330399+00:00",
+  "updatedAt": "2026-12-16T06:33:29.868306+00:00",
   "title": "FlaPress",
   "playlistId": "PLRTMoJ6RWDVBmx2j2eV-yJR9dRqnc_EaJ",
   "entries": [
@@ -985,6 +985,14 @@
       "url": "https://www.youtube.com/watch?v=0k5eT6NoNQQ",
       "live_status": null,
       "duration": 1264,
+      "thumbnail": null
+    },
+    {
+      "id": "FCxXXXEHFw4",
+      "title": "EVERYTHING ABOUT JOAQUÍN PAPA'S ARRIVAL IN BRAZIL ON FLAPRESS",
+      "url": "https://www.youtube.com/watch?v=FCxXXXEHFw4",
+      "live_status": null,
+      "duration": 1329,
       "thumbnail": null
     }
   ]
