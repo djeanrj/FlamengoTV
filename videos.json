@@ -4,8 +4,14 @@
     "name": "Flamengo TV",
     "uploadsPlaylist": "UUOa-WaNwQaoyFHLCDk7qKIw"
   },
-  "updatedAt": "2026-12-17T16:31:36.331034+00:00",
+  "updatedAt": "2026-12-17T21:11:33.176913+00:00",
   "videos": [
+    {
+      "id": "8TYTjfnv-NY",
+      "title": "Diego Ribas sobre o Brasileiro de 2020: \"o caráter dos jogadores\"",
+      "published": "2026-12-17T17:00:36+00:00",
+      "isShort": false
+    },
     {
       "id": "bt3527KYkT4",
       "title": "O FLAMENGO BOTOU O LIVERPOOL NA RODA! OS BASTIDORES DO MUNDIAL DE 1981 | CORRE O TEMPO NO OLHAR #16",
@@ -88,12 +94,6 @@
       "id": "zDnOP5RVzlE",
       "title": "O BP ABRIU O JOGO SOBRE O BASTIDOR DA ESCOLHA DO NOVO TREINADOR!",
       "published": "2026-12-16T13:00:24+00:00",
-      "isShort": false
-    },
-    {
-      "id": "ZlkVyUWTGrM",
-      "title": "A CHEGADA DE JOAQUÍN PAPA É O ASSUNTO DA SEMANA NO FLAPRESS!  #flamengo #flamengotv  #futebol",
-      "published": "2026-12-16T09:23:44+00:00",
       "isShort": false
     }
   ]
