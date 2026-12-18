@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-18T09:29:57.829545+00:00",
+  "updatedAt": "2026-12-18T16:15:05.831145+00:00",
   "title": "MengoCast",
   "playlistId": "PLRTMoJ6RWDVB0Zfnw3sWxKHxs3DEgT0MR",
   "entries": [
+    {
+      "id": "maRt8pGnk-8",
+      "title": "11/16/2026 MENGOCAST IVO MEIRELLES",
+      "url": "https://www.youtube.com/watch?v=maRt8pGnk-8",
+      "live_status": null,
+      "duration": 3869,
+      "thumbnail": null
+    },
     {
       "id": "R1K5XkuRZkw",
       "title": "11/30/2026 MENGOCAST DIEGO RIBAS",
