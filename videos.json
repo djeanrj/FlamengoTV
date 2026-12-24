@@ -4,8 +4,14 @@
     "name": "Flamengo TV",
     "uploadsPlaylist": "UUOa-WaNwQaoyFHLCDk7qKIw"
   },
-  "updatedAt": "2026-12-24T17:42:44.893198+00:00",
+  "updatedAt": "2026-12-24T22:51:19.502577+00:00",
   "videos": [
+    {
+      "id": "7vz_EbUAohs",
+      "title": "O LEGADO DE UM FLAMENGO INESQUECÍVEL | CORRE O TEMPO NO OLHAR ESPECIAL COM ZICO #15",
+      "published": "2026-12-24T19:21:06+00:00",
+      "isShort": false
+    },
     {
       "id": "RGDFSV65tJY",
       "title": "Os cantos da torcida do Flamengo, por Ivo Meirelles",
@@ -88,12 +94,6 @@
       "id": "feVbAgxnSAg",
       "title": "🔴 AO VIVO: FLAMENGO x OSASCO | NBB - 21/12",
       "published": "2026-12-22T00:59:25+00:00",
-      "isShort": false
-    },
-    {
-      "id": "pmGKTI_psH8",
-      "title": "TOP 10 DRIBLES DO FLAMENGO NO BRASILEIRÃO 2026",
-      "published": "2026-12-21T19:00:01+00:00",
       "isShort": false
     }
   ]
