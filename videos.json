@@ -4,8 +4,14 @@
     "name": "Flamengo TV",
     "uploadsPlaylist": "UUOa-WaNwQaoyFHLCDk7qKIw"
   },
-  "updatedAt": "2026-12-23T21:55:33.025583+00:00",
+  "updatedAt": "2026-12-24T10:18:03.360256+00:00",
   "videos": [
+    {
+      "id": "sGbPabLuuxs",
+      "title": "🔴 AO VIVO: FLAMENGO x PINHEIROS | NBB - 23/12",
+      "published": "2026-12-24T01:26:17+00:00",
+      "isShort": false
+    },
     {
       "id": "4PpcJFNavBg",
       "title": "FOI POR POUCO! TOP 10 QUASE GOLS DO MENGÃO EM 2026",
@@ -34,12 +40,6 @@
       "id": "nZjW8GMQ6tg",
       "title": "🔴 AO VIVO: MINAS x FLAMENGO | NBB - 27/12",
       "published": "2026-12-22T23:47:36+00:00",
-      "isShort": false
-    },
-    {
-      "id": "sGbPabLuuxs",
-      "title": "🔴 AO VIVO: FLAMENGO x PINHEIROS | NBB - 23/12",
-      "published": "2026-12-22T23:43:46+00:00",
       "isShort": false
     },
     {
